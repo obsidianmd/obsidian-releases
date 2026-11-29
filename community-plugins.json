@@ -20195,13 +20195,6 @@
     "repo": "wanjin5508/vault-coach"
   },
   {
-    "id": "linkvault",
-    "name": "LinkVault",
-    "author": "calghar",
-    "description": "Save and categorise links into your knowledge base using AI. Supports Claude, Ollama, and OpenRouter. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "calghar/LinkVault"
-  },
-  {
     "id": "textflow",
     "name": "textFlow",
     "author": "tine-schreibt",
@@ -39618,6 +39611,13 @@
     "author": "x-o-r-r-o",
     "description": "Sync Obsidian checklists with Kan.bn kanban boards. View boards, push note checklists as cards, pull board status back into notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "x-o-r-r-o/Kan-Sync"
+  },
+  {
+    "id": "cited",
+    "name": "Cited",
+    "author": "notenerd",
+    "description": "Ask a research question about your vault and get an answer with grounded, claim-grouped citations - no external account, uses your local claude CLI. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "notenerdofficial/cited"
   },
   {
     "id": "linkwise",
@@ -71872,7 +71872,7 @@
     "id": "plainday",
     "name": "Plainday",
     "author": "Brian Frank",
-    "description": "Planning, project management, time tracking, and invoicing with plain Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Markdown tasks with superpowers. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "frankreporting/plainday"
   },
   {
@@ -73662,7 +73662,7 @@
   },
   {
     "id": "source-workbench",
-    "name": "Guanlan",
+    "name": "Guanlan Reader",
     "author": "帆",
     "description": "Follow sources, read selected articles and videos, and save them to a local reading library. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wangkefan0309-ui/guanlan"
@@ -75800,7 +75800,7 @@
     "name": "better-calender",
     "author": "nkyeah",
     "description": "View, open, and create daily notes from a calendar in the right sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "newkingyeah/better-calender"
+    "repo": "nkyeah/better-calender"
   },
   {
     "id": "hotkey-fallback",
@@ -76454,6 +76454,13 @@
     "repo": "aiurartanis/Obsidian-Float-Search-Window"
   },
   {
+    "id": "super-csv-editor",
+    "name": "Super CSV Editor",
+    "author": "@SuperSkypper",
+    "description": "Edit CSV files in a spreadsheet grid with fast cell editing and keyboard navigation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "superskypper/Super-CSV-Editor"
+  },
+  {
     "id": "publy",
     "name": "Publy",
     "author": "JiRen",
@@ -76874,13 +76881,6 @@
     "repo": "yuhanbo758/obsidian-yuhanbo-ai-auto"
   },
   {
-    "id": "scribe-ai",
-    "name": "Scribe Ai",
-    "author": "Drake_chao",
-    "description": "Run AI agent tasks in Obsidian with your configured model: read, search and edit notes, run commands, and use skills, web search and MCP servers. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "itsdalk-lane/Scribe-Ai"
-  },
-  {
     "id": "rizom-brain",
     "name": "Rizom Brain",
     "author": "Rizom",
@@ -77196,13 +77196,6 @@
     "repo": "dajiaofish/social-favboard-plugin"
   },
   {
-    "id": "mainframe-code-blocks",
-    "name": "Mainframe Code Blocks",
-    "author": "raggedy-j",
-    "description": "Syntax highlighting and column guides for COBOL and JCL code blocks, matching in Reading view, Live Preview and Source mode. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nickolaij94/obsidian-mainframe-code"
-  },
-  {
     "id": "prosefix",
     "name": "prosefix",
     "author": "Andrew Brož",
@@ -77399,6 +77392,13 @@
     "repo": "zhaofeng521/mobile-navigator"
   },
   {
+    "id": "navilinks",
+    "name": "Navi Links",
+    "author": "Vitalii",
+    "description": "Navigation bar that helps traverse notes inside a note view. No side panel required. It includes backlinks chain, outline with headings, local folders view, and outgoing links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "madex-42/obsidian-navilinks"
+  },
+  {
     "id": "kairos-os",
     "name": "Kairos OS",
     "author": "Roman Mitin",
@@ -77425,5 +77425,33 @@
     "author": "Eren Can",
     "description": "A Git graph of branches, merges and unpushed commits, with diffs, for the vault and any other repository. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "erencanucarr/ecu-gitgraph"
+  },
+  {
+    "id": "sidenotes",
+    "name": "Live Sidenotes",
+    "author": "pkustura",
+    "description": "Tufte-style sidenotes in the margin, written as footnotes. Edit them live in Live Preview; use the left, right or both margins; notes collapse when crowded and make room as needed. Layout based on sidenotes.js. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pkustura/obsidian-sidenotes"
+  },
+  {
+    "id": "ecu-highlight",
+    "name": "ecu-highlight",
+    "author": "Eren Can",
+    "description": "Highlight in several colors, each with a meaning. Floating color menu, a panel listing every highlight, and a summary note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "erencanucarr/ecu-highlight"
+  },
+  {
+    "id": "ecu-tables",
+    "name": "ecu-tables",
+    "author": "Eren Can",
+    "description": "Paste tables from spreadsheets and web pages, format and transpose tables, and convert CSV in and out. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "erencanucarr/ecu-tables"
+  },
+  {
+    "id": "pkm-suite",
+    "name": "PKM Suite",
+    "author": "visual-notes",
+    "description": "Organize Markdown notes with a vault overview, collections, categories, editing tools, and an optional calendar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "visual-notes/pkm-suite"
   }
 ]
