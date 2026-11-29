@@ -74894,7 +74894,7 @@
   },
   {
     "id": "diff-sync-webdav",
-    "name": "Diff Sync (WebDAV)",
+    "name": "Diff Sync",
     "author": "sun xiao",
     "description": "Content-defined-chunk differential sync over WebDAV. Only changed blocks are transferred; conflicts are kept as copies. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sylvaire/obsidian-diff-sync"
@@ -75514,6 +75514,13 @@
     "author": "HoseinTanha",
     "description": "Track daily Quran recitation by page or surah with a khatm progress map, goals, streaks and reports. Persian interface, data stored in your own notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tanhahoseine-stack/Quran_teacher"
+  },
+  {
+    "id": "flightclub-markdown",
+    "name": "FlightClub Markdown",
+    "author": "flight club",
+    "description": "Two-way Google Drive sync (Drive primary), live Markdown and Canvas collaboration, team plugin lists, direct web editor links, YouTube embeds, and site references. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nevernighty/flightclub-markdown"
   },
   {
     "id": "dora-dashboard",
@@ -76261,7 +76268,7 @@
     "id": "ytfree",
     "name": "YouTube for You",
     "author": "Isaiah",
-    "description": " - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Videos from followed channels land in your Obsidian feed. The player opens on mobile or desktop with auto-timestamped notes and transcripts. No ads, no recommendations, just YouTube for You. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "barkernotbob/obsidian-ytfree"
   },
   {
@@ -77030,9 +77037,9 @@
   {
     "id": "passagewise",
     "name": "Passagewise",
-    "author": "Smallbench Labs",
+    "author": "formchime",
     "description": "Import ebook highlights into one note per book, without duplicates, and without overwriting your writing. Compatible with Kindle, Kobo, and KOReader export files. Works on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "smallbench-labs/passagewise"
+    "repo": "formchime/passagewise"
   },
   {
     "id": "daily-note-rollup",
@@ -77196,6 +77203,20 @@
     "repo": "andrewbroz/obsidian-prosefix"
   },
   {
+    "id": "encrypted-backup",
+    "name": "Encrypted Backup",
+    "author": "ggcat",
+    "description": "Back up your vault with end-to-end encryption, rate limiting, and resumable uploads to a self-hosted Go server. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raysry/obsidian-encrypted-backup"
+  },
+  {
+    "id": "weread-notes-sync",
+    "name": "WeRead Dashboard",
+    "author": "Zhanghan",
+    "description": "Browse WeRead reading data and sync personal highlights and notes as Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "qingeneral/obsidian-weread-notes"
+  },
+  {
     "id": "mediahide",
     "name": "Mediahide",
     "author": "Finn-Christopher Krause",
@@ -77269,8 +77290,15 @@
     "id": "inknote",
     "name": "Inknote",
     "author": "hubert",
-    "description": "Handwritten notes (any tablet) - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Handwritten notes (any device) - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hupert528/inknote"
+  },
+  {
+    "id": "zotero-relay",
+    "name": "Zotero Relay",
+    "author": "Dev",
+    "description": "Import Zotero literature notes on desktop and mobile, with tested Zotero Integration template compatibility and protected personal sections. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hackrlife/Zotero-Relay"
   },
   {
     "id": "paste-for-research-bridge",
