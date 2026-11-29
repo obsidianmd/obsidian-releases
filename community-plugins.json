@@ -43131,7 +43131,7 @@
     "name": "Tsconfig Alias Image Resolver",
     "author": "CMSZ",
     "description": "Read tsconfig.json compilerOptions.paths and resolve @/… style image paths in real time so images render in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cmsz001/obsidian-tsconfig-alias"
+    "repo": "acmsz/obsidian-tsconfig-alias"
   },
   {
     "id": "markdown-autofix",
@@ -72375,14 +72375,14 @@
   {
     "id": "quick-expense",
     "name": "Quick Expense",
-    "author": "Tang Mo",
+    "author": "Archemo",
     "description": "Log an expense in seconds: type what and how much, tap a category, done. Your location carries over, and each expense is a plain note you can sum with Bases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "moboku/quick-expense"
   },
   {
     "id": "media-offload",
     "name": "Media Offload",
-    "author": "Tang Mo",
+    "author": "Archemo",
     "description": "Keep your vault small. Pasted and dropped images and videos are saved to a folder outside the vault and linked, identical files are stored once, and attachments already in the vault can be moved out. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "moboku/media-offload"
   },
@@ -76261,7 +76261,7 @@
     "id": "ytfree",
     "name": "YouTube for You",
     "author": "Isaiah",
-    "description": "Watch YouTube videos inside your notes in a plain video player, with clickable timestamps, resume and a subscriptions hub. Works on desktop and mobile with no install - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": " - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "barkernotbob/obsidian-ytfree"
   },
   {
@@ -77021,6 +77021,13 @@
     "repo": "yuhanbo758/obsidian-yuhanbo-workspaces"
   },
   {
+    "id": "html-read-edit",
+    "name": "HTML Read and Edit",
+    "author": "shreyas",
+    "description": "Open .html and .htm files in your vault: read the rendered page, edit the code, and embed pages in notes with ![[file.html]]. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shreyasdamase/obsidian-html-viewer"
+  },
+  {
     "id": "passagewise",
     "name": "Passagewise",
     "author": "Smallbench Labs",
@@ -77038,7 +77045,7 @@
     "id": "onenote-ferry",
     "name": "OneNote Ferry",
     "author": "alcatrazyu",
-    "description": "Import OneNote notebooks as Markdown from OneDrive, a OneDrive download or a OneNote for Windows export, with highlights, links, attachments, printouts and handwriting kept, and bring in later changes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Import OneNote notebooks as Markdown from OneDrive, a OneDrive download or a OneNote for Windows export, keeping highlights, links, attachments, printouts and handwriting, and bring in later changes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alcatrazyu/onenote-ferry"
   },
   {
@@ -77264,5 +77271,12 @@
     "author": "hubert",
     "description": "Handwritten notes (any tablet) - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hupert528/inknote"
+  },
+  {
+    "id": "paste-for-research-bridge",
+    "name": "Yanxi",
+    "author": "zephyr",
+    "description": "Turn research notes into spaced reviews, and trace evidence back to its sources. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "twobabycoach/yanxi"
   }
 ]
