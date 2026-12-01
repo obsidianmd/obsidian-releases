@@ -60109,13 +60109,6 @@
     "repo": "matsurimw/token-receipt"
   },
   {
-    "id": "nautilus-spiral",
-    "name": "Nautilus Spiral",
-    "author": "马自立",
-    "description": "A spiral day planner driven by your daily note: events stay pinned, to-dos flow from now into the free gaps, and time spent in AI agent sessions can be logged back as DOING and SUSPENDED - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matsurimw/nautilus-spiral"
-  },
-  {
     "id": "centerline",
     "name": "Centerline",
     "author": "marsuero",
@@ -62452,13 +62445,6 @@
     "author": "Finn-Christopher Krause",
     "description": "Assign emoji icons to notes and folders in the file explorer to make your vault feel a little cozier. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "finnxwz/notemoji"
-  },
-  {
-    "id": "finances-daily",
-    "name": "Finances Daily",
-    "author": "Nelson Pacheco de ",
-    "description": "Visualize and balance your finances with an interactive 8-dimension Wheel of Life expense tracker synced to your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nelxson2099/obsidian-finances-daily"
   },
   {
     "id": "google-classroom-sync",
@@ -73732,10 +73718,10 @@
   },
   {
     "id": "code-embed",
-    "name": "Code Embed",
+    "name": "Prompt Assembly",
     "author": "JavaMiner",
     "description": "Expand reusable note fragments and preview structured prompts. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "javaminer/obsidian-code-embed"
+    "repo": "javaminer/prompt-assembly"
   },
   {
     "id": "folder-marker",
@@ -74280,7 +74266,7 @@
     "id": "ghost-complete",
     "name": "Ghost Complete",
     "author": "James Hicks",
-    "description": "Finish your thought with AI suggestions right at the cursor. Press Tab to take the whole line or Right Arrow to keep just the next word. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Finish your thought with inline AI suggestions. Press Tab on desktop or tap the check mark on mobile to accept the next words. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "carradine-io/ghost-complete"
   },
   {
@@ -76608,6 +76594,13 @@
     "repo": "zenithrains/obsidian-notula-scores"
   },
   {
+    "id": "ledgerbook",
+    "name": "Ledgerbook",
+    "author": "Vinson",
+    "description": "Calendar-based expense tracking with monthly income, budgets that carry over, subscriptions, prepaid cards, and cost-per-use for big purchases. Data stays in a Markdown file in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vinsonjing/ledgerbook"
+  },
+  {
     "id": "another-iconize",
     "name": "another-iconize",
     "author": "somebodil",
@@ -76874,6 +76867,13 @@
     "repo": "beyondxinxin/ObsidianEssentials"
   },
   {
+    "id": "wordpeek",
+    "name": "WordPeek",
+    "author": "masino",
+    "description": "Right-click selected words for instant offline lookup (bundled ECDICT) with Youdao fallback, and collect the word with its original sentence and source into a Markdown vocabulary file. Experimental built-in browser support. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "stellarum-j/obsidian-wordpeek"
+  },
+  {
     "id": "nolis",
     "name": "Nolis",
     "author": "Lak",
@@ -76897,28 +76897,28 @@
   {
     "id": "brewin-inventory",
     "name": "Brewin Inventory",
-    "author": "Zacharias Brewin",
+    "author": "Salvador Dali",
     "description": "Track what you own: where everything is (rooms, containers, things inside things), what it cost, and what you got back when you sold it. Each item is a plain note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lepusgriseo/brewin-inventory"
   },
   {
     "id": "brewin-ikigai",
     "name": "Brewin Ikigai",
-    "author": "Zacharias Brewin",
+    "author": "Salvador Dali",
     "description": "Find your ikigai: what you love, what the world needs, what you're good at and what you can be paid for, as a Venn diagram you can tap, with the overlaps worked out for you. Everything lives in one plain note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lepusgriseo/brewin-ikigai"
   },
   {
     "id": "brewin-bikes",
     "name": "Brewin Bikes",
-    "author": "Zacharias Brewin",
+    "author": "Salvador Dali",
     "description": "Run a bicycle workshop in your vault: parts as notes fitted to a clickable bike diagram, wear and service intervals by distance ridden, and spares stock. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lepusgriseo/brewin-bikes"
   },
   {
     "id": "brewin-fitness",
     "name": "Brewin Fitness",
-    "author": "Zacharias Brewin",
+    "author": "Salvador Dali",
     "description": "Plan and log your training from your phone: plans and routines, an exercise catalog, set logging with last-time targets and a rest timer, a daily workout that climbs progression ladders, and progress charts. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lepusgriseo/brewin-fitness"
   },
@@ -76932,7 +76932,7 @@
   {
     "id": "brewin-habits",
     "name": "Brewin Habits",
-    "author": "Zacharias Brewin",
+    "author": "Salvador Dali",
     "description": "Track habits and vices with streaks, a year heatmap and pausing, and earn points toward rewards you cash in by chance. Optionally docked by backlog from other Brewin plugins. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lepusgriseo/brewin-habits"
   },
@@ -76960,7 +76960,7 @@
   {
     "id": "brewin-tasks",
     "name": "Brewin Planner",
-    "author": "Zacharias Brewin",
+    "author": "Salvador Dali",
     "description": "Plan your day from your phone: tasks with scheduling, repeats and a Someday list, events, a day, 3-day, week and month calendar, subscribed calendars, a focus timer and a morning digest. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lepusgriseo/brewin-tasks"
   },
@@ -77355,5 +77355,19 @@
     "author": "shensmart",
     "description": "Keep important tabs open, prevent accidental closing or replacement, and jump back to locked notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shensmart/obsidian-lock-pin"
+  },
+  {
+    "id": "yan-content",
+    "name": "Yan-Content",
+    "author": "yan",
+    "description": "Convert Markdown into WeChat, Feishu and multi-platform drafts, with image card export and a local browser bridge. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yanverse/yan-content"
+  },
+  {
+    "id": "post-master",
+    "name": "Post Master",
+    "author": "weichen.ink",
+    "description": "Publish notes and their attachments to a digital garden on GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "weichen-ink/post-master"
   }
 ]
