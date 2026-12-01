@@ -10171,13 +10171,6 @@
     "repo": "alberti42/obsidian-import-attachments-plus"
   },
   {
-    "id": "plugins-annotations",
-    "name": "Plugins Annotations",
-    "author": "alberti42",
-    "description": "Allows adding personal comments to each installed plugin.",
-    "repo": "alberti42/obsidian-plugins-annotations"
-  },
-  {
     "id": "heti",
     "name": "heti",
     "author": "moeyua",
@@ -12983,13 +12976,6 @@
     "author": "land0r",
     "description": "Render flowcharts using flowchart.js markup.",
     "repo": "land0r/obsidian-flowchart-plugin"
-  },
-  {
-    "id": "koreader-highlights-importer",
-    "name": "KOReader Highlight Importer",
-    "author": "t5k6",
-    "description": "Imports highlights and metadata from KoReader",
-    "repo": "t5k6/obsidian-koreader-highlights"
   },
   {
     "id": "large-language-models",
@@ -55489,6 +55475,13 @@
     "repo": "drtonks/deepseedian"
   },
   {
+    "id": "taskfinder",
+    "name": "Task Finder",
+    "author": "Raphael Quast",
+    "description": "A queryable, editable timeline for your tasks! - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raphaelquast/obsidian-task-finder"
+  },
+  {
     "id": "dayspann",
     "name": "dayspann",
     "author": "Shingo Tanaka",
@@ -62487,6 +62480,13 @@
     "author": "Hyunho Kim",
     "description": "Run Claude Code, Antigravity and a shell in terminal panels inside Obsidian, with tools that let the AI read the open note and selection. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hyunho058/obsidian-ai-terminal"
+  },
+  {
+    "id": "vaultore",
+    "name": "VaultOre",
+    "author": "CronAI",
+    "description": "Run AI, TypeScript, and shell workflow cells inside Markdown notes, with per-note permissions, code cells in containers, and cron scheduling. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cronai-labs/vaultore"
   },
   {
     "id": "daily-notes-stream",
@@ -73171,13 +73171,6 @@
     "repo": "menomemo/obsidian-better-folder-notes"
   },
   {
-    "id": "second-brain-black-hole",
-    "name": "Second Brain Black Hole",
-    "author": "William Wasenmiller",
-    "description": "See your vault as a 3D black hole. Notes orbit as stars grouped by folder, tag or links, and selecting a star opens the note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "williamwasen/second-brain-black-hole"
-  },
-  {
     "id": "motto-code-block",
     "name": "Motto Code Block",
     "author": "bugen",
@@ -77441,6 +77434,13 @@
     "repo": "jawoojo/calendar-note"
   },
   {
+    "id": "vault-cli-agent",
+    "name": "Vault CLI Agent",
+    "author": "ossianhempel",
+    "description": "Multi-provider AI agent sidebar powered by your local subscription CLIs with focused-note context, marked text excerpts, and vault traversal. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ossianhempel/obsidian-vault-agent"
+  },
+  {
     "id": "quarto-adapter",
     "name": "Quarto Adapter",
     "author": "vara326",
@@ -77481,5 +77481,26 @@
     "author": "Miv",
     "description": "This plugin adds the ability to play Navidrome tracks directly from the text in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "maevefc280/Obsidian-in-text-player"
+  },
+  {
+    "id": "recipedeck",
+    "name": "RecipeDeck",
+    "author": "fjordor-dev",
+    "description": "A local recipe library and kitchen companion. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fjordor-dev/recipedeck"
+  },
+  {
+    "id": "md-pdf",
+    "name": "MD2PDF",
+    "author": "eggystudio",
+    "description": "Markdown to PDF with a live preview: columns that a full-width figure interrupts, a table of contents with page numbers, numbered headings, cover pages and figure blocks that stay together. Fork of Advanced PDF Export by ShrekBytes, GPL-3.0. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eggystudio/MD2PDF"
+  },
+  {
+    "id": "plantdeck",
+    "name": "PlantDeck",
+    "author": "fjordor-dev",
+    "description": "Local-first visual indoor plant library, care calendar, watering tracker, growth photo timeline and zero-config species search. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fjordor-dev/plantdeck"
   }
 ]
