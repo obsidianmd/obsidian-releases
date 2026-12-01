@@ -5362,6 +5362,13 @@
     "repo": "mnaoumov/obsidian-smart-rename"
   },
   {
+    "id": "folder-notes",
+    "name": "Folder notes",
+    "author": "Paul",
+    "description": "Create notes within folders that can be accessed without collapsing the folder, similar to the functionality offered in Notion.",
+    "repo": "lostpaul/obsidian-folder-notes"
+  },
+  {
     "id": "pocketbook-cloud-highlight-importer",
     "name": "Pocketbook Cloud Highlight Importer",
     "author": "lenalebt",
@@ -49294,6 +49301,13 @@
     "repo": "normanchine/obsidian-japanese-reading-assistant"
   },
   {
+    "id": "markdown-memos",
+    "name": "Markdown Memos",
+    "author": "王小",
+    "description": "Capture one memo per Markdown file in an Obsidian-native timeline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tyh-art/markdown-memos"
+  },
+  {
     "id": "hans-safedoc",
     "name": "Hans SafeDoc",
     "author": "Hans Lin 林思翰",
@@ -74102,13 +74116,6 @@
     "repo": "keylimevi/Langscape"
   },
   {
-    "id": "duo-optimize",
-    "name": "Duo Optimize",
-    "author": "GINJILISM",
-    "description": "Fixes for Obsidian Mobile on foldable phones like iPhone Duo: tap protection for the sidebar swipe, a layout guard for phone/tablet mode mix-ups, a hideable tab bar with floating buttons, and per-device settings. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ginjilism/duo-optimize"
-  },
-  {
     "id": "pineapple-english",
     "name": "Pineapple English Listening",
     "author": "Louise",
@@ -75698,6 +75705,13 @@
     "repo": "dernestbank/versedock-obsidian"
   },
   {
+    "id": "dsh-embed",
+    "name": "DeepSeek Harness (Embed)",
+    "author": "noir-hedgehog",
+    "description": "Embed your DeepSeek Harness Web GUI in an Obsidian sidebar tab and use the vault as the agent's workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "noir-hedgehog/DeepseekHarnessEmbed"
+  },
+  {
     "id": "float-search-window",
     "name": "Float Search Window",
     "author": "AiurArtanis",
@@ -75948,6 +75962,13 @@
     "author": "viacai",
     "description": "在Obsidian中阅读md格式的书报：书库在左栏，支持全库检索；阅读器在标签页，支持全文检索、记住阅读进度和历史，纲目在滑轨上以圆点定位等。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "viacai/living-stone"
+  },
+  {
+    "id": "table-studio",
+    "name": "Table Studio",
+    "author": "Pu",
+    "description": "Notion-style Markdown tables: drag to resize columns, header highlighting, table styles, roomier spacing, frozen headers, row and column colors, alignment, transpose and copy as CSV or LaTeX. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pupu31415926-ux/obsidian-table-studio"
   },
   {
     "id": "simple-encrypted-sync",
@@ -76755,6 +76776,13 @@
     "repo": "abhaymettu/obsidian-sync-open"
   },
   {
+    "id": "open-pomodoro",
+    "name": "OpenPomodoro",
+    "author": "Bo Gao",
+    "description": "Plan daily tasks and track focused time with a Pomodoro timer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "daniellaah/OpenPomodoro"
+  },
+  {
     "id": "gitsync-lite",
     "name": "GitSync Lite",
     "author": "Yusuke Okada",
@@ -76972,6 +77000,13 @@
     "repo": "kosi123123/obsidian-recipe-flow"
   },
   {
+    "id": "prism-glass",
+    "name": "PrismGlass",
+    "author": "neo",
+    "description": "Apply macOS frosted glass UI, native Windows/macOS window translucency, and multi-tier typography color hierarchy with visual presets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "neoalex11/prism-glass"
+  },
+  {
     "id": "assetfeed-ai-detector",
     "name": "AI Detector by AssetFeed",
     "author": "Nikolai",
@@ -77182,10 +77217,87 @@
     "repo": "gabrielbacha/Obsidian-Better-Search"
   },
   {
+    "id": "math-preview-control",
+    "name": "Math Preview Control",
+    "author": "meowbutlerdev",
+    "description": "Disable or control dollar-delimited LaTeX and MathJax previews in Live Preview by note, folder, or tag without modifying note content. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "meowbutlerdev/math-preview-control"
+  },
+  {
     "id": "horae",
     "name": "Horae",
     "author": "Soren",
     "description": "A week and month planner for the timed tasks in your daily notes, with your own hours and colours. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theinvisiblehand9/horae"
+  },
+  {
+    "id": "cantus",
+    "name": "Cantus",
+    "author": "Soren",
+    "description": "Play the music in a vault folder from a sidebar library, and optionally turn new files into mp3. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "theinvisiblehand9/cantus"
+  },
+  {
+    "id": "image-studio",
+    "name": "Image Studio",
+    "author": "Pu",
+    "description": "Notion-style images: drag to resize, set a proportional size, align left, center or right, wrap text around images, add captions, place images side by side and view them full size. Notes stay plain Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pupu31415926-ux/obsidian-image-studio"
+  },
+  {
+    "id": "heic-image-preview",
+    "name": "HEIC Image Preview",
+    "author": "ChenChuanfu",
+    "description": "Preview HEIC and HEIF images directly in Obsidian, with zoom, pan, note embeds, and one-click PNG conversion. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chuanfuchen/obsidian-heic-preview"
+  },
+  {
+    "id": "cult-wide-tables",
+    "name": "Cult Wide Tables",
+    "author": "Anton Ruban",
+    "description": "Let tables grow wider than the readable line width and drag column edges to set widths. Widths are saved in the note, so Ctrl+Z undoes them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "saneety/cult-wide-tables"
+  },
+  {
+    "id": "cult-track-changes",
+    "name": "Cult Track Changes",
+    "author": "Anton Ruban",
+    "description": "Review CriticMarkup suggestions in a side panel, table cells included. Accept, reject, or reply. Fork of Track Changes by Phil Baum. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "saneety/cult-track-changes"
+  },
+  {
+    "id": "pustakam",
+    "name": "Pustakam",
+    "author": "Shanmukha",
+    "description": "Clean block-style workspace with pluggable themes, refined typography, nested page sidebar, popovers, slash commands, databases, views, filters, and side-peek drawers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "memsranga/obsidian-pustakam-plugin"
+  },
+  {
+    "id": "comes",
+    "name": "Comes",
+    "author": "Soren",
+    "description": "Chat with your local Ollama models in a sidebar, with your notes as context. Nothing leaves your computer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "theinvisiblehand9/comes"
+  },
+  {
+    "id": "vault-gitsync-portal",
+    "name": "Vault GitSync Portal",
+    "author": "Etha Li",
+    "description": "Sync your vault through GitHub across mobile and desktop, with a multilingual dashboard, search, favorites, history, and quizzes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wd2010/GitSync-Portal"
+  },
+  {
+    "id": "superlink",
+    "name": "SuperLink",
+    "author": "Paul Hong",
+    "description": "Link your Supernote reading to your Obsidian vault: highlights, digests, and handwritten notes in one place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "b2winus/superlink"
+  },
+  {
+    "id": "icns-preview",
+    "name": "ICNS Preview",
+    "author": "ChenChuanfu",
+    "description": "Preview Apple .icns icon files in a tab, in a modal, or inline in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chuanfuchen/obsidian-icns-preview"
   }
 ]
