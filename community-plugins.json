@@ -65590,13 +65590,6 @@
     "repo": "nickmilo/note-refactor-next"
   },
   {
-    "id": "second-reader-promote",
-    "name": "Second Reader",
-    "author": "Kevin Miller",
-    "description": "Second Reader literature notes: import papers from Zotero, sync your Zotero highlights into the note as quotes with page numbers while you type, and promote checked candidates into permanent notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kevinmil54/second-reader-obsidian-promote"
-  },
-  {
     "id": "basic-columns",
     "name": "Basic Columns",
     "author": "Isaac Behrens",
@@ -66570,13 +66563,6 @@
     "repo": "plovers/read-and-return"
   },
   {
-    "id": "nosygrid",
-    "name": "NosyGrid",
-    "author": "Jan Bergholz",
-    "description": "Edit Bases tables, reorder rows, and organize notes with nested groups, board columns, colors, and summaries. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "janb987/NosyGrid"
-  },
-  {
     "id": "shadow-meetings",
     "name": "Shadow Meetings",
     "author": "Jay Song",
@@ -66974,13 +66960,6 @@
     "author": "Maggie Wang",
     "description": "Insert a day's Google Calendar schedule (via gcloud credentials) into notes, e.g. from a Templater daily-note template. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "maggiewyzw/obsidian-gcal-daily"
-  },
-  {
-    "id": "todo-panel",
-    "name": "Todo Panel",
-    "author": "Yannick Vergeylen",
-    "description": "A side panel with a simple todo list, stored as checkbox lines in markdown files in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yannickvergeylen/obsidian-todo-panel"
   },
   {
     "id": "logseq-style-tasks",
@@ -76006,6 +75985,13 @@
     "repo": "colinleeo/embeds-html-notes"
   },
   {
+    "id": "excalidraw-mcp-antidian",
+    "name": "Excalidraw MCP",
+    "author": "quangliz",
+    "description": "Control Excalidraw drawings from AI agents via a local MCP bridge with layout checks and image export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "quangliz/excalidraw-mcp-obsidian-plugin"
+  },
+  {
     "id": "page-strider",
     "name": "Page Strider",
     "author": "Matthew",
@@ -76454,11 +76440,25 @@
     "repo": "dajiaofish/social-favboard-plugin"
   },
   {
+    "id": "quickplot",
+    "name": "Quickplot",
+    "author": "pensaci",
+    "description": "A blazing fast, publication-grade SVG plotter for math functions, points, and sets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pensaci/obsidian-quickplot"
+  },
+  {
     "id": "mainframe-code-blocks",
     "name": "Mainframe Code Blocks",
     "author": "raggedy-j",
     "description": "Syntax highlighting and column guides for COBOL and JCL code blocks, matching in Reading view, Live Preview and Source mode. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nickolaij94/obsidian-mainframe-code"
+  },
+  {
+    "id": "prosefix",
+    "name": "prosefix",
+    "author": "Andrew Brož",
+    "description": "Fix spelling, style, typos and punctuation in notes with prosefix, and settle the questions it can't decide in a side panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "andrewbroz/obsidian-prosefix"
   },
   {
     "id": "encrypted-backup",
@@ -76834,7 +76834,7 @@
   {
     "id": "dendron-importer",
     "name": "Dendron Importer",
-    "author": "squarez",
+    "author": "Luis Abellan",
     "description": "Import your Dendron vault notes with automatic folder structure conversion from dot-notation to folder hierarchy - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "luisabellan/dendron-obsidian-importer"
   },
@@ -77425,5 +77425,40 @@
     "author": "jawoojo",
     "description": "Browse a continuous monthly calendar grid and edit daily, monthly, and yearly notes in a floating popover with live preview, recurring schedules, holidays, and folder tabs. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jawoojo/calendar-note"
+  },
+  {
+    "id": "quarto-adapter",
+    "name": "Quarto Adapter",
+    "author": "vara326",
+    "description": "Edit and read Quarto notes in the Markdown editor, with callouts, figures and cross-references. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vara326/quarto_adapter"
+  },
+  {
+    "id": "cloud-vault-sync",
+    "name": "Cloud Vault Sync",
+    "author": "fancykaras",
+    "description": "Sync your vault across desktop and mobile via Google Drive and Baidu Netdisk APIs with end-to-end encryption, 3-way smart merge, selective sync, and version history. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fancykaras/cloud-vault-sync"
+  },
+  {
+    "id": "nautilus-pomo",
+    "name": "Nautilus Pomo",
+    "author": "马自立",
+    "description": "Minimalist status-bar Pomodoro timer with a ladder rank, prestige crowns, and 8-sided dice game. Works standalone or synced with Nautilus Spiral. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matsurimw/nautilus-pomo"
+  },
+  {
+    "id": "google-calendar-sidebar",
+    "name": "Google Calendar Sidebar",
+    "author": "Roland Matuz",
+    "description": "Connect directly to Google Calendar using your own Google Cloud OAuth 2.0 credentials to view upcoming events, create and delete events, and automatically reconnect after sleep. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "duck28/obsidian-google-calendar"
+  },
+  {
+    "id": "writers-cabin",
+    "name": "Writers Cabin",
+    "author": "Kevin Miller",
+    "description": "From reading to writing: import papers from Zotero into literature notes, sync your Zotero highlights in as quotes with page numbers, promote checked candidates into permanent notes, and keep a log of your writing process. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kevinmil54/obsidian-writers-cabin"
   }
 ]
