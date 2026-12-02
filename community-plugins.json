@@ -6531,6 +6531,13 @@
     "repo": "jamesmagoo/nostr-writer"
   },
   {
+    "id": "image-converter",
+    "name": "Image Converter",
+    "author": "xryul",
+    "description": "Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align, drag-resize, rename with variables, and batch process images: WEBP, JPG, PNG, HEIC, TIF",
+    "repo": "xryul/obsidian-image-converter"
+  },
+  {
     "id": "data-entry",
     "name": "Data Entry",
     "author": "waynevanson",
@@ -14579,13 +14586,6 @@
     "author": "hacker-c",
     "description": "Open the current project or file in github.com.",
     "repo": "hacker-c/obsidian-open-in-github-plugin"
-  },
-  {
-    "id": "word-frequency",
-    "name": "Word Frequency",
-    "author": "mts7",
-    "description": "Counts the most frequently used words in a note and displays them in the sidebar.",
-    "repo": "mts7/obsidian-word-frequency"
   },
   {
     "id": "data-fetcher",
@@ -28009,7 +28009,7 @@
   {
     "id": "definitions-detector",
     "name": "Definitions detector",
-    "author": "rapphcd",
+    "author": "Raph'",
     "description": "Auto-detects all definitions of your texts and creates links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rapphcd/definitions-detector"
   },
@@ -34284,6 +34284,13 @@
     "author": "Stanislav Ageev",
     "description": "Sync your vault with a docli.ru workspace. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "docli-ru/docli-connect"
+  },
+  {
+    "id": "daily-tracker",
+    "name": "Daily Tracker",
+    "author": "Raph'",
+    "description": "Habit tracking and daily statistics directly in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rapphcd/daily-tracker"
   },
   {
     "id": "epub-reader-highlighter",
@@ -42376,13 +42383,6 @@
     "author": "Soulbits",
     "description": "Replaces new tabs with a custom home page and start page: search names and note contents, add your own launcher buttons, and see recent files and bookmarks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "soulbits-vibe/obsidian-home-launcher"
-  },
-  {
-    "id": "inoh",
-    "name": "Inoh",
-    "author": "inoh-app",
-    "description": "Highlights words from your Inoh vocabulary deck as you write and adds new ones without leaving your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "inoh-app/inoh-obsidian"
   },
   {
     "id": "aloha",
@@ -67700,7 +67700,7 @@
     "id": "passage-index",
     "name": "Passage Index",
     "author": "Live A Quiet Life",
-    "description": "Bible study side pane that follows your reading and shows every note touching the current passage. Verse pop-ups, cross-references, and one-click links to Logos and Bible Gateway. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Bible study side pane that shows every note touching the passage you're reading. Verse pop-ups, translations, cross-references, and links to Logos, Bible Gateway, Blue Letter Bible and STEP Bible. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "liveaquietlife/obsidian-passage-index"
   },
   {
@@ -76566,13 +76566,6 @@
     "repo": "thegoldenmule/obsidian-pdf-to-markdown"
   },
   {
-    "id": "mc-forgettables-companion",
-    "name": "Modern Chapter Companion",
-    "author": "a880d0n",
-    "description": "Character sheet for the MC: Forgettables homebrew TTRPG system. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "a88odon/mc-forgettables-companion"
-  },
-  {
     "id": "linked-workspaces",
     "name": "Linked Workspaces",
     "author": "notenerd",
@@ -77385,6 +77378,13 @@
     "repo": "yanverse/yan-content"
   },
   {
+    "id": "post-master",
+    "name": "Post Master",
+    "author": "weichen.ink",
+    "description": "Publish notes and their attachments to a digital garden on GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "weichen-ink/post-master"
+  },
+  {
     "id": "vaultpilot-workbench",
     "name": "VaultPilot Workbench",
     "author": "cavinhuang",
@@ -77502,5 +77502,19 @@
     "author": "fjordor-dev",
     "description": "Local-first visual indoor plant library, care calendar, watering tracker, growth photo timeline and zero-config species search. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fjordor-dev/plantdeck"
+  },
+  {
+    "id": "syncnode",
+    "name": "SyncNode",
+    "author": "Eugene Dwarf",
+    "description": "Selective WebDAV ingestion and optional upload. Downloads and optionally uploads notes and media strictly within a designated folder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eugenedwarf/SyncNode"
+  },
+  {
+    "id": "ado-wiki-converter",
+    "name": "ADO Wiki Converter",
+    "author": "Mike Lister",
+    "description": "Converts image embeds to standard Markdown links so notes render in both Obsidian and Azure DevOps wikis. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mdlister/Obsidian-to-Azure-Devops"
   }
 ]
