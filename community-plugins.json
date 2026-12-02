@@ -10185,6 +10185,13 @@
     "repo": "alberti42/obsidian-import-attachments-plus"
   },
   {
+    "id": "plugins-annotations",
+    "name": "Plugins Annotations",
+    "author": "alberti42",
+    "description": "Allows adding personal comments to each installed plugin.",
+    "repo": "alberti42/obsidian-plugins-annotations"
+  },
+  {
     "id": "heti",
     "name": "heti",
     "author": "moeyua",
@@ -11155,7 +11162,7 @@
     "name": "Heading Toggler",
     "author": "lord-turmoil",
     "description": "Easily toggle heading levels in Markdown documents with shortcuts.",
-    "repo": "lord-turmoil/heading-toggler-obsidian"
+    "repo": "lantasmatic/heading-toggler-obsidian"
   },
   {
     "id": "rollover-weekly-todo",
@@ -38395,6 +38402,13 @@
     "repo": "robertoallende/fancy-kanban"
   },
   {
+    "id": "yijing-oracle",
+    "name": "Yijing Oracle",
+    "author": "Johannes Kaindl",
+    "description": "Cast the I Ching (Yijing) in your vault: three-coin oracle with Wilhelm hexagram texts, readings saved as notes. Local-first, no cloud. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johannes-kaindl/yijing-oracle"
+  },
+  {
     "id": "agent-mcp",
     "name": "Agent MCP",
     "author": "Robert Spaans",
@@ -40526,7 +40540,7 @@
     "id": "section-variants",
     "name": "Section Variants",
     "author": "Gabriel Bacha",
-    "description": "Switch, compare, and manage parallel versions of Markdown sections within one note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep alternative drafts, translations, or audience versions of a section inside one Markdown note, and switch or compare them side by side. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/Obsidian-Section-Variants"
   },
   {
@@ -43529,7 +43543,7 @@
     "id": "prose-toolkit",
     "name": "Prose Toolkit",
     "author": "Gabriel Bacha",
-    "description": "Navigate, format, and extract sentences and highlights without leaving your note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Select, move, delete, and format by sentence, and extract Markdown highlights to clipboard or a new note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/Obsidian-Prose-Toolkit"
   },
   {
@@ -43543,7 +43557,7 @@
     "id": "bases-pill-colors",
     "name": "Bases Visuals",
     "author": "Gabriel Bacha",
-    "description": "Add Notion-style pill colors and conditional formatting to Base tables. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Notion-style pill colors, conditional formatting rules, and reusable table layouts for Obsidian Bases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/obsidian-base-visuals"
   },
   {
@@ -47057,7 +47071,7 @@
     "id": "run-in-background",
     "name": "Run in Background",
     "author": "Gabriel Bacha",
-    "description": "Keep vaults running in the background for quick access and continued Obsidian Sync. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Minimize Obsidian to the macOS menu bar or system tray so Obsidian Sync keeps running after you close a window. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/Obsidian-Run-in-background"
   },
   {
@@ -48737,7 +48751,7 @@
     "id": "folder-toolkit",
     "name": "Folder Toolkit",
     "author": "Gabriel Bacha",
-    "description": "Color, organize, hide, and temporarily focus folders in the file explorer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Color folders and notes, add cascading subtree borders, hide folders, and temporarily focus one folder tree in the file explorer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/Obsidian-Folder-Toolkit"
   },
   {
@@ -49068,13 +49082,6 @@
     "author": "n23eos",
     "description": "Pin a note as an always-on-top focus overlay with per-task stopwatch and emoji status. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "n23eos/obsidian-always-on-top-tasks"
-  },
-  {
-    "id": "communitynoteshub",
-    "name": "Notes hub",
-    "author": "stihi",
-    "description": "Browse, download, and publish knowledge packages shared by the community. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "s-t-i-h-i/notesHub-plugin"
   },
   {
     "id": "ledge",
@@ -71823,7 +71830,7 @@
     "id": "trash-explorer-for-sync",
     "name": "Trash Explorer for Sync",
     "author": "Gabriel Bacha",
-    "description": "Search, filter, preview and restore files deleted through Sync. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Search, filter, preview, and bulk restore or undelete files deleted through Obsidian Sync. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/Obsidian-Trash-Explorer-for-Sync"
   },
   {
@@ -75791,7 +75798,7 @@
   {
     "id": "sourcelayer-import",
     "name": "SourceLayer Import",
-    "author": "Tomas Meirim",
+    "author": "Kairos",
     "description": "Import a shared SourceLayer Map or selection into a new note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "troipt4/sourcelayer-obsidian-import"
   },
@@ -77241,7 +77248,7 @@
     "id": "better-search",
     "name": "Better Search",
     "author": "Gabriel Bacha",
-    "description": "Fast fuzzy search for notes, file names and content, VS Code-style. Typo-tolerant, word-prefix, exact and regex modes, results grouped by note with live preview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "VS Code-style fuzzy search and Omnisearch alternative. Typo-tolerant title and content search with grouped results and live preview. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gabrielbacha/Obsidian-Better-Search"
   },
   {
@@ -77829,7 +77836,14 @@
     "id": "cycletracker",
     "name": "CycleTracker",
     "author": "Anne Borcherding",
-    "description": "Record period starts and calculate cycle statistics. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Record your period dates and view statistics of your menstrual cycle - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "anneborcherding/cycletracker"
+  },
+  {
+    "id": "multiplayer",
+    "name": "Multiplayer",
+    "author": "dreamyskyline",
+    "description": "Live co-editing of a note or folder, end-to-end encrypted. Uses the network to reach a relay server. No account required. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abhaymettu/obsidian-multiplayer"
   }
 ]
