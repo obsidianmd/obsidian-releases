@@ -25655,13 +25655,6 @@
     "repo": "core-hn/pseudobsidian-ization"
   },
   {
-    "id": "codex-panel",
-    "name": "Codex Panel",
-    "author": "murashit",
-    "description": "Codex in your sidebar. ChatGPT Work for your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "murashit/codex-panel"
-  },
-  {
     "id": "spotify-sorter",
     "name": "Spotify Sorter",
     "author": "fleker",
@@ -27671,6 +27664,13 @@
     "repo": "adoom2017/memos-obsidian"
   },
   {
+    "id": "wechat-inbox-sync",
+    "name": "WeChat Inbox Sync",
+    "author": "Zhang Zhang",
+    "description": "Sync text, webpages, audio, and files from a WeChat mini program inbox into your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mingjuner123-spec/wechat-inbox-sync"
+  },
+  {
     "id": "obsidian-pretext",
     "name": "Pretext Optimizer",
     "author": "wuyifan-code",
@@ -27681,7 +27681,7 @@
     "id": "wrot",
     "name": "Wrot",
     "author": "Vill Yoshioka",
-    "description": "An Obsidian plugin for micro-journaling your day, one \"tweet\" at a time. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "An Obsidian plugin for logging your day the way you'd post a tweet. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "villyoshioka/Wrot"
   },
   {
@@ -67683,6 +67683,13 @@
     "repo": "manuelniehues/obsidian-inline-preview"
   },
   {
+    "id": "universe-view",
+    "name": "UniverseView",
+    "author": "Oliver G",
+    "description": "Turn your notes into a living world: timelines, family trees, realms and dynasties, maps with borders, and fantasy calendars. Written entirely by AI (Claude). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "stoutcrow/UniverseView"
+  },
+  {
     "id": "passage-index",
     "name": "Passage Index",
     "author": "Live A Quiet Life",
@@ -75369,6 +75376,13 @@
     "repo": "au2mater/obsidian-filedropper"
   },
   {
+    "id": "readdeck",
+    "name": "ReadDeck",
+    "author": "fjordor-dev",
+    "description": "A local book library, reading journal, and built-in EPUB reader for Obsidian. Find books, customize metadata, and keep ordinary Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fjordor-dev/readdeck"
+  },
+  {
     "id": "flashidian",
     "name": "Flashy",
     "author": "dimagious",
@@ -76839,13 +76853,6 @@
     "repo": "thinkaliker/obsidian-journal-sentiment-analysis"
   },
   {
-    "id": "verso-inline-ai",
-    "name": "Verso Inline AI",
-    "author": "JerryChan",
-    "description": "Document-native @ inline AI editing with rendered diffs, interactive HTML artifacts, and spatial Canvas orchestration. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jerrychaox/verso-inline-ai"
-  },
-  {
     "id": "lexora",
     "name": "Lexora",
     "author": "Baohua Yu",
@@ -77315,6 +77322,13 @@
     "repo": "tz8p4gw2ny-ux/yj-knowledge-base-sync"
   },
   {
+    "id": "object-oriented-notes",
+    "name": "Typed Links",
+    "author": "Amit K",
+    "description": "Type @<type> to link, create, or classify notes from your vault's own types/subtypes properties. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ak0r/object-oriented-notes"
+  },
+  {
     "id": "data-vars",
     "name": "Data Vars",
     "author": "Asaf Geva",
@@ -77518,13 +77532,6 @@
     "repo": "scottiebakana/obsidian-swipe-triage"
   },
   {
-    "id": "books-bible-study",
-    "name": "Books and Bible Study",
-    "author": "ryantaylor",
-    "description": "Bible study and reading: a Bible dictionary with hover definitions, family trees, a map of Bible places, a book library with a reading log, vault tools and a built-in theme. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ryansrolyat/books-bible-study"
-  },
-  {
     "id": "oopie",
     "name": "Oopie",
     "author": "mtsz",
@@ -77551,5 +77558,47 @@
     "author": "jacoryjin",
     "description": "Single-file Feishu-style multi-dimensional database with grid, kanban, dashboard views, and CSV/Markdown export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jacorycyjin/obsidian-jbase"
+  },
+  {
+    "id": "kodex-o",
+    "name": "KoDex.o",
+    "author": "gmleuning",
+    "description": "Korean dictionary panel with KRDict definitions, hanja breakdowns, Wiktionary etymology and Tatoeba examples. Turns any word into a vocabulary note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gmleuning/kodex.o"
+  },
+  {
+    "id": "text-to-map",
+    "name": "Text to Map",
+    "author": "Matthew",
+    "description": "Write a place name after @map and see it on a map, or get links to Google, Yandex, Baidu, Kakao, Apple, NAVER and other map services. No API key needed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matthew-pot/text-to-map"
+  },
+  {
+    "id": "tapescript",
+    "name": "Tapescript",
+    "author": "elab-studio",
+    "description": "Record voice notes and meetings, drop clickable timestamps while you listen or record, and replay any moment. Optional Pro transcription and AI summaries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "didrod205/tapescript"
+  },
+  {
+    "id": "html-frame",
+    "name": "HTML Frame",
+    "author": "Marcus Wu",
+    "description": "Render HTML files embedded in your notes as framed cards: isolated content, measured height, and a resizeable expanded viewer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "astudymachine/obsidian-html-frame"
+  },
+  {
+    "id": "daily-letters",
+    "name": "Daily Letters",
+    "author": "gockroft",
+    "description": "Set up and track a daily writing goal. Configure a log file destination and format. The log auto-updates as you write. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gcockroft/daily-letters"
+  },
+  {
+    "id": "tab-hover-preview",
+    "name": "Tab Hover Preview",
+    "author": "pramodexe",
+    "description": "Hover over a tab to see a small card with its title, folder and a thumbnail, like in a browser. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pramodexe/obsidian-tab-hover-preview"
   }
 ]
