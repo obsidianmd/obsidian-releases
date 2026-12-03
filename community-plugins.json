@@ -3752,6 +3752,13 @@
     "repo": "prncc/obsidian-repeat-plugin"
   },
   {
+    "id": "actions-uri",
+    "name": "Actions URI",
+    "author": "Carlo Zottmann",
+    "description": "Add additional `x-callback-url` endpoints to the app for common actions — it's a clean, super-charged addition to Obsidian URI.",
+    "repo": "czottmann/obsidian-actions-uri"
+  },
+  {
     "id": "obsidian-dynamic-background",
     "name": "Dynamic Background",
     "author": "samuelsong70",
@@ -8176,13 +8183,6 @@
     "repo": "adiron/obsidian-strip-internal-links"
   },
   {
-    "id": "git-file-explorer",
-    "name": "Git File Explorer",
-    "author": "mateusmolina",
-    "description": "Add relevant git information of detected git repositories to the file explorer.",
-    "repo": "mateusmolina/obsidian-git-file-explorer"
-  },
-  {
     "id": "imdb-sync",
     "name": "IMDb",
     "author": "aaachen",
@@ -8748,13 +8748,6 @@
     "author": "jinmugo",
     "description": "Quickly navigate to a specified \"parent\" page",
     "repo": "jinmugo/obsidian-go-up"
-  },
-  {
-    "id": "format-with-prettier",
-    "name": "Format with Prettier",
-    "author": "alexgavrusev",
-    "description": "Format files in your vault using Prettier.",
-    "repo": "alexgavrusev/obsidian-format-with-prettier"
   },
   {
     "id": "image-magician",
@@ -65184,13 +65177,6 @@
     "repo": "cynthia2023xy/obsidian-wechat-reader"
   },
   {
-    "id": "mcq-tracker",
-    "name": "MCQ Tracker",
-    "author": "Isaac Friedenson",
-    "description": "Multiple choice quiz and exam practice from your notes and PDFs: timed tests, confidence ratings, mistake tags and spaced repetition review. MCQ, FRQ and flashcards. Works offline; AI is optional. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ifriedenson/mcq-tracker"
-  },
-  {
     "id": "rho-network",
     "name": "Rho Network",
     "author": "clowsuzu",
@@ -78153,5 +78139,12 @@
     "author": "spingras",
     "description": "Readable-raw Markdown extras: colored spans, diff spans, key caps, progress bars, multi-state tasks and drawn callout boxes, single or side by side. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "spingras/hue-md-obsidian"
+  },
+  {
+    "id": "hover-blur",
+    "name": "Hover Blur",
+    "author": "Shawn Liu",
+    "description": "Hide your notes behind a blur with one click for privacy, and reveal a single line by hovering over it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xiaoqunliu/hover-blur"
   }
 ]
