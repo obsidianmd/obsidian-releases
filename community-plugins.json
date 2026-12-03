@@ -3752,13 +3752,6 @@
     "repo": "prncc/obsidian-repeat-plugin"
   },
   {
-    "id": "actions-uri",
-    "name": "Actions URI",
-    "author": "Carlo Zottmann",
-    "description": "Add additional `x-callback-url` endpoints to the app for common actions — it's a clean, super-charged addition to Obsidian URI.",
-    "repo": "czottmann/obsidian-actions-uri"
-  },
-  {
     "id": "obsidian-dynamic-background",
     "name": "Dynamic Background",
     "author": "samuelsong70",
@@ -68677,6 +68670,13 @@
     "repo": "yamanor/obsidian-inkmagix"
   },
   {
+    "id": "owla-butler",
+    "name": "OWLA Butler",
+    "author": "Filip",
+    "description": "Chat with Codex using your open note, selected text, images and vault context. Review edits before applying them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pilafdob/owla-butler"
+  },
+  {
     "id": "copy-color",
     "name": "Copy Color",
     "author": "NotAVirus",
@@ -69636,13 +69636,6 @@
     "repo": "tonypeonio/obsidian-exam-companion"
   },
   {
-    "id": "canvas-companion",
-    "name": "Canvas Companion",
-    "author": "Tony Peonio",
-    "description": "Sync your Canvas LMS assignments, due dates, grades and announcements into one note per course, a This week note and a calendar feed. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tonypeonio/obsidian-canvas-companion"
-  },
-  {
     "id": "target-copy",
     "name": "Target Copy",
     "author": "Tanjialin Labs",
@@ -69893,13 +69886,6 @@
     "author": "bratet",
     "description": "Import BOOX notebooks, calendar memos and book highlights as PDFs and Markdown, read straight from the BOOX tablet or from the BOOX cloud. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bratet/obsidian-boox-cloud-sync"
-  },
-  {
-    "id": "fellowship-companion",
-    "name": "Fellowship Companion",
-    "author": "Tony Peonio",
-    "description": "Track grants, fellowships and scholarships as notes: paste a call, get deadlines, eligibility, materials and letters in one note, a board of what is due, letter-request drafts and a local-model eligibility screen. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tonypeonio/obsidian-fellowship-companion"
   },
   {
     "id": "job-hunt-companion",
@@ -75327,13 +75313,6 @@
     "repo": "tiaguinho-code/ChemHover"
   },
   {
-    "id": "vault-to-site",
-    "name": "vault-to-site",
-    "author": "somebodil",
-    "description": "Build the notes you choose into a read-only website that looks like your vault and opens from a file. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "somebodil/vault-to-site"
-  },
-  {
     "id": "file-dropper",
     "name": "File Dropper",
     "author": "A B",
@@ -75794,6 +75773,13 @@
     "author": "jeremym",
     "description": "See the scripts and other files the app hides, start an AI in the right folder, and mark notes as written for you or for AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jeremym/obsidian-audience"
+  },
+  {
+    "id": "docs-mirror",
+    "name": "Docs Mirror",
+    "author": "Johannes Kaindl",
+    "description": "Mirrors the docs folders of many repos one-way into a small vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johannes-kaindl/docs-mirror"
   },
   {
     "id": "bambu-print-sync",
@@ -76331,7 +76317,7 @@
     "id": "note-cli",
     "name": "Neurodian",
     "author": "Matthew",
-    "description": "Chat with Claude Code, Codex or OpenRouter, with attachments and voice input, and choose whether each question and answer is written into any Markdown note as you go. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with Claude Code, Codex or OpenRouter, with attachments and voice input, choose whether exchanges are written into any Markdown note, and run AI actions on selected text. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "matthew-pot/neurodian"
   },
   {
@@ -77145,13 +77131,6 @@
     "author": "Kieron",
     "description": "Log time against your projects and show totals in dashboards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kier0nb/project-time-tracker"
-  },
-  {
-    "id": "atlas-portrait-stage",
-    "name": "Portrait Stage for Atlas VTT",
-    "author": "Wil",
-    "description": "Visual novel portraits over the Atlas VTT player view: spotlight, saved scenes, the game system's conditions with effects, and a turn portrait with health in combat. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wilastrea/portrait-stage-for-atlas-vtt"
   },
   {
     "id": "prismatica-recall",
@@ -78076,5 +78055,33 @@
     "author": "Michael Naumov",
     "description": "Opens the note that links to the current file, or lets you pick one when several do. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mnaoumov/obsidian-open-backlink-note"
+  },
+  {
+    "id": "eudic-reading-bridge",
+    "name": "Eudic Reading Bridge",
+    "author": "见刊刊",
+    "description": "Look up, translate, or read selected text in the Eudic app on macOS and save words to a Eudic vocabulary list. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "accept7/eudic-reading-bridge"
+  },
+  {
+    "id": "meal-journal",
+    "name": "Meal Journal",
+    "author": "rshift123",
+    "description": "拍照记录每餐，AI 估算热量与宏量营养素，自动写入当天笔记。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rshift123/obsidian_plugin_meal_journal"
+  },
+  {
+    "id": "tsuzuri",
+    "name": "Tsuzuri",
+    "author": "weitero",
+    "description": "Convert selected kana to romaji in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "weitero/tsuzuri"
+  },
+  {
+    "id": "better-better-word-count",
+    "name": "Better Better Word Count",
+    "author": "Saiki77",
+    "description": "Count words with your own rules in plain words, keep Better Word Count's stats history, and draw writing charts in notes and the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "saiki77/better-better-word-count"
   }
 ]
