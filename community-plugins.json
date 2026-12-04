@@ -32077,7 +32077,7 @@
     "id": "pds-sync",
     "name": "PDS Sync",
     "author": "moshyfawn",
-    "description": "Sync your vault to an atproto PDS - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your vault across devices through your Atmosphere account, end-to-end encrypted, and publish the notes you choose. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "moshyfawn/obsidian-pds-sync"
   },
   {
@@ -73444,6 +73444,13 @@
     "repo": "asdfghjkl524/obsidian-screenplay-md"
   },
   {
+    "id": "diary-cards",
+    "name": "Diary Cards",
+    "author": "YuunJiee",
+    "description": "View your daily notes as cards: month cards, a photo calendar, moods and quick one-line entries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yuunjiee/diary-cards"
+  },
+  {
     "id": "wuji-ledger",
     "name": "Wuji Ledger",
     "author": "celtiswang",
@@ -77154,6 +77161,13 @@
     "repo": "br1ghtburn/prismatica-recall"
   },
   {
+    "id": "reword",
+    "name": "Reword",
+    "author": "raiderj77",
+    "description": "Paraphrase academic writing in place: rework common phrases, swap in better synonyms, and search and insert passages from your own imported documents. Fully offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raiderj77/reword"
+  },
+  {
     "id": "waitforit-companion",
     "name": "Waitforit Companion",
     "author": "Collin",
@@ -77830,7 +77844,7 @@
     "name": "Copilot Step Log",
     "author": "w4lan",
     "description": "Log every Copilot agent run in a Steps History note with a change log per edit, and step back and forth through a note's versions from before and after each Copilot edit. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wylangao/copilot-step-log"
+    "repo": "wylangao/ai-obsidian-audit-trail"
   },
   {
     "id": "stenographer",
@@ -78060,7 +78074,7 @@
     "id": "pure-mark-map",
     "name": "PureMarkMap",
     "author": "donaldwuid",
-    "description": "Edit a Markdown note as a mind map, with arrows, summaries, and tables. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Edit Markdown notes as interactive mindmaps on desktop and mobile. A mindmap editor for outlining and brainstorming. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "donaldwuid/PureMarkMap"
   },
   {
@@ -78081,7 +78095,7 @@
     "id": "meal-journal",
     "name": "Meal Journal",
     "author": "rshift123",
-    "description": "拍照记录每餐，AI 估算热量与宏量营养素，自动写入当天笔记。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Snap photos of your meals, let AI estimate calories and macros, and automatically log them into your daily Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rshift123/obsidian_plugin_meal_journal"
   },
   {
@@ -78211,17 +78225,31 @@
     "repo": "yizhi-q/obsidian-course-wiki"
   },
   {
-    "id": "notes-columns",
-    "name": "Notes Columns",
-    "author": "Joel Gaff",
-    "description": "Apple Notes-style folder and note list columns: browse folders, see notes grouped by date with previews, and sort by edited, created or title. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "joelgaff/notes-columns"
-  },
-  {
     "id": "file-explorer-groups",
     "name": "File Explorer Groups",
     "author": "Top Tier Content",
     "description": "Show top-level folders as named group banners in the file explorer, with optional drag-and-drop ordering. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "top-tier-content/file-explorer-groups"
+  },
+  {
+    "id": "typecho-smart-publisher",
+    "name": "Typecho Smart Publisher",
+    "author": "INTO",
+    "description": "Publish notes to Typecho via XML-RPC with local auto-classification, secret scanning, page-overwrite protection, and automatic image upload. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lntomf/typecho-smart-publisher"
+  },
+  {
+    "id": "short-notes",
+    "name": "Short Notes",
+    "author": "kamijoucen",
+    "description": "随手记录短笔记，按正文和日期查找。 Capture Markdown notes and find them by text and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kamijoucen/obsidian-short-notes"
+  },
+  {
+    "id": "pomo-tasks",
+    "name": "Pomo Tasks",
+    "author": "Kenneth Smith Gathuru",
+    "description": "Pomodoro countdown timer panel for vault tasks with a macOS menu bar indicator. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kgathuru/pomo-tasks"
   }
 ]
