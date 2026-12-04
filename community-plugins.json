@@ -16926,13 +16926,6 @@
     "repo": "dsokolov/goboard"
   },
   {
-    "id": "rss-dashboard",
-    "name": "RSS Dashboard",
-    "author": "amatya-aditya",
-    "description": "A dashboard for organizing and consuming RSS feeds, YouTube channels, and podcasts with smart tagging, media playback, and seamless content flow.",
-    "repo": "amatya-aditya/obsidian-rss-dashboard"
-  },
-  {
     "id": "connections",
     "name": "Connections",
     "author": "evancleve",
@@ -22251,13 +22244,6 @@
     "author": "eugeny-dementev",
     "description": "Generate AI agent briefs from the current note using path-based templates and task extraction. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eugeny-dementev/briefmaker"
-  },
-  {
-    "id": "knox-sync",
-    "name": "Knox Sync",
-    "author": "trinitytime",
-    "description": "Sync your vault with knox portal. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "trinitytime/knox-sync-plugin"
   },
   {
     "id": "lm-studio-connect",
@@ -28817,6 +28803,13 @@
     "author": "greedyhao",
     "description": "一键发布 Obsidian 笔记到微信公众号等平台 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "greedyhao/obsidian-note-to-public"
+  },
+  {
+    "id": "semlink",
+    "name": "Semlink",
+    "author": "ouzhongyuan",
+    "description": "Chat with your notes using AI and semantic search. Find past research, pick up projects, and build outlines with citations. Connect Claude, Codex, and other AI tools through MCP. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ouou365/Semlink"
   },
   {
     "id": "semantic-todoist-sync",
@@ -66747,7 +66740,7 @@
   {
     "id": "t-three-code",
     "name": "T3 Code",
-    "author": "jslepx",
+    "author": "749-boop",
     "description": "Bring T3 Code into Obsidian. Send notes as prompts, stream replies into the editor, and more. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "7bgsbm749g-boop/t3-obsidian"
   },
@@ -72324,13 +72317,6 @@
     "repo": "amitgiri0001/tidy-notes"
   },
   {
-    "id": "verbex",
-    "name": "Verbex",
-    "author": "everydaymind",
-    "description": "AI agent for document work that uses your vault as its workspace: grounded answers, tool-based facts, and edits you approve and can restore. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "everydaymind/obsidian-verbex"
-  },
-  {
     "id": "path-to-prod",
     "name": "Path to Prod",
     "author": "Alexandre Charbit",
@@ -77778,10 +77764,10 @@
   },
   {
     "id": "related-reel",
-    "name": "Related Reel",
+    "name": "Related Carousel",
     "author": "Matthew",
     "description": "Swipe through the notes related to the current one, one at a time. Links and tags are combined into one network to rank related notes, and hub notes appear on the other side. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matthew-pot/obsidian-related-reel"
+    "repo": "matthew-pot/obsidian-related-carousel"
   },
   {
     "id": "linvau",
@@ -78134,6 +78120,13 @@
     "repo": "confidentialn/excoris-sync"
   },
   {
+    "id": "highlight-todays-date",
+    "name": "Highlight Todays Date",
+    "author": "simplgy",
+    "description": "Automatically highlights occurrences of today's date across all notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "simplgy/obsidian-highlight-todays-date"
+  },
+  {
     "id": "hue-md",
     "name": "Hue MD",
     "author": "spingras",
@@ -78153,5 +78146,19 @@
     "author": "Dex Devlon",
     "description": "Carry editable reMarkable handwriting into a revised PDF from your vault using Weft. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bxff/weft-pdf-revisions"
+  },
+  {
+    "id": "audio-deck",
+    "name": "Audio Deck",
+    "author": "MarxMitX",
+    "description": "Play music, ambiance and sound effects from your vault in a sidebar soundboard for game masters, with playlists, fades and loops. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "marxmitx/obsidian-audio-deck"
+  },
+  {
+    "id": "tubs-renderer",
+    "name": "TUBS Renderer",
+    "author": "Rupel",
+    "description": "Render TUBS (Time Unit Box System) rhythm grids from tubs code blocks, with click-to-play synthesized audio. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rupel190/tubs-renderer"
   }
 ]
