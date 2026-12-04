@@ -18074,13 +18074,6 @@
     "repo": "stefmf/vault-pulse"
   },
   {
-    "id": "mcp-tools-istefox",
-    "name": "MCP Connector",
-    "author": "istefox",
-    "description": "Connect MCP-compatible clients (Claude Desktop, Claude Code, Cline) to your vault with semantic search, templates, file management and gated command execution. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "istefox/obsidian-mcp-connector"
-  },
-  {
     "id": "enhanced-search-replace",
     "name": "Enhanced search and replace",
     "author": "liuhaoxd",
@@ -47236,6 +47229,13 @@
     "repo": "xavifernando/deep-study-lookup"
   },
   {
+    "id": "journal-sync-bridge",
+    "name": "Journal Sync",
+    "author": "LinYun",
+    "description": "在 Obsidian 中记录日记并发布到 flomo、Telegram、Mastodon、Misskey 和 Notion，无需额外后端服务。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "linyunerr/Journal-Sync"
+  },
+  {
     "id": "llm-lab",
     "name": "LLM Lab",
     "author": "Johannes Kaindl",
@@ -51459,7 +51459,7 @@
   {
     "id": "format-convert-copy",
     "name": "Format Convert Copy",
-    "author": "shallow1992",
+    "author": "shallow",
     "description": "Convert selected Markdown text or active notes into Slack, Discord, and WhatsApp formats, or copy as raw Markdown with one tap. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shallow-products/obsidian-format-convert-copy"
   },
@@ -55267,7 +55267,7 @@
   {
     "id": "page-flow",
     "name": "Page Flow",
-    "author": "shallow1992",
+    "author": "shallow",
     "description": "Scroll notes page-by-page and transition to the next file with single hotkeys. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shallow-products/obsidian-page-flow"
   },
@@ -57288,6 +57288,13 @@
     "repo": "jonathanharris15/Groundwork"
   },
   {
+    "id": "automatic-mood-history",
+    "name": "Automatic Mood History",
+    "author": "remriel",
+    "description": "Local-first mood history dashboard for dated Obsidian notes, with optional Groq analysis. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "remriel/automatic-mood-history"
+  },
+  {
     "id": "obtion",
     "name": "Notebase",
     "author": "hakubisual",
@@ -58294,6 +58301,13 @@
     "author": "clouvra",
     "description": "Watch your AI coding agent work as live activity on a real MRI brain: sessions, subagents, every tool call and its result. Works with Claude Code for now. Local only; uses no tokens. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mucahitkumlay/agent-brain"
+  },
+  {
+    "id": "default-fold-properties",
+    "name": "Default Fold Properties",
+    "author": "shallow",
+    "description": "Fold frontmatter properties by default when opening notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shallow-products/obsidian-default-fold-properties"
   },
   {
     "id": "still",
@@ -65524,7 +65538,7 @@
     "name": "Notepad",
     "author": "diyar947",
     "description": "A tabbed sidebar with a scratch page, clipboard history and your Timebox sessions, with customizable colors. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "diyar4772/obsidian-notepad"
+    "repo": "diyar947/obsidian-notepad"
   },
   {
     "id": "hitppt-connect",
@@ -67912,13 +67926,6 @@
     "author": "Hamza Martin",
     "description": "Build complex circuits and run live simulations on all devices. Smart wire routing, 72 symbols and custom blocks. Embed circuits in your notes, or export as SVG/PNG. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hamzamrtn/logic-electric-circuit-builder"
-  },
-  {
-    "id": "roll-initiative",
-    "name": "Roll for Initiative",
-    "author": "Marek Meissner",
-    "description": "Initiative tracker that keeps the fight as plain text in your note. Reads statblocks, live-syncs HP and conditions with character sheets, and supports D&D 5e (2024) and Cyberpunk RED. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "majsnic/Roll-for-Initiative"
   },
   {
     "id": "mind-tree",
@@ -72091,6 +72098,13 @@
     "author": "Ricey",
     "description": "Repair LaTeX formatting when pasting content and review repairs in Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zgrx/md-format-tool"
+  },
+  {
+    "id": "koding",
+    "name": "Koding",
+    "author": "gmleuning",
+    "description": "A study desk built around one activity: making a short voice note for someone who will hear it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gmleuning/Koding"
   },
   {
     "id": "audio-loop-player",
@@ -78433,5 +78447,40 @@
     "author": "Dominik Bach",
     "description": "His integrations as a dashboard: in place, in progress and not yet started, what each waits on and what needs him, and each one's prompt trail as its page. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mit-bach/integrations"
+  },
+  {
+    "id": "lexdays",
+    "name": "LexDays",
+    "author": "Lynnx",
+    "description": "Turn daily notes into a paper-style planner: today, weekly, monthly and five-year views, tasks, events, habits and mood. Every change stays in your Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lynn-x/LexDays"
+  },
+  {
+    "id": "prompt-queue",
+    "name": "Prompt Queue",
+    "author": "Dominik Bach",
+    "description": "Write a prompt where you are, pick the agent, and Berth delivers it when the agent is ready or at a time you set. A panel lists what's waiting, with Cancel; a selection in any note can be sent too. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mit-bach/prompt-queue"
+  },
+  {
+    "id": "meeting-routes",
+    "name": "Meeting Routes",
+    "author": "Dominik Bach",
+    "description": "A live dashboard of the tasks that come out of meetings: what waits on you, what is in flight, each agent's line, and what is due. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mit-bach/meeting-routes"
+  },
+  {
+    "id": "open-items",
+    "name": "Open Operations",
+    "author": "Dominik Bach",
+    "description": "His open items as a dashboard: what's on him, what's high, overdue, waiting and owed, his focus groups first, every item one click away. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mit-bach/open-items"
+  },
+  {
+    "id": "slack-dashboard",
+    "name": "Threads",
+    "author": "Dominik Bach",
+    "description": "One current thread, his reply marked, and beside it the work that thread is about. A finding stays apart from that work. Other threads with the same person or the same channel are links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mit-bach/slack-dashboard"
   }
 ]
