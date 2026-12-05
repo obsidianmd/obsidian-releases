@@ -39144,13 +39144,6 @@
     "repo": "skylernorgaard/obsidian-bible-journal-plugin"
   },
   {
-    "id": "ishibashi-web-clipper-next",
-    "name": "Ishibashi Web Clipper V2",
-    "author": "IshibashiCustomize",
-    "description": "Saves user-shared web links as local Markdown notes without fetching page content or metadata. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ishibashi-c/ishibashi-web-clipper-v2"
-  },
-  {
     "id": "akbun-notion-sync",
     "name": "Akbun Notion Sync",
     "author": "choisungwook",
@@ -44347,7 +44340,7 @@
   {
     "id": "table-csv",
     "name": "TableCSV",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Open or create CSV and TSV as tables. Filter without changing the file. Select cells for sum, average, and count. Pin last row or first column. Copy, cut, paste. Paste entire table. Offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/table-csv"
   },
@@ -46230,7 +46223,7 @@
   {
     "id": "k-tech-heading-jump-fix",
     "name": "Heading Jump Fix",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Auto-correct scroll after outline, search, wikilink, heading, and block-reference jumps from click or keyboard, including Reading view. Unfolds folded headings at the jump target. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/k-tech-heading-jump-fix"
   },
@@ -46713,7 +46706,7 @@
   {
     "id": "k-tech-update-guard",
     "name": "K-Tech Update Guard",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Check community plugin and theme updates on demand, then install only the ones you select. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/k-tech-update-guard"
   },
@@ -48435,7 +48428,7 @@
   {
     "id": "copy-guard",
     "name": "CopyGuard",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Find sync-conflict copies, empty files, empty folders, and leftover temp files. Compare with the original (name-only if bytes match). Restore from the Trash Box. Two-step delete. Does not merge - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/copy-guard"
   },
@@ -49527,7 +49520,7 @@
   {
     "id": "tidy-paste",
     "name": "TidyPaste",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Clean text pasted from Word, a web selection, or a PDF copy into readable Markdown. Keeps headings, lists, and marker colors as six-color highlights. Does not open office or PDF files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/tidy-paste"
   },
@@ -53468,7 +53461,7 @@
   {
     "id": "k-tech-vault-atlas",
     "name": "K-Tech Vault Atlas",
-    "author": "k-tech-studio",
+    "author": "k-tech-Lab",
     "description": "Scan folder and hub (MOC) layout. Spot gaps, toggle hubs, fix parent and entry links, see notes missing from a hub list. Protect hand-written hubs. Deep Scan when structure changes. Offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/K-Tech-Vault-Atlas"
   },
@@ -77318,7 +77311,7 @@
     "id": "folder-board",
     "name": "Folder Board",
     "author": "jawoojo",
-    "description": "Browse and organize your vault in a keyboard-first 2D folder dashboard with multi-column flow, drag-split grid cards, instant quick edit, and drag-and-drop organizing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Replace the single-column file explorer with a keyboard-first 2D explorer featuring multi-column flow, drag-split grid cards, quick edit, and drag-and-drop. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jawoojo/folder-board"
   },
   {
@@ -78578,7 +78571,7 @@
     "id": "loom-personal",
     "name": "Loom-Scroll",
     "author": "bigmamachocolate",
-    "description": "Find a note or park a thought from one box on a Home page, with moments from your own notes shown under it. Add an optional AI to ask your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A Home page for your vault: find a note or park a thought from one box, then scroll a feed of moments, pictures and clips from your own notes. On desktop and phone. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bigmamachocolate/loom-scroll"
   },
   {
@@ -78757,6 +78750,13 @@
     "repo": "yunweilu/research-tree-plugin"
   },
   {
+    "id": "paper-manager-plus",
+    "name": "Paper Manager++",
+    "author": "Philip Müller",
+    "description": "Organize, import and summarize scientific papers: a paper table for Bases, collections, import from links, titles and bibliographies, PDF handling, BibTeX, and optional LLM summaries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "muelphil/obsidian-paper-manager"
+  },
+  {
     "id": "task-matrix-eisenhower",
     "name": "Task Matrix",
     "author": "denka-nicee",
@@ -78766,8 +78766,29 @@
   {
     "id": "delemin",
     "name": "delemin",
-    "author": "Jeppe Krog Rasmussen",
+    "author": "delemin",
     "description": "Danish company data from the official registers in your notes: key figures, financial strength, owners and management by company name or CVR number. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "delemin-dk/obsidian-delemin"
+  },
+  {
+    "id": "voice-type",
+    "name": "Avak",
+    "author": "singhaf9270",
+    "description": "Avak is an offline speech-to-text plugin with live dictation, audio-file transcription, meeting recording, and direct Markdown note saving. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "singhaf9270/Obsidian--Avak"
+  },
+  {
+    "id": "inline-kanban",
+    "name": "Inline Kanban",
+    "author": "Zhan Ye",
+    "description": "Render a kanban board inside a normal Markdown note from a code block, keeping the file as plain Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rowenazhanye/obsidian-inline-kanban"
+  },
+  {
+    "id": "code-reader",
+    "name": "Code Reader",
+    "author": "olegg90",
+    "description": "Open code and plain-text files such as py, js, json and yaml read-only, with syntax highlighting when the language is known. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "olegg90/obsidian-code-reader-plg"
   }
 ]
