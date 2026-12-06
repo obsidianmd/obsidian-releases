@@ -70,6 +70,13 @@
     "repo": "mrjackphil/obsidian-text-expand"
   },
   {
+    "id": "todoist-sync-plugin",
+    "name": "Todoist Sync",
+    "author": "jamiebrynes7",
+    "description": "Materialize Todoist tasks within your notes.",
+    "repo": "jamiebrynes7/obsidian-todoist-plugin"
+  },
+  {
     "id": "obsidian-vimrc-support",
     "name": "Vimrc Support",
     "author": "esm7",
@@ -51597,13 +51604,6 @@
     "repo": "pubcyberry/obsidian-google-cal-sync"
   },
   {
-    "id": "trello-vault-sync",
-    "name": "Trello Vault Sync",
-    "author": "Az-nan Triks",
-    "description": "Two-way Trello sync (note, vault and folder scope), link auditing and card matching for worldbuilding vaults. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "aznan-triks/trello-vault-sync"
-  },
-  {
     "id": "share-md",
     "name": "Share MD",
     "author": "高正杰",
@@ -65201,7 +65201,7 @@
     "id": "markdownpoint",
     "name": "MarkdownPoint",
     "author": "MarkdownPoint",
-    "description": "MarkdownPoint and its companion plugin for Obsidian are the best combination for modern presentations. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Create modern presentations with MarkdownPoint and its free companion apps for Mac and Windows. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "markdownpoint/markdownpoint-obsidian"
   },
   {
@@ -69235,6 +69235,13 @@
     "author": "jiaqian",
     "description": "Syncs files above the 5 MB sync limit through your own Cloudflare R2 or S3-compatible bucket. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bogghi/vault-big-file"
+  },
+  {
+    "id": "gjetr",
+    "name": "Gjetr",
+    "author": "Lasse Jellum",
+    "description": "Run persistent agents in your vault locally or remotely using herdr or herdr-core. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nytafar/obsidian-herdr"
   },
   {
     "id": "journal-hub",
@@ -78722,6 +78729,13 @@
     "repo": "theocerveralede/obsidian-stickytop-notes"
   },
   {
+    "id": "openproject-sync",
+    "name": "OpenProject Sync",
+    "author": "IzzDarki",
+    "description": "Sync OpenProject work packages, attributes, and Markdown descriptions with your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "izzdarki/obsidian-openproject-sync"
+  },
+  {
     "id": "personal-gym-log",
     "name": "Personal Gym Log",
     "author": "Andras Szucs",
@@ -78790,5 +78804,26 @@
     "author": "olegg90",
     "description": "Open code and plain-text files such as py, js, json and yaml read-only, with syntax highlighting when the language is known. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "olegg90/obsidian-code-reader-plg"
+  },
+  {
+    "id": "html-study-reader",
+    "name": "HTML Study Reader",
+    "author": "Vop",
+    "description": "Read local HTML, highlight passages, add notes, and optionally sync plain paragraph edits to matching Markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "632764752j-png/html-study-reader"
+  },
+  {
+    "id": "bevia-navigator",
+    "name": "Bevia Navigator",
+    "author": "JB",
+    "description": "Connects your notes for you: what agrees, what changed and where each idea came from, as links in your vault. Then use it as private AI memory. Needs the free Bevia app. Stays on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "neuroverseos/bevia-navigator"
+  },
+  {
+    "id": "zotero-local-link",
+    "name": "Zotero Local Link",
+    "author": "Jeff Parks",
+    "description": "Search your local Zotero library and insert links to items. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jeffreyparks/zotero-local-link"
   }
 ]
