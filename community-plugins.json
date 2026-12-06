@@ -49336,13 +49336,6 @@
     "repo": "ther4iner/obsidian-citation-graph"
   },
   {
-    "id": "folder-pin-view",
-    "name": "Folder Pin View",
-    "author": "CH",
-    "description": "Pin folders to a custom file tree view. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cimuyang/folder-pin-view"
-  },
-  {
     "id": "journals-aware-rollover-todos",
     "name": "Journals Aware Rollover Todos",
     "author": "Asef Hossain Khan",
@@ -51602,6 +51595,13 @@
     "author": "PubCyBerry",
     "description": "Two-way Google Calendar in a code block, plus task notes mirrored to Google Tasks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pubcyberry/obsidian-google-cal-sync"
+  },
+  {
+    "id": "trello-vault-sync",
+    "name": "Trello Vault Sync",
+    "author": "Az-nan Triks",
+    "description": "Two-way Trello sync (note, vault and folder scope), link auditing and card matching for worldbuilding vaults. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aznan-triks/trello-vault-sync"
   },
   {
     "id": "share-md",
@@ -72558,7 +72558,7 @@
     "id": "components",
     "name": "Components",
     "author": "Raindown",
-    "description": "Reusable templates for your notes that stay up to date. Write a component once in Markdown, give it different arguments in each note and edit it to update every note that uses it - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Reusable templates for your notes that stay up to date. Write a component once in Markdown and give it different arguments in each note. Edit it and every note that uses it updates - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rainpour/obsidian-components"
   },
   {
@@ -73713,7 +73713,7 @@
     "id": "tasklines",
     "name": "Tasklines",
     "author": "Casazium",
-    "description": "Show inline checkbox tasks in Bases as a table, a board, an urgent-and-important matrix or a calendar, with each note's properties as columns. Filter, sort, group, color, tick and edit tasks in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Show inline checkbox tasks in Bases as a table, board, urgent-and-important matrix, calendar or timeline, with each note's properties as columns. Filter, sort, group, color, tick and edit in place. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "casazium/tasklines"
   },
   {
@@ -77784,6 +77784,13 @@
     "repo": "anneborcherding/cycletracker"
   },
   {
+    "id": "multiplayer",
+    "name": "Coedit",
+    "author": "dreamyskyline",
+    "description": "Live co-editing of a note or folder, end-to-end encrypted. Uses the network to reach a relay server. No account required. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abhaymettu/obsidian-multiplayer"
+  },
+  {
     "id": "shared-drive-refresh",
     "name": "Shared Drive Refresh",
     "author": "Grub Basket",
@@ -78825,5 +78832,40 @@
     "author": "Jeff Parks",
     "description": "Search your local Zotero library and insert links to items. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jeffreyparks/zotero-local-link"
+  },
+  {
+    "id": "mneme",
+    "name": "Mneme",
+    "author": "sangreprimitiva",
+    "description": "A chronological thought archive with calendar, search, and native Markdown editing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sangreprimitiva/obsidian-mneme"
+  },
+  {
+    "id": "github-app-sync",
+    "name": "GitHub App Sync",
+    "author": "sangreprimitiva",
+    "description": "Sync your vault with a private GitHub repository using a GitHub App and the REST API. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sangreprimitiva/obsidian-github-app-sync"
+  },
+  {
+    "id": "ai-workspace",
+    "name": "AI Workspace",
+    "author": "Augusto Mendes",
+    "description": "Connect local AI agents to your vault through the Agent Client Protocol (ACP) with live chat, tool approvals, and note rollback. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "munraitoo13/obsidian-ai-workspace"
+  },
+  {
+    "id": "ai-tag-suggestion",
+    "name": "AI Tag Suggestions",
+    "author": "tstsukahara",
+    "description": "Suggest tags from important terms and named entities in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tstsukahara/obsidian-ai-tag-suggestion"
+  },
+  {
+    "id": "alt-text-checker",
+    "name": "Alt Text Checker",
+    "author": "Atlas Creative",
+    "description": "Find images in your notes with missing, file name or generic alt text, write a description once, and save it into every place the image is used. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-alt-text-checker"
   }
 ]
