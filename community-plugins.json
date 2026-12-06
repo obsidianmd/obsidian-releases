@@ -18088,6 +18088,13 @@
     "repo": "stefmf/vault-pulse"
   },
   {
+    "id": "mcp-tools-istefox",
+    "name": "MCP Connector",
+    "author": "istefox",
+    "description": "Connect MCP-compatible clients (Claude Desktop, Claude Code, Cline) to your vault with semantic search, templates, file management and gated command execution. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "istefox/obsidian-mcp-connector"
+  },
+  {
     "id": "enhanced-search-replace",
     "name": "Enhanced search and replace",
     "author": "liuhaoxd",
@@ -27755,13 +27762,6 @@
     "repo": "marten-ti/obsidian-tagline"
   },
   {
-    "id": "randomness",
-    "name": "Randomness",
-    "author": "Obsidian TTRPG Community",
-    "description": "Random generator engine. Render `randomness` codeblocks inline with rich text output, plus support for legacy Inspiration Pad Pro 3 .ipt files. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "obsidian-ttrpg-community/Randomness"
-  },
-  {
     "id": "seafile-continued",
     "name": "Seafile Sync",
     "author": "ryanravn",
@@ -29510,13 +29510,6 @@
     "author": "Jayce",
     "description": "Smart review system based on Obsidian Properties / YAML frontmatter with Review Center, spaced review feedback, history, and AI payload export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jaycelu/Smart-Review"
-  },
-  {
-    "id": "made-up-words",
-    "name": "Made Up Words",
-    "author": "Obsidian TTRPG Community",
-    "description": "A dictionary for the words you've made up. Browse, search, and look up your invented vocabulary across multiple languages, with hover tooltips and a side-panel lexicon. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "obsidian-ttrpg-community/Made-Up-Words"
   },
   {
     "id": "english-learning-assistant",
@@ -77808,7 +77801,7 @@
     "id": "related-reel",
     "name": "Related Carousel",
     "author": "Matthew",
-    "description": "Swipe through the notes related to the current one, one at a time. Links and tags are combined into one network to rank related notes, and hub notes appear on the other side. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Swipe through the notes related to the current one, one at a time. Links, tags and title words are combined into one network to rank related notes, and hub notes appear on the other side. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "matthew-pot/obsidian-related-carousel"
   },
   {
@@ -79028,5 +79021,19 @@
     "author": "Konstantin",
     "description": "Moving dots along Canvas edges. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "costynus/canvas-flow-dots"
+  },
+  {
+    "id": "just-simple-post-quantum-cipher",
+    "name": "Just Simple Post Quantum Notes",
+    "author": "David Hurt",
+    "description": "Create and edit encrypted Markdown notes with a passphrase and post-quantum key encapsulation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "davidhurtadoai/just-simple-post-quantum-notes"
+  },
+  {
+    "id": "gameeer",
+    "name": "Gameeer",
+    "author": "Joe Hou",
+    "description": "Track and browse your Steam, PlayStation, Nintendo Switch, and Xbox game libraries inside Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "houjoe0829/obsidian-gameeer"
   }
 ]
