@@ -1729,6 +1729,13 @@
     "repo": "luckman212/obsidian-reset-font-size"
   },
   {
+    "id": "podcast-note",
+    "name": "Podcast Note",
+    "author": "marcjulianschwarz",
+    "description": "Podcast Note lets you automatically add podcast information to your notes.",
+    "repo": "marcjulianschwarz/obsidian-podcast-note"
+  },
+  {
     "id": "obsidian-stille",
     "name": "Stille",
     "author": "michaellee",
@@ -68554,7 +68561,7 @@
     "id": "tag-scope",
     "name": "Tag Scope",
     "author": "TonyKurts",
-    "description": "Search notes through progressive tag filtering. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Find notes by progressively narrowing your search with tag filters. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tonykurts/obsidian-tag-scope"
   },
   {
@@ -77742,13 +77749,6 @@
     "repo": "kevinmil54/obsidian-metalogue"
   },
   {
-    "id": "jp-uml",
-    "name": "JP UML Diagrams",
-    "author": "i-ueda",
-    "description": "Mermaid ベースの記法で、フローチャートとシーケンス図を日本語で書きやすく描きます。Draw flowcharts and sequence diagrams with a Mermaid-based syntax that is easy to write in Japanese. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "0510utree/jp-uml"
-  },
-  {
     "id": "voice-cloud-sync",
     "name": "Voice Cloud Sync",
     "author": "bdlemos",
@@ -79119,5 +79119,26 @@
     "author": "koooyooo",
     "description": "An angel and a devil read your note and banter about it. Uses your own Gemini API key. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "koooyooo/angel-and-devil-obsidian"
+  },
+  {
+    "id": "spaced-writing",
+    "name": "Spaced Writing",
+    "author": "Liam Gour",
+    "description": "Spaced repetition by writing. Each review asks about a topic note in a new way, then shows the note so you can check yourself. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "virus7976/obsidian-spaced-witing-repetition"
+  },
+  {
+    "id": "access-keys",
+    "name": "Access Keys",
+    "author": "Michael Naumov",
+    "description": "Activates buttons, toggles, dropdowns and fields with Alt+letter access keys, in modals, menus and the workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mnaoumov/obsidian-access-keys"
+  },
+  {
+    "id": "vault-caretaker",
+    "name": "Vault Caretaker",
+    "author": "Michael Naumov",
+    "description": "Catches a broken link or a broken frontmatter the moment it breaks, fixes what is unambiguous, and lists every vault problem in one view with quick fixes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mnaoumov/obsidian-vault-caretaker"
   }
 ]
