@@ -37478,13 +37478,6 @@
     "repo": "vladb-evs/obsidian-folder-backlink"
   },
   {
-    "id": "google-selection-translate",
-    "name": "Google Selection Translate",
-    "author": "JunweiHu0",
-    "description": "Select text in any note and instantly see its Google translation in a side panel. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "junweihu0/obsidian-google-translate"
-  },
-  {
     "id": "property-values-browser",
     "name": "Property Values Browser",
     "author": "Soulbits",
@@ -68929,6 +68922,13 @@
     "repo": "bathert/obsidian-folder-mindmap"
   },
   {
+    "id": "take-the-floor",
+    "name": "Take the Floor",
+    "author": "Jorrit van der Heide",
+    "description": "Present a note as slides, with its links turned into real citations and your speaker notes on your own screen. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jorritvanderheide/obsidian-take-the-floor"
+  },
+  {
     "id": "better-images",
     "name": "Better Images",
     "author": "mkrullmann",
@@ -78862,13 +78862,6 @@
     "repo": "muelphil/obsidian-paper-manager"
   },
   {
-    "id": "task-matrix-eisenhower",
-    "name": "Task Matrix",
-    "author": "denka-nicee",
-    "description": "Eisenhower matrix and auto-sorted task lists from your Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "denka-nicee/tasks-matrix"
-  },
-  {
     "id": "delemin",
     "name": "delemin",
     "author": "delemin",
@@ -79229,7 +79222,7 @@
     "id": "forecast-journal",
     "name": "Forecast Journal",
     "author": "Casazium",
-    "description": "Record your probability forecasts, benchmark them against live Kalshi and Polymarket prices, auto-resolve from the market, and track your calibration. Read-only, no accounts or API keys. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Record your probability forecasts, benchmark them against live Kalshi, Polymarket and Manifold prices, auto-resolve from the market, and track your calibration. Read-only, no accounts or API keys. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "casazium/obsidian-forecast-journal"
   },
   {
@@ -79238,13 +79231,6 @@
     "author": "0xspy",
     "description": "Read and annotate PDFs in dark or yellow mode, share Excalidraw drawings, and study with friends using local rooms, chat, and live voice. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gobloxy/MarginFolk"
-  },
-  {
-    "id": "code-notes",
-    "name": "Code Notes",
-    "author": "Ali Can Keskin",
-    "description": "Link notes to code: hover cards, a code panel with the notes for each file, and broken link checks. Reads contexture codemaps. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ackeskin/code-notes"
   },
   {
     "id": "weekly-journal-pilot",
@@ -79313,19 +79299,19 @@
     "id": "vault-perspectives",
     "name": "Vault Perspectives",
     "author": "Marshall",
-    "description": "Save named views of your vault and switch the File Explorer between them: show only chosen folders, or match folders, file names and properties automatically. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Show only the folders you need in the File Explorer: save named perspectives, switch in one click, or match folders, file names and properties automatically. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zyx954/obsidian-vault-perspectives"
   },
   {
     "id": "navigation-stack-view",
-    "name": "Navigation Stack View",
+    "name": "Navigation History",
     "author": "Marshall",
     "description": "Show your back/forward navigation history as a clickable stack in the sidebar, jump to any entry, and toggle between the last two notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zyx954/obsidian-navigation-stack-view"
   },
   {
     "id": "github-remote-live-view",
-    "name": "GitHub Remote Live View",
+    "name": "GitHub Repo Browser",
     "author": "Marshall",
     "description": "Browse GitHub repositories in a side panel with rendered Markdown, an outline, live polling for new commits, optional editing and committing, and mapping to local vault folders. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zyx954/obsidian-github-remote-live-view"
@@ -79336,6 +79322,13 @@
     "author": "Marshall",
     "description": "Compare two versions of a note side by side as rendered Markdown, with aligned blocks, word-level highlights, hidden formatting-only changes and per-block revert. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zyx954/obsidian-rendered-note-diff"
+  },
+  {
+    "id": "seasonal-ambience",
+    "name": "seasonal ambience",
+    "author": "woodamsclark",
+    "description": "add spring rain, winter snow, autumn leaves, and summer growth to obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "woodamsclark/seasonal-ambience"
   },
   {
     "id": "pocket-dashboard",
@@ -79359,8 +79352,15 @@
     "repo": "zyx954/obsidian-favorite-commands-palette"
   },
   {
+    "id": "note-external-archive",
+    "name": "Archive Outside Vault",
+    "author": "Marshall",
+    "description": "Archive notes and folders outside your vault into an external mirror folder, verified byte-for-byte before removal, with pointer notes for linked notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zyx954/obsidian-note-external-archive"
+  },
+  {
     "id": "external-attachment-file-uri",
-    "name": "External Attachment File URI",
+    "name": "Attachments Outside Vault",
     "author": "Marshall",
     "description": "Save pasted and dropped attachments to a folder outside your vault, insert file:/// links, check for broken links, and move them back into the vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zyx954/obsidian-external-attachment-file-uri"
@@ -79499,6 +79499,13 @@
     "repo": "ebawak-fekede/obsidian-list-nested-tables"
   },
   {
+    "id": "songfolio",
+    "name": "Songfolio",
+    "author": "Pedro",
+    "description": "Render guitar songs with chords, lyrics, strumming patterns and tablature from one code block. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nastase/songfolio"
+  },
+  {
     "id": "ima-notes-sync",
     "name": "IMA Notes Sync",
     "author": "xueron",
@@ -79518,6 +79525,13 @@
     "author": "Holweck",
     "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bigorneau15652/sketchnote-obsidian"
+  },
+  {
+    "id": "shortcut-bar",
+    "name": "Shortcut Bar",
+    "author": "Obsidian TTRPG Community",
+    "description": "Turn any template or any plugin's command into a button — in a toolbar at the top of your notes, the right-click menu, or a sidebar panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "obsidian-ttrpg-community/shortcut-bar"
   },
   {
     "id": "rdkit-structures",
@@ -79546,5 +79560,19 @@
     "author": "Sahand",
     "description": "Quick timestamped jots, a to-do tray and a daily stream, stored as plain bullets in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sahandps/obsidian-daytrail"
+  },
+  {
+    "id": "chat-to-markdown",
+    "name": "Chat to Markdown",
+    "author": "Artyom Shimanski",
+    "description": "Run the pages the Chat to Markdown browser extension saves with AI chats (interactive answers, artifacts, dashboards) inside your notes, and show its sync markers as quiet labels while you edit. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "artyomshimanski/obsidian-chat-to-markdown"
+  },
+  {
+    "id": "paper-duet",
+    "name": "Paper Duet",
+    "author": "jejune",
+    "description": "Read and annotate research PDFs and view English originals alongside Chinese translations on macOS. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jejunewu/obsidian-paper-duet"
   }
 ]
