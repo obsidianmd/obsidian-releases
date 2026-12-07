@@ -71855,13 +71855,6 @@
     "repo": "ditingai/obsidian-aiditing"
   },
   {
-    "id": "ontoflow",
-    "name": "OntoFlow",
-    "author": "Henry",
-    "description": "Resurface contradictions, gaps, and forgotten connections from your notes. Keep your knowledge in a database you own, where any LLM can build on it. Extraction is automatic, decisions are yours. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "moayo-app/ontoflow-obsidian"
-  },
-  {
     "id": "excalidraw-hotkeys",
     "name": "Excalidraw Hotkeys",
     "author": "Liam Gour",
@@ -74380,6 +74373,13 @@
     "author": "kevinsong0",
     "description": "Export notes to Word documents with a Chinese contract layout: A4, FangSong and Times New Roman, cover page, and page numbers. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kevinsong0/contract-word-export"
+  },
+  {
+    "id": "research-workbench",
+    "name": "Project Workbench",
+    "author": "PHLens",
+    "description": "A mobile-compatible Markdown-backed project workbench for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "phlens/obsidian-project-workbench"
   },
   {
     "id": "journal-scroll",
@@ -79219,6 +79219,13 @@
     "repo": "coopercoopercooper/weekly-journal"
   },
   {
+    "id": "compound",
+    "name": "Compound",
+    "author": "Hafiz Hamidi",
+    "description": "Your Compound workspaces as folders and notes in a vault, with live pages, other people's carets and sharing. On a Mac, it works with the Compound Mac app. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "doubling-open-source/compound-obsidian"
+  },
+  {
     "id": "local-rest-api-tasks",
     "name": "Local REST API + Tasks",
     "author": "Marek Filipek",
@@ -79296,10 +79303,87 @@
     "repo": "zyx954/obsidian-rendered-note-diff"
   },
   {
+    "id": "pocket-dashboard",
+    "name": "Pocket Dashboard",
+    "author": "chilipeppers",
+    "description": "Fast, local-first, iOS-polished mobile dashboard with modular widgets, thumb-zone dock, and Bottom Sheet editor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chi-li-peppers/obsidian-pocket-dashboard"
+  },
+  {
     "id": "canvas-worktree-list",
     "name": "Canvas Worktree List",
     "author": "Flavio Furlan",
     "description": "List numbered text cards from the active Canvas in a sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "furlan/obsidian-canvas-worktree-list"
+  },
+  {
+    "id": "favorite-commands-palette",
+    "name": "Favorite Commands Palette",
+    "author": "Marshall",
+    "description": "Open a separate command palette that lists only the commands you pick, with aliases, groups, tags, weights and a recently used section. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zyx954/obsidian-favorite-commands-palette"
+  },
+  {
+    "id": "external-attachment-file-uri",
+    "name": "External Attachment File URI",
+    "author": "Marshall",
+    "description": "Save pasted and dropped attachments to a folder outside your vault, insert file:/// links, check for broken links, and move them back into the vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zyx954/obsidian-external-attachment-file-uri"
+  },
+  {
+    "id": "safe-pandoc-docx",
+    "name": "Safe Pandoc DOCX Export",
+    "author": "Marshall",
+    "description": "Export the current note to DOCX with Pandoc, using the built-in Markdown renderer and link resolution so embedded images export correctly. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zyx954/obsidian-safe-pandoc-docx"
+  },
+  {
+    "id": "holo-graph",
+    "name": "Holo Graph",
+    "author": "Rithkeoviseth",
+    "description": "Explore your notes as a holographic 3D sphere with navigation, integrity scan, and link-building modes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viseth404/obsidian-holo-graph"
+  },
+  {
+    "id": "do-it-sync",
+    "name": "do-it",
+    "author": "Reinaldo Moreira da Silva",
+    "description": "Two-way sync between your vault and your do-it notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "reinaldomoreira/do-it-obsidian"
+  },
+  {
+    "id": "interactive-code-notes",
+    "name": "Interactive Code Notes",
+    "author": "Colin",
+    "description": "Read source files, annotate lines in Markdown, and follow links between code and notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "colinleeo/interactive-code-notes"
+  },
+  {
+    "id": "deepseekharness",
+    "name": "DeepSeek Harness Agent",
+    "author": "泡泡",
+    "description": "DeepSeek Harness Agent for desktop vaults, with file editing, search, commands, and multi-step workflows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "czb222/deepseek-harness-obsidian"
+  },
+  {
+    "id": "zotlit-affiliation",
+    "name": "Literature Affiliation",
+    "author": "jack",
+    "description": "Fill the last author’s institutions and countries from a paper DOI when a literature note is created. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jiaze-li/obsidian-literature-affiliation"
+  },
+  {
+    "id": "dusty-tasks",
+    "name": "Dusty Tasks",
+    "author": "Raindown",
+    "description": "Tasks you've left undone gather dust where they sit in your notes. Tick one to blow the dust off. A task keeps its dust when it rolls over to another note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rainpour/obsidian-dusty-tasks"
+  },
+  {
+    "id": "vikunja-tasks-sync",
+    "name": "Vikunja Tasks Sync",
+    "author": "Valentin Britvich",
+    "description": "Bidirectional task synchronization with self-hosted Vikunja. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "peoneer/obsidian-vikunja"
   }
 ]
