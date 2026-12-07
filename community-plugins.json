@@ -10836,6 +10836,13 @@
     "repo": "jordanhandy/obsidian-imgbb-uploader"
   },
   {
+    "id": "yanki",
+    "name": "Yanki",
+    "author": "kitschpatrol",
+    "description": "Sync flashcards from a folder in your vault to Anki. Pure Markdown syntax. No fuss.",
+    "repo": "kitschpatrol/yanki-obsidian"
+  },
+  {
     "id": "iconic",
     "name": "Iconic",
     "author": "Holo",
@@ -11982,13 +11989,6 @@
     "author": "jtprogru",
     "description": "Status bar item with vault full statistics such as number of notes, files, attachments, links, tags and quality of vault.",
     "repo": "jtprogru/obsidian-vault-full-statistics-plugin"
-  },
-  {
-    "id": "folder-tabulation",
-    "name": "Folder Tabulation",
-    "author": "speedarj",
-    "description": "Enables navigation between files in a folder via hotkeys and commands.",
-    "repo": "speedarj/obsidian_folder_tabulation"
   },
   {
     "id": "random-retrieval",
@@ -76503,6 +76503,13 @@
     "repo": "amaffiotto/excalidraw-apple-ruler"
   },
   {
+    "id": "tikz-editor",
+    "name": "TikZ Editor",
+    "author": "moshe kalman weinstock",
+    "description": "Compact native TikZ editing using the upstream TikZ Editor canvas and engine. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kalmanmoshe/obsidian-tikz-editor"
+  },
+  {
     "id": "vault-tree-map",
     "name": "Vault Tree Map",
     "author": "Peiheng Lu",
@@ -77533,7 +77540,7 @@
   },
   {
     "id": "quadrant-todo",
-    "name": "Quadrant Todo",
+    "name": "Quadrant TodoList",
     "author": "唐旭",
     "description": "Eisenhower-matrix task planner: draggable month view with multi-day bars, unscheduled inbox, daily quadrant detail and review, monthly/yearly stats, plus built-in public holidays and 24 solar terms. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jiuyang-cell/quadrant-todo"
@@ -77985,13 +77992,6 @@
     "author": "Gedeon",
     "description": "Open all Markdown files, or only the ones you choose, scrolled to the bottom. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gedatgit/open_at_bottom"
-  },
-  {
-    "id": "memos-notes-sync",
-    "name": "Memos Notes Sync",
-    "author": "stack-brain",
-    "description": "Sync your self-hosted Memos into app with attachment auto-download, non-destructive note updates, date-folder layouts, per-file push/pull, and customizable sync markers. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "stack-brain/obsidian-memos-notes-sync"
   },
   {
     "id": "git-wiki-sync",
@@ -79163,10 +79163,24 @@
     "repo": "gobloxy/MarginFolk"
   },
   {
+    "id": "code-notes",
+    "name": "Code Notes",
+    "author": "Ali Can Keskin",
+    "description": "Link notes to code: hover cards, a code panel with the notes for each file, and broken link checks. Reads contexture codemaps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ackeskin/code-notes"
+  },
+  {
     "id": "weekly-journal-pilot",
     "name": "Weekly Journal",
     "author": "Cooper",
     "description": "Create weekly notes from a template and carry unfinished tasks into the next week. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "coopercoopercooper/weekly-journal"
+  },
+  {
+    "id": "python-editor-viewer",
+    "name": "Python-Editor-Viewer",
+    "author": "valerian-arch",
+    "description": "View and edit Python files (.py) with syntax highlighting. Does not run code. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "valerian-arch/Obsidian-Python-Editor-Viewer"
   }
 ]
