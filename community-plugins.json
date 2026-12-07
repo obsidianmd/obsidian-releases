@@ -3136,6 +3136,13 @@
     "repo": "lijyze/obsidian-state-switcher"
   },
   {
+    "id": "obsidian-media-db-plugin",
+    "name": "Media DB",
+    "author": "Moritz Jung",
+    "description": "Query multiple APIs for movies, series, anime, games, music releases and wiki articles, and import them into your vault.",
+    "repo": "mprojectscode/obsidian-media-db-plugin"
+  },
+  {
     "id": "obsidian-sequence-hotkeys",
     "name": "Sequence Hotkeys",
     "author": "moolmanruan",
@@ -24915,14 +24922,14 @@
   {
     "id": "clear-unused-images-plus",
     "name": "Clear Unused Images Plus",
-    "author": "puhhh",
+    "author": "Aleksei",
     "description": "Fork of oz-clear-unused-images for clearing unused images from vaults. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "puhhh/clear-unused-images-obsidian"
   },
   {
     "id": "chess-pgn-viewer",
     "name": "Chess PGN Viewer",
-    "author": "puhhh",
+    "author": "Aleksei",
     "description": "Render interactive chess PGN blocks inside notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "puhhh/chess-pgn-obsidian"
   },
@@ -27783,6 +27790,13 @@
     "repo": "marten-ti/obsidian-tagline"
   },
   {
+    "id": "randomness",
+    "name": "Randomness",
+    "author": "Obsidian TTRPG Community",
+    "description": "Random generator engine. Render `randomness` codeblocks inline with rich text output, plus support for legacy Inspiration Pad Pro 3 .ipt files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "obsidian-ttrpg-community/Randomness"
+  },
+  {
     "id": "seafile-continued",
     "name": "Seafile Sync",
     "author": "ryanravn",
@@ -29533,6 +29547,13 @@
     "repo": "jaycelu/Smart-Review"
   },
   {
+    "id": "made-up-words",
+    "name": "Made Up Words",
+    "author": "Obsidian TTRPG Community",
+    "description": "A dictionary for the words you've made up. Browse, search, and look up your invented vocabulary across multiple languages, with hover tooltips and a side-panel lexicon. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "obsidian-ttrpg-community/Made-Up-Words"
+  },
+  {
     "id": "english-learning-assistant",
     "name": "English Learning Assistant",
     "author": "LQ",
@@ -30924,13 +30945,6 @@
     "author": "Jovi Koikkara",
     "description": "Automatic equation numbering, Tex Diagrams rendering, and more for Obsidian.md. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "youfoundjk/TeXcore"
-  },
-  {
-    "id": "notepic-oss",
-    "name": "NotePic OSS",
-    "author": "Luhui Dev",
-    "description": "Upload images referenced in the current note to Aliyun OSS, compress them first, and rewrite the links in place. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "luhui-dev/NotePic-OSS-Obsidian"
   },
   {
     "id": "mac-now-playing",
@@ -42079,7 +42093,7 @@
   {
     "id": "pdf-resize",
     "name": "PDF Resize",
-    "author": "puhhh",
+    "author": "Aleksei",
     "description": "Resize embedded PDF files with wiki-link dimensions. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "puhhh/pdf-resize-obsidian"
   },
@@ -68852,6 +68866,13 @@
     "repo": "nooshinjava/obsidian-literature-tracker"
   },
   {
+    "id": "yunpan-sync",
+    "name": "360AI Cloud Sync",
+    "author": "360aiyunpan",
+    "description": "Sync a vault with 360AI Cloud Disk (360AI云盘) in both directions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "qihoo360/obsidian-yunpan-sync"
+  },
+  {
     "id": "mindful-focus",
     "name": "Mindful Focus",
     "author": "Nooshin Java",
@@ -79051,6 +79072,13 @@
     "repo": "woodoffice/obsidian-lasso"
   },
   {
+    "id": "composio-tools",
+    "name": "Composio Tools",
+    "author": "jaminsmoke",
+    "description": "Run your Composio tools without leaving your notes, from a side panel or embedded blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jaminsmoke/obsidian-composio-tools"
+  },
+  {
     "id": "office-csv-editor-viewer",
     "name": "LibreOffice-CSV-Editor-Viewer",
     "author": "valerian-arch",
@@ -79245,13 +79273,6 @@
     "author": "Marek Filipek",
     "description": "Search the vault with Omnisearch through Local REST API and its MCP server. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "highpriest/obsidian-local-rest-api-omnisearch"
-  },
-  {
-    "id": "sidebar-pdf-reader",
-    "name": "Sidebar PDF Reader",
-    "author": "because",
-    "description": "Read PDF files in the right sidebar with zoom, page navigation, and continuous scrolling. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "because66666/sidebar-pdf-reader"
   },
   {
     "id": "dusty-notes",
@@ -79455,5 +79476,12 @@
     "author": "HardHackerLabs",
     "description": "Sync podcast summaries, transcripts, mindmaps, and clips from Podwise into your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hardhackerlabs/obsidian-podwise-plugin"
+  },
+  {
+    "id": "nested-column-lists",
+    "name": "Nested Column Lists",
+    "author": "Eba",
+    "description": "Arrange consecutive {col} list items in responsive columns. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ebawak-fekede/obsidian-list-nested-tables"
   }
 ]
