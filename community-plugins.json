@@ -19838,6 +19838,13 @@
     "repo": "riverise/obsidian-paste-polish"
   },
   {
+    "id": "x-clipper",
+    "name": "X Clipper",
+    "author": "ryotaunzai",
+    "description": "Save X (Twitter) posts as notes with images and videos included. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ryotaunzai/x-clipper"
+  },
+  {
     "id": "material-icons",
     "name": "Material Icons",
     "author": "gust4v0di4sc",
@@ -32455,7 +32462,7 @@
     "id": "lumina",
     "name": "Lumina",
     "author": "Lumina",
-    "description": "AI Copilot, Chat & Autonomous MCP Agent: Connect Claude Code, Gemini, OpenAI Codex, Ollama & Local LLMs. Zero-config RAG, Semantic Vector Search, Auto Embeddings, Inline Diff Edit & Smart Tagging. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Free AI Copilot, Chat & MCP Agent: Claude Code, OpenCode, Gemini, Codex, Ollama & Local LLMs. Zero-config RAG, Semantic Vector Search, Auto Embeddings, Inline Diff Edit, Voice & Smart Tagging. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lumina-apps/obsidian-lumina"
   },
   {
@@ -66360,13 +66367,6 @@
     "repo": "mack-yilman/vocalis-tts"
   },
   {
-    "id": "dotdotgod-traceability",
-    "name": "dotdotgod Traceability",
-    "author": "dotdotgod",
-    "description": "Explore exported project traceability in the native graph with relation colors, weights, filters, and document groups. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dotdotgod/dotdotgod-kit"
-  },
-  {
     "id": "bases-row-deltas",
     "name": "Bases Row Deltas",
     "author": "Michael",
@@ -67919,6 +67919,13 @@
     "author": "Hamza Martin",
     "description": "Build complex circuits and run live simulations on all devices. Smart wire routing, 72 symbols and custom blocks. Embed circuits in your notes, or export as SVG/PNG. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hamzamrtn/logic-electric-circuit-builder"
+  },
+  {
+    "id": "roll-initiative",
+    "name": "Roll for Initiative",
+    "author": "Marek Meissner",
+    "description": "Initiative tracker that keeps the fight as plain text in your note. Reads statblocks, live-syncs HP and conditions with character sheets, and supports D&D 5e (2024) and Cyberpunk RED. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "majsnic/Roll-for-Initiative"
   },
   {
     "id": "mind-tree",
@@ -71853,6 +71860,13 @@
     "author": "DiTIngAI",
     "description": "视频转文字. B站视频转文字. Transcribe Bilibili / Douyin links and audio files into timestamped Obsidian notes. Only creates new notes. Free 30 min/month. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ditingai/obsidian-aiditing"
+  },
+  {
+    "id": "ontoflow",
+    "name": "OntoFlow",
+    "author": "Henry",
+    "description": "Resurface contradictions, gaps, and forgotten connections from your notes. Keep your knowledge in a database you own, where any LLM can build on it. Extraction is automatic, decisions are yours. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "moayo-app/ontoflow-obsidian"
   },
   {
     "id": "excalidraw-hotkeys",
@@ -76860,13 +76874,6 @@
     "repo": "thinkaliker/obsidian-journal-sentiment-analysis"
   },
   {
-    "id": "verso-inline-ai",
-    "name": "Verso Inline",
-    "author": "JerryChan",
-    "description": "Document-native @ inline AI editing with rendered diffs, interactive HTML artifacts, and spatial Canvas orchestration. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jerrychaox/verso-inline-ai"
-  },
-  {
     "id": "lexora",
     "name": "Lexora",
     "author": "Baohua Yu",
@@ -78799,13 +78806,6 @@
     "repo": "asszucs/personal-gym-log"
   },
   {
-    "id": "synora",
-    "name": "Synora",
-    "author": "Altaf Pasha",
-    "description": "Self-hosted vault synchronization across desktop and mobile with QR pairing, offline queue, conflict preservation, and optional end-to-end encryption. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "altafpasha/synora"
-  },
-  {
     "id": "google-periodic-sync",
     "name": "Google Periodic Sync",
     "author": "Peiheng Lu",
@@ -79049,13 +79049,6 @@
     "author": "WOOD OFFICE",
     "description": "See your notes through time. Create interactive timelines of events, lifetimes and periods using Obsidian Bases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "woodoffice/obsidian-lasso"
-  },
-  {
-    "id": "composio-tools",
-    "name": "Composio Tools",
-    "author": "jaminsmoke",
-    "description": "Run your Composio tools without leaving your notes, from a side panel or embedded blocks. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jaminsmoke/obsidian-composio-tools"
   },
   {
     "id": "office-csv-editor-viewer",
@@ -79380,10 +79373,24 @@
     "repo": "rainpour/obsidian-dusty-tasks"
   },
   {
+    "id": "dusty",
+    "name": "Dusty",
+    "author": "Raindown",
+    "description": "Notes and tasks and buttons you've neglected gather dust. Spring clean shows the dustiest of each and plugins you don't use. Includes Dusty Notes and Dusty Tasks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rainpour/obsidian-dusty"
+  },
+  {
     "id": "vikunja-tasks-sync",
     "name": "Vikunja Tasks Sync",
     "author": "Valentin Britvich",
     "description": "Bidirectional task synchronization with self-hosted Vikunja. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "peoneer/obsidian-vikunja"
+  },
+  {
+    "id": "storycraft-lens",
+    "name": "Storycraft Lens",
+    "author": "Wei-Ting Liu",
+    "description": "Draws a tension curve of the current note in the side panel, one point per paragraph, with a short summary; click a point to jump to that paragraph. Works on Chinese and English notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "waynting/storycraft-lens"
   }
 ]
