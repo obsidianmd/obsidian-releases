@@ -24752,6 +24752,13 @@
     "repo": "nellowtcs/Obsidian-AutoLink"
   },
   {
+    "id": "pdf-page-embedder",
+    "name": "PDF Page Embedder",
+    "author": "jepperonnow",
+    "description": "Embed PDF pages in your notes with a fast renderer, visual page picker and selectable text, and export notes as report-style PDFs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jepperonnow/obsidian-PDF-page-embedder"
+  },
+  {
     "id": "structure-commander",
     "name": "Structure Commander",
     "author": "akudlay-ru",
@@ -37476,6 +37483,13 @@
     "author": "Vlad",
     "description": "Link to folders from your notes and see which notes reference each folder, just like backlinks for files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vladb-evs/obsidian-folder-backlink"
+  },
+  {
+    "id": "google-selection-translate",
+    "name": "Select to Translate",
+    "author": "JunweiHu0",
+    "description": "Select text in any note and instantly see its translation in a side panel. Supports Google, DeepL, Microsoft, Baidu, NetEase Youdao, Alibaba Cloud, DeepSeek and OpenAI-compatible LLMs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "junweihu0/obsidian-selection-translate"
   },
   {
     "id": "property-values-browser",
@@ -51810,7 +51824,7 @@
     "id": "pdf-digital-signature",
     "name": "PDF Digital Signature",
     "author": "Benjamín Alcalde G.",
-    "description": "Zero-dependency cryptographic digital signing (PAdES/PKCS#7) and custom running footer stamping for exported PDFs in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sign exported PDFs locally with a PKCS#7 digital signature and optionally add running footers. Desktop only. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "benhaman9/obsidian-pdf-digital-signature"
   },
   {
@@ -65142,6 +65156,13 @@
     "repo": "thor040175/stellar-graph-3d"
   },
   {
+    "id": "outlook-drop-importer",
+    "name": "Mail Drop",
+    "author": "Viggo Meesters",
+    "description": "Save dropped Apple Mail and Outlook .eml files beside the target note with an attachment log. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-mail-drop"
+  },
+  {
     "id": "tahoe-ocr",
     "name": "Tahoe OCR",
     "author": "Krishnan",
@@ -71400,13 +71421,6 @@
     "repo": "yaroxy/obsidian-patch"
   },
   {
-    "id": "excalidraw-canvas-optimizer",
-    "name": "Excali Canvas Optimizer",
-    "author": "changxi4848",
-    "description": "Excalidraw 配套优化：导航小地图 + 顺滑缩放拖动，几千笔画也不卡。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "changxi4848/excalidraw-canvas-optimizer"
-  },
-  {
     "id": "merged-table",
     "name": "Merged Table",
     "author": "frecely",
@@ -74547,7 +74561,7 @@
     "name": "Drive Sync",
     "author": "daniel",
     "description": "Sync your vault with a folder in Google Drive using one command. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "danielzangene/obsidian-sync"
+    "repo": "danzne/obsidian-sync"
   },
   {
     "id": "classificator",
@@ -74868,7 +74882,7 @@
     "id": "vault-problems",
     "name": "Vault Problems",
     "author": "Michael Naumov",
-    "description": "Catches a broken link or a broken frontmatter the moment it breaks, fixes what is unambiguous, and lists every vault problem in one view with quick fixes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Deprecated: install Vault Caretaker instead. Points to it and does nothing else. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mnaoumov/obsidian-vault-problems"
   },
   {
@@ -76895,6 +76909,13 @@
     "repo": "thinkaliker/obsidian-journal-sentiment-analysis"
   },
   {
+    "id": "verso-inline-ai",
+    "name": "Verso Inline",
+    "author": "JerryChan",
+    "description": "Document-native @ inline AI editing with rendered diffs, interactive HTML artifacts, and spatial Canvas orchestration. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jerrychaox/verso-inline-ai"
+  },
+  {
     "id": "lexora",
     "name": "Lexora",
     "author": "Baohua Yu",
@@ -77796,13 +77817,6 @@
     "author": "phangky",
     "description": "Build distributed tables from tag-prefixed lines across your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "phangky/obsidian-oneline"
-  },
-  {
-    "id": "medha",
-    "name": "Medha",
-    "author": "Borja Irigoyen",
-    "description": "A task board for your project notes, kept as plain Markdown in your vault and readable from any editor. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "borjaip/medha"
   },
   {
     "id": "handnote-canvas",
@@ -78862,6 +78876,13 @@
     "repo": "muelphil/obsidian-paper-manager"
   },
   {
+    "id": "task-matrix-eisenhower",
+    "name": "Task Matrix",
+    "author": "denka-nicee",
+    "description": "Eisenhower matrix and auto-sorted task lists from your Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "denka-nicee/tasks-matrix"
+  },
+  {
     "id": "delemin",
     "name": "delemin",
     "author": "delemin",
@@ -79331,6 +79352,13 @@
     "repo": "woodamsclark/seasonal-ambience"
   },
   {
+    "id": "spellbook",
+    "name": "Spellbook",
+    "author": "G Modulus",
+    "description": "Keep your spell check dictionary in sync with a note in your vault. Add words from the editor, audit unused words, and sync automatically. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gmodulus/obsidian-plugin-spellbook"
+  },
+  {
     "id": "pocket-dashboard",
     "name": "Pocket Dashboard",
     "author": "chilipeppers",
@@ -79555,6 +79583,13 @@
     "repo": "gmleuning/massline"
   },
   {
+    "id": "shixu",
+    "name": "Shixu",
+    "author": "howellzhao",
+    "description": "A local-first task manager built on plain Markdown: My Day, Eisenhower matrix, timeline schedule, lunar calendar, memos, Pomodoro focus, and drag-and-drop sorting. No account, no network. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "howellzhao/obsidian-shixu"
+  },
+  {
     "id": "daytrail",
     "name": "Daytrail",
     "author": "Sahand",
@@ -79574,5 +79609,61 @@
     "author": "jejune",
     "description": "Read and annotate research PDFs and view English originals alongside Chinese translations on macOS. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jejunewu/obsidian-paper-duet"
+  },
+  {
+    "id": "property-file-colors",
+    "name": "Property File Colors",
+    "author": "امیرحسین علینقی",
+    "description": "Color file and folder names in the File Explorer using frontmatter properties and customizable folder-name rules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alinaghi-git/property-file-colors"
+  },
+  {
+    "id": "ganttra",
+    "name": "Ganttra",
+    "author": "soren-ac",
+    "description": "Plan projects in a Gantt timeline with task dependencies, scheduling and custom fields stored in Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "soren-ac/Ganttra"
+  },
+  {
+    "id": "sidebar-jump",
+    "name": "Sidebar Jump",
+    "author": "Liam Gour",
+    "description": "Jump into the left or right side bar with the keyboard, move there with Vim keys, and jump back to the exact place you were writing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "virus7976/focus-sidebar-obsidian"
+  },
+  {
+    "id": "nabz-dev-hub",
+    "name": "Nabz Dev Hub",
+    "author": "singhaf9270",
+    "description": "Bilingual developer hub for plugins: Drag & Drop / ZIP updates, GitHub version checker, version stepper, backups & rollback, and quick reload. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "singhaf9270/nabz-dev-hub"
+  },
+  {
+    "id": "done-task",
+    "name": "Done Task",
+    "author": "Kian Paimani",
+    "description": "Automatically move completed tasks, with their subtasks and heading context, under a Done heading in notes that opt in via frontmatter. Works alongside the Tasks plugin. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kianenigma/obsidian-done-task"
+  },
+  {
+    "id": "gamedeck",
+    "name": "GameDeck",
+    "author": "fjordor-dev",
+    "description": "A local game library and play journal. Search Steam, PlayStation, Nintendo, Xbox, Epic and GOG, log sessions and keep ordinary Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fjordor-dev/gamedeck"
+  },
+  {
+    "id": "local-note-search",
+    "name": "Local Note Search",
+    "author": "Jack Elieson",
+    "description": "Search your notes by meaning, see related notes and ask questions about them, using models that run in your own Ollama. Note text is sent only to the Ollama address you set. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jackelieson/obsidian-local-note-search"
+  },
+  {
+    "id": "healthdeck",
+    "name": "HealthDeck",
+    "author": "fjordor-dev",
+    "description": "A personal health journal for tracking medications, lab result trends, doctor visits, referrals, PDF attachments and symptom logs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fjordor-dev/healthdeck"
   }
 ]
