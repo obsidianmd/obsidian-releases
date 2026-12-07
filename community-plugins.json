@@ -53225,7 +53225,7 @@
     "name": "Drive on Demand",
     "author": "Real-IT.org",
     "description": "Browse, sync and edit your Google Drive files on demand, with selective offline and automatic two-way sync. Works on mobile. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "realitorg/app-realitorg-obsidiandriveondemand-client-obsidian-ts"
+    "repo": "realitorg/project-realitorg-obsidian_drive_on_demand_client"
   },
   {
     "id": "overtime-visualizer",
@@ -57428,13 +57428,6 @@
     "repo": "andreygladkov/pix-lifespan-calendar"
   },
   {
-    "id": "session-atlas",
-    "name": "AI Session Atlas",
-    "author": "Oleg Testov",
-    "description": "Search, watch and resume Claude Code and Codex sessions: full-text search, live session cards, usage stats, and agent terminal tabs that come back after a restart. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "olegtestov/obsidian-ai-session-atlas"
-  },
-  {
     "id": "lab-kit",
     "name": "Lab Kit",
     "author": "johnsonolly4",
@@ -59300,7 +59293,7 @@
     "id": "kifu",
     "name": "Kifu",
     "author": "Lux Betancourt",
-    "description": "Draw print-style Go (baduk, weiqi) diagrams in your notes: positions, numbered figures, interactive problems, and SGF files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Draw print-style Go (baduk, weiqi) diagrams in your notes: positions, numbered figures, interactive problems, a custom Base, and SGF files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "luxbetancourt/obsidian-kifu"
   },
   {
@@ -66685,7 +66678,7 @@
     "id": "studyos-notes",
     "name": "StudyOS Notes",
     "author": "Yann Djoko",
-    "description": "Fast class notes: a / menu of study blocks, symbols by name, numbered headings, tables you can grow, a formatting bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Take lecture notes faster: a / menu of study blocks (definition, theorem, exercise), math symbols by name like \\sigma, numbered headings, tables you can grow, and a formatting bar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yannx8/studyos-notes"
   },
   {
@@ -78563,21 +78556,21 @@
   {
     "id": "pdf-highlighter",
     "name": "PDF Highlighter",
-    "author": "Jordan Townsel",
+    "author": "Jan Augustyn Malinowski",
     "description": "Highlight PDFs in color, attach notes, and review everything in a Highlights & Notes panel, in the style of OpenStax's highlighter. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theonepolishprogrammer/pdf-highlighter"
   },
   {
     "id": "markdown-ribbon",
     "name": "Markdown Ribbon",
-    "author": "Jordan Townsel",
+    "author": "Jan Augustyn Malinowski",
     "description": "A Word-style formatting ribbon docked at the bottom of every note, with the status bar (backlinks, mode, word and character count) sitting just above it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theonepolishprogrammer/markdown-ribbon"
   },
   {
     "id": "graph-calculator",
     "name": "Graph Calculator",
-    "author": "Jordan Townsel",
+    "author": "Jan Augustyn Malinowski",
     "description": "Type math straight into the display, graph it like a graphing calculator, or place it in your notes as inline, numbered or image figures. Includes a mini calculator, a math keyboard, a matrix builder and a periodic table. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theonepolishprogrammer/graph-calculator"
   },
@@ -79240,6 +79233,13 @@
     "repo": "gobloxy/MarginFolk"
   },
   {
+    "id": "code-notes",
+    "name": "Code Notes",
+    "author": "Ali Can Keskin",
+    "description": "Link notes to code: hover cards, a code panel with the notes for each file, and broken link checks. Reads contexture codemaps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ackeskin/code-notes"
+  },
+  {
     "id": "weekly-journal-pilot",
     "name": "Weekly Journal",
     "author": "Cooper",
@@ -79618,6 +79618,13 @@
     "repo": "virus7976/focus-sidebar-obsidian"
   },
   {
+    "id": "nabz-dev-hub",
+    "name": "Nabz Dev Hub",
+    "author": "singhaf9270",
+    "description": "Bilingual developer hub for plugins: Drag & Drop / ZIP updates, GitHub version checker, version stepper, backups & rollback, and quick reload. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "singhaf9270/nabz-dev-hub"
+  },
+  {
     "id": "done-task",
     "name": "Done Task",
     "author": "Kian Paimani",
@@ -79648,7 +79655,7 @@
   {
     "id": "coz-initiative-tracker",
     "name": "Initiative Tracker Community Edition",
-    "author": "Harpal Gill",
+    "author": "Coz",
     "description": "Build encounters, enter the whole party’s initiative at once, and track damage, healing and colour-coded miniatures during combat. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cozkun/initiative-tracker"
   },
@@ -79665,5 +79672,19 @@
     "author": "Maximilian Eichner",
     "description": "Mark up screenshots with step markers, highlights, arrows and pixelation that stay editable after saving. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "venosta-web/editable-screenshots"
+  },
+  {
+    "id": "bible-quoter",
+    "name": "Bible Quoter",
+    "author": "Jan Augustyn Malinowski",
+    "description": "Type a Bible reference as inline code and press Enter to quote it. 25 free Bibles downloaded on first use (Catholic, Protestant, Jewish, Orthodox, Hebrew, Greek, Latin), side-by-side quotes, Greek edition comparison and interlinear. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "theonepolishprogrammer/bible-quoter"
+  },
+  {
+    "id": "canvas-map",
+    "name": "Canvas Map",
+    "author": "Mahmut Mücteba Öncü",
+    "description": "Extends Canvas with map-making tools such as points, link maps and drawn lines. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "muzuton/canvas-map"
   }
 ]
