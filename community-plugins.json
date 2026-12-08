@@ -39477,7 +39477,7 @@
     "name": "XU Quick CodeBlock",
     "author": "xcloud-ai",
     "description": "Quickly insert code blocks with automatic cursor positioning. Supports custom languages, selection wrapping, hotkey configuration with conflict detection. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "xcloud-ai/quick-codeblock"
+    "repo": "xcloud-ai/xu-quick-codeblock"
   },
   {
     "id": "file-catalog",
@@ -40251,7 +40251,7 @@
   },
   {
     "id": "domorium",
-    "name": "Gedcom",
+    "name": "Domorium",
     "author": "Andrei Lobanov",
     "description": "Edit GEDCOM files with autocomplete, validation, navigation, and semantic highlighting. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lavich/domorium-obsidian"
@@ -52967,6 +52967,13 @@
     "author": "3zh",
     "description": "Embed the pi coding agent in a sidebar: chat alongside your notes and reference the current note, selection, or pasted image. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zzzzzllllllaaaa/obsidian-pi-panel"
+  },
+  {
+    "id": "git-pocket",
+    "name": "Git Pocket",
+    "author": "deauthe",
+    "description": "Commit, squash and sync your vault with GitHub from desktop or phone. Real git via isomorphic-git, no shell required. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "deauthe/obsidian-git-pocket"
   },
   {
     "id": "concept-indexer",
@@ -70087,14 +70094,14 @@
     "id": "synced-trash",
     "name": "Synced Trash",
     "author": "Artem",
-    "description": "A recoverable trash folder that syncs with your existing vault sync service. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Delete a note on one device. Restore it on another. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "netgraniz/SyncedTrash"
   },
   {
     "id": "synced-vault",
     "name": "Synced Vault",
     "author": "Artem",
-    "description": "Sync your Obsidian vault to Dropbox across Windows and iPhone, including notes, attachments, images, and the visible Trash/ folder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep your Obsidian vault in sync across devices using your own Dropbox account. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "netgraniz/SyncedVault"
   },
   {
@@ -79847,5 +79854,12 @@
     "author": "fjordor-dev",
     "description": "A local-first collection catalog and custom database. Track items, custom fields, cross-deck links, insights, CSV import/export, compressed photos and maintenance logs. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fjordor-dev/collectdeck"
+  },
+  {
+    "id": "reference-buoys",
+    "name": "Reference Buoys",
+    "author": "Change",
+    "description": "预览公式、图表和章节引用，固定对照，并通过可堆叠浮标返回阅读位置。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "changeuu/ReferenceBuoys"
   }
 ]
