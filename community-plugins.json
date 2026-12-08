@@ -26939,7 +26939,7 @@
     "id": "local-dictation",
     "name": "Speech Kit",
     "author": "Alexander Brittain",
-    "description": "Offline and private speech-to-text, text-to-speech, and translation for desktop notes. Dictate notes, transcribe meetings, and more. NVIDIA, Whisper, and natural voices running on your machine. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Local-first speech and language toolkit. Dictate live, transcribe meetings and audio/video files, import YouTube captions, translate text, and read notes aloud on-device. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "brittain9/speech-kit-obsidian-plugin"
   },
   {
@@ -72996,13 +72996,6 @@
     "repo": "uofishbox/obsidian-compact-links"
   },
   {
-    "id": "murmline",
-    "name": "Murmline",
-    "author": "gua",
-    "description": "Capture thoughts of up to 140 characters in a private, date-grouped timeline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "saltcoffee/murmline"
-  },
-  {
     "id": "simple-glossary",
     "name": "Simple Glossary",
     "author": "Kevin Mulholland",
@@ -76366,7 +76359,7 @@
     "id": "note-cli",
     "name": "Neurodian",
     "author": "Matthew",
-    "description": "Turn fleeting AI chats into lasting, polished Markdown knowledge. A unified AI workspace linking Claude Code/Codex plans, OpenRouter, voice, and files—from chat to refinement right in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Rework your notes with dozens of ready-made AI actions, a right-click away, and keep every AI chat as a log in your notes. Works with Claude Code/Codex plans, OpenRouter, voice, and files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "matthew-pot/neurodian"
   },
   {
@@ -79452,7 +79445,7 @@
   {
     "id": "echo-journal",
     "name": "Echo-Journal",
-    "author": "Wei Quan",
+    "author": "Fishistory",
     "description": "A private Markdown journal for Obsidian that connects your days through moods, micro-habits, and explainable offline or optional AI echoes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "quanwei920701-crypto/Echo-Journal"
   },
@@ -79597,6 +79590,13 @@
     "repo": "jejunewu/obsidian-paper-duet"
   },
   {
+    "id": "koreader-readest-sync",
+    "name": "Koreader + Readest Sync",
+    "author": "Ronirolling",
+    "description": "Sync selected Readest books and highlights into Obsidian, with reading statistics from Readest and Crosspoint. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ronirolling/koreader-readest-sync"
+  },
+  {
     "id": "property-file-colors",
     "name": "Property File Colors",
     "author": "امیرحسین علینقی",
@@ -79714,5 +79714,12 @@
     "author": "Leo_Messi07",
     "description": "Turn video links into cover cards in Markdown and Canvas, play videos inside Obsidian, parse videos with yt-dlp from the card corner, and auto-generate covers from pasted links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "like6666666666/video-cards"
+  },
+  {
+    "id": "csv-deck",
+    "name": "CSV Deck",
+    "author": "zengkaimin",
+    "description": "Airtable and NocoDB-style workspace for native CSV files: table, card gallery, Kanban board, charts, rich fields, and formulas with zero lock-in and byte-for-byte CSV portability. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zengkaimin/csv-deck"
   }
 ]
