@@ -67704,13 +67704,6 @@
     "repo": "manuelniehues/obsidian-inline-preview"
   },
   {
-    "id": "universe-view",
-    "name": "UniverseView",
-    "author": "Oliver G",
-    "description": "Turn your notes into a living world: timelines, family trees, realms and dynasties, maps with borders, and fantasy calendars. Written entirely by AI (Claude). - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "stoutcrow/UniverseView"
-  },
-  {
     "id": "passage-index",
     "name": "Passage Index",
     "author": "Live A Quiet Life",
@@ -69695,7 +69688,7 @@
     "id": "pdf-rect-editor",
     "name": "PDF++ Region Editor",
     "author": "Jie Tang",
-    "description": "Resize and move PDF++ rectangular selections, updating Markdown links and Excalidraw crops. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Resize and move PDF++ regions to update the source Markdown link, matching Canvas cards and native Excalidraw PDF crops together. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tang-jay/obsidain-pdf-rect-editor"
   },
   {
@@ -79513,6 +79506,13 @@
     "repo": "xueron/ima-to-obsidian"
   },
   {
+    "id": "stagepost",
+    "name": "Stagepost",
+    "author": "muzaijian",
+    "description": "Shows where each task stands in the grill → spec → tickets → implement → review pipeline, rendered as a stage trail under the task heading. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "muzaijian/obsidian-stagepost"
+  },
+  {
     "id": "harada-grid",
     "name": "Harada Grid",
     "author": "David Gorodenko",
@@ -79537,7 +79537,7 @@
     "id": "smart-workspace-desktop",
     "name": "Smart WorkSpace",
     "author": "Smart",
-    "description": "在本地库中管理待办、规划、项目、习惯和专注记录。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Manage to-dos, plans, projects, habits, and focus records in the local library. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "winter-simon/smart-workspace-public"
   },
   {
@@ -79742,5 +79742,19 @@
     "author": "erankatz",
     "description": "Write long-form projects in plain Markdown: focus and typewriter modes, project shelf, organizer, corkboard, outline, writing log, prose check, wiki underlining, and citations from Zotero or BibTeX/RIS files. English and Hebrew. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "erankatz2020/writers-den"
+  },
+  {
+    "id": "canvas-line-style",
+    "name": "Canvas Fold",
+    "author": "Jie Tang",
+    "description": "Set Canvas edges to solid or dashed lines and fold branches that start on the right side of a card. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tang-jay/canvas-fold"
+  },
+  {
+    "id": "my-board",
+    "name": "My Board",
+    "author": "Kartik Jangid",
+    "description": "A local-first note board with Markdown notes, checklists, labels, reminders, attachments and whiteboards. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "siebengestirn/my-board"
   }
 ]
