@@ -56241,7 +56241,7 @@
     "id": "wiki-paste",
     "name": "Wiki Paste",
     "author": "xfjbnlsnflb",
-    "description": "Preserve copied wiki text when pasting into Obsidian Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Preserve copied wiki text, convert Web/AI LaTeX formulas, and enhance Canvas and Markdown pasting in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hawaka6667-dev/obsidian-wiki-paste"
   },
   {
@@ -59871,20 +59871,6 @@
     "repo": "jarrycf/fluxtimer"
   },
   {
-    "id": "clockify-mobile-timer",
-    "name": "Mobile Timer for Clockify",
-    "author": "Michael",
-    "description": "Starts, stops and switches your Clockify timer from a note, on phone and desktop, and shows the running timer and today's total. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/clockify-mobile-timer"
-  },
-  {
-    "id": "call-notes-sync",
-    "name": "Call Notes Sync",
-    "author": "Michael",
-    "description": "Unofficial sync of your Fathom meeting summaries and action items into your vault, one note per meeting. Not made by Fathom. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/call-notes-sync"
-  },
-  {
     "id": "handylearn",
     "name": "HandyLearn",
     "author": "ying feng",
@@ -60891,13 +60877,6 @@
     "author": "Garrett Riefenstahl",
     "description": "Sync your vault both ways with Google Drive, Dropbox, OneDrive or any other rclone remote. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "garrett2918/obsidian-rclone-bisync"
-  },
-  {
-    "id": "compile-loss-check",
-    "name": "Compile Loss Check",
-    "author": "Michael",
-    "description": "Find source paragraphs that do not match a compiled manuscript. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/compile-loss-check"
   },
   {
     "id": "atlas-sidebar",
@@ -71470,6 +71449,13 @@
     "repo": "theshiningroastpanda/calcul-inline"
   },
   {
+    "id": "neon-work",
+    "name": "Neon Work",
+    "author": "Kevin Mulholland",
+    "description": "Dashboard, project planning (Gantt, board, holidays, reports), tasks, time tracking and research notes, by customer or PARA. Local and read-only by default. Based on Neon Deck by Yobzs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "27escape/neon-work-obsidian"
+  },
+  {
     "id": "linked-note-suggester",
     "name": "Linked Note Suggester",
     "author": "Atlas Creative",
@@ -77238,13 +77224,6 @@
     "repo": "xczs666/obsidian-diagram-ink"
   },
   {
-    "id": "tgsync",
-    "name": "tgsync",
-    "author": "arash soltani nejad",
-    "description": "Sync your vault, end-to-end encrypted, through a private Telegram group. Free storage; notes edited on two devices merge. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "f0x1en/tgsync"
-  },
-  {
     "id": "better-live-background",
     "name": "Better Live Background",
     "author": "theofalso",
@@ -79552,7 +79531,7 @@
     "name": "Smart WorkSpace",
     "author": "Smart",
     "description": "Manage to-dos, plans, projects, habits, and focus records in the local library. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "winter-simon/smart-workspace-public"
+    "repo": "winter-simon/smart-workspace"
   },
   {
     "id": "rdkit-structures",
@@ -79814,6 +79793,13 @@
     "repo": "taigakoizumi/free-slots"
   },
   {
+    "id": "changelogger",
+    "name": "Changelogger",
+    "author": "wennlenn",
+    "description": "Changelogger is a plugin to help creating changelogs in daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wennlenn/changelog-obsidian-plugin"
+  },
+  {
     "id": "day-wrap",
     "name": "Day Wrap",
     "author": "Taiga Koizumi",
@@ -79861,5 +79847,54 @@
     "author": "Change",
     "description": "预览公式、图表和章节引用，固定对照，并通过可堆叠浮标返回阅读位置。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "changeuu/ReferenceBuoys"
+  },
+  {
+    "id": "ob-office-hub",
+    "name": "Office Hub",
+    "author": "Leo_Messi07",
+    "description": "左侧边栏一键打开办公面板：新建 10 类笔记、剪藏网页、插入代码片段；.md 和 .canvas 文件右键也有入口，还能把画布转成大纲笔记。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "like6666666666/obsidian-office-hub"
+  },
+  {
+    "id": "ob-fixed-templates",
+    "name": "Fixed Templates",
+    "author": "Leo_Messi07",
+    "description": "一套固定的中文笔记模板（日记/会议/项目/读书/代码/学习/排障/周报/灵感/剪藏），一条命令新建并按变量填好内容，模板文件可自由修改。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "like6666666666/obsidian-fixed-templates"
+  },
+  {
+    "id": "ob-code-assist",
+    "name": "Code Assist",
+    "author": "Leo_Messi07",
+    "description": "代码块复制/下载/折叠工具条、代码片段库与 ;; 补全、选区一键包成代码块、清洗网页复制来的代码、生成代码笔记，可选接入 Ollama 解释代码。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "like6666666666/obsidian-code-assist"
+  },
+  {
+    "id": "ob-web-clipper",
+    "name": "Page Clipper",
+    "author": "Leo_Messi07",
+    "description": "把文章、博客、知乎、论坛（Discourse/V2EX/Reddit）、公众号等网页抓取正文并转成 Markdown 存进库，支持图片本地化、批量队列与可选 AI 摘要。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "like6666666666/obsidian-web-clipper"
+  },
+  {
+    "id": "vocab-srs",
+    "name": "Vocabit",
+    "author": "segawa-s",
+    "description": "Build an English vocabulary notebook with dictionary lookup, duplicate detection, CEFR levels and FSRS spaced-repetition flashcards. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "segawa-s/obsidian-vocab-srs"
+  },
+  {
+    "id": "shot-frame",
+    "name": "Shot Frame",
+    "author": "noah-tran",
+    "description": "Beautify screenshots, vault images, code blocks, and quotes into styled PNG cards locally. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "noah-tran/shot-frame"
+  },
+  {
+    "id": "math-and-study-home",
+    "name": "Math and Study Home",
+    "author": "RT",
+    "description": "Visual formula editor, drawing board with smart guides and AI-described graphs, PDF clipping and a checker for broken LaTeX. Made for studying math and physics. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "juanestebanrt/math-and-study-home"
   }
 ]
