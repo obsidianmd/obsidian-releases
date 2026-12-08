@@ -51054,7 +51054,7 @@
     "id": "class-timetable",
     "name": "Class Timetable",
     "author": "Elliott Park",
-    "description": "Weekly class schedule and to-do list for students: exams and assignment deadlines in your sidebar. Paste your timetable or import .ics, open lecture notes in one click. Desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Weekly class schedule for students, with exams, assignments and memos in your sidebar. Paste your timetable or import .ics, open lecture notes in one click. Desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "elliott-json-park/obsidian-class-timetable"
   },
   {
@@ -55445,6 +55445,13 @@
     "author": "Jiří Čepelka ",
     "description": "Sync your vaults through your own self-hosted SimpleSync server. Enter the server address, name and password, then pick a vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jirkacepelka/SimpleSync"
+  },
+  {
+    "id": "dada-todo-list",
+    "name": "Dada Todo List",
+    "author": "plover",
+    "description": "Tasks and checklists in plain Markdown checkboxes. Day, week, month and agenda views, grouped checklists, subtasks, tags, links, drag-to-reschedule, lunar calendar and holidays. Fully local. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "plover-py/obsidian-DadaTodoList"
   },
   {
     "id": "qiaomu-home",
@@ -77266,13 +77273,6 @@
     "repo": "pupu31415926-ux/obsidian-image-studio"
   },
   {
-    "id": "heic-image-preview",
-    "name": "HEIC Image Preview",
-    "author": "ChuanfuChen",
-    "description": "Preview HEIC and HEIF images directly in Obsidian, with zoom, pan, note embeds, and one-click PNG conversion. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "chuanfuchen/obsidian-heic-preview"
-  },
-  {
     "id": "cult-wide-tables",
     "name": "Cult Wide Tables",
     "author": "Anton Ruban",
@@ -78237,13 +78237,6 @@
     "author": "MarxMitX",
     "description": "Sidebar soundboard for game masters: play music, ambiance and SFX from your vault, sorted in folders as deep as you like – with fades, loops, playlists and sound buttons in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "marxmitx/obsidian-audio-deck"
-  },
-  {
-    "id": "sunlight",
-    "name": "Sunlight",
-    "author": "Cloudy Wong",
-    "description": "An offline-first workbench that brings tasks, queries, journals, projects, research, and capture into one vault — 14 modular domains, networking off by default. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cloudy-wong/Sunlight"
   },
   {
     "id": "tubs-renderer",
@@ -79520,13 +79513,6 @@
     "repo": "ze-zeone/obsidian-harada-grid"
   },
   {
-    "id": "sketchnote",
-    "name": "Sketchnote",
-    "author": "Holweck",
-    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bigorneau15652/sketchnote-obsidian"
-  },
-  {
     "id": "shortcut-bar",
     "name": "Shortcut Bar",
     "author": "Obsidian TTRPG Community",
@@ -79756,5 +79742,54 @@
     "author": "Kartik Jangid",
     "description": "A local-first note board with Markdown notes, checklists, labels, reminders, attachments and whiteboards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "siebengestirn/my-board"
+  },
+  {
+    "id": "math-note-ime",
+    "name": "Math Note IME",
+    "author": "1",
+    "description": "Enter formulas from Pinyin and switch between Chinese and English input sources on macOS. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ppppangu/Math-Note-IME"
+  },
+  {
+    "id": "local-meeting",
+    "name": "Local Meeting",
+    "author": "pyochang",
+    "description": "Local Korean meeting transcription with durable audio queues and editable speaker names. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "organic4597/obsidian-local-meeting"
+  },
+  {
+    "id": "todays-home",
+    "name": "Todays Home",
+    "author": "Taiga Koizumi",
+    "description": "Display today's schedule, upcoming deadlines, open tasks, and quick notes in one standalone dashboard with fast capture and one-click task completion. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/todays-home"
+  },
+  {
+    "id": "multi-window",
+    "name": "Multi Window",
+    "author": "drivera0",
+    "description": "Open multiple full windows of the same vault, each with its own sidebars and folder-scoped file explorer. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "drivera0/obsidian-multi-window"
+  },
+  {
+    "id": "free-slots",
+    "name": "Free Slots",
+    "author": "Taiga Koizumi",
+    "description": "Calculate open time slots from your Markdown schedules with buffer and duration filters, and copy formatted availability text in one tap. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/free-slots"
+  },
+  {
+    "id": "day-wrap",
+    "name": "Day Wrap",
+    "author": "Taiga Koizumi",
+    "description": "Calmly triage due and overdue tasks one card at a time at the end of the day with one-tap complete, reschedule, drop, undo, and optional wrap-up logs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/day-wrap"
+  },
+  {
+    "id": "supabird",
+    "name": "SupaBird",
+    "author": "SupaBird",
+    "description": "Share a note or selection to X, LinkedIn, Threads, Bluesky, Instagram and TikTok, now or scheduled. Needs a SupaBird account (free trial). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "farid18baku/obsidian-supabird"
   }
 ]
