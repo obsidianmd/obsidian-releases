@@ -28448,13 +28448,6 @@
     "repo": "mafgin/obsidian-graph-heatmap"
   },
   {
-    "id": "flexplorer",
-    "name": "Flexplorer",
-    "author": "kh4f",
-    "description": "Enhance the file explorer with custom sorting, pinning, and hiding. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kh4f/flexplorer"
-  },
-  {
     "id": "language-learn",
     "name": "Language Learn",
     "author": "mizu1",
@@ -77661,7 +77654,7 @@
     "id": "typeset-page",
     "name": "Typeset.page",
     "author": "Fe Ruiz",
-    "description": "Convert Markdown notes to beautiful DOCX and PDF documents with professional typography. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export Markdown notes to Word (.docx) and PDF with professional typography: cover, table of contents, tables, math and charts. No Pandoc to install. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "feruiz/obsidian-typeset.page"
   },
   {
@@ -80141,5 +80134,12 @@
     "author": "Mariano Insaurralde",
     "description": "Scan, preview, organize, and rename vault images by note folder with safe one-click undo and orphan reporting. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "marianoinsa/obsidian-image-organizer"
+  },
+  {
+    "id": "quill",
+    "name": "Quill",
+    "author": "semiquant",
+    "description": "Handwriting to text: write and draw in your notes with a pen, stylus or Apple Pencil, then convert the ink to Markdown (lists, tables, math) with on-device OCR or AI: Claude, OpenAI, Gemini or a local model. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "semiquant/obsidian-quill"
   }
 ]
