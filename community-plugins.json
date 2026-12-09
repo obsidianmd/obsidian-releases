@@ -2583,6 +2583,13 @@
     "repo": "julesguesnon/obsidian-markdown-shortcuts"
   },
   {
+    "id": "digitalgarden",
+    "name": "Digital Garden",
+    "author": "oleeskild",
+    "description": "Publish your notes to a digital garden for others to enjoy.",
+    "repo": "oleeskild/obsidian-digital-garden"
+  },
+  {
     "id": "obsidian-living-graph",
     "name": "Living Graph",
     "author": "geoffreysflaminglasersword",
@@ -24946,13 +24953,6 @@
     "author": "thalikbussacro",
     "description": "Build graph view filters as structured include/exclude lines with autocomplete for tags, paths, and files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thalikbussacro/graph-filter-builder"
-  },
-  {
-    "id": "remote-ssh",
-    "name": "Remote SSH",
-    "author": "sotashimozono",
-    "description": "Edit remote vaults over SSH/SFTP — VS Code Remote-SSH style. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sotashimozono/obsidian-remote-ssh"
   },
   {
     "id": "smart-note-agent",
@@ -60543,13 +60543,6 @@
     "repo": "ligg1990-cmd/eosidian"
   },
   {
-    "id": "epoch-note-converter",
-    "name": "Epoch Note Converter",
-    "author": "Michael",
-    "description": "Convert a selected Unix timestamp into an explicit UTC or local date and time. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/epoch-note-converter"
-  },
-  {
     "id": "flashcard-studio",
     "name": "Flashcard Studio",
     "author": "Almalkiid",
@@ -61535,13 +61528,6 @@
     "author": "手机电脑同步插件",
     "description": "「shoujidianna」「手机电脑同步」插件：手机、平板、电脑就是同一份库，比特币强度加密、私钥仅在本地，改动平均10 秒送达。图片附件按需加载，点开笔记时才下载，10 GB 的库手机只占几十 MB；每台设备可以单独设只上传、只下载或双向，删错了有云端回收站，保留期内随时找回，改坏了有版本回溯，能回到任意版本。iOS、安卓、鸿蒙、Windows、macOS、统信 UOS 都支持 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "absyw/shoujidiannao"
-  },
-  {
-    "id": "conventional-commit-draft",
-    "name": "Conventional Commit Draft",
-    "author": "Michael",
-    "description": "Group selected conventional commit subjects into a new release draft. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/conventional-commit-draft"
   },
   {
     "id": "openers",
@@ -65203,13 +65189,6 @@
     "author": "clowsuzu",
     "description": "Your vault as a living galaxy: notes orbit as planets, and the sky reacts as you write. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "clowsuzu/rho-network"
-  },
-  {
-    "id": "mermaid-walkthrough",
-    "name": "Mermaid Walkthrough",
-    "author": "Max Kurapov",
-    "description": "Walk through Mermaid sequence diagrams in a document one step at a time, as a sequence or on a draggable participant map, highlighting the active path. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mkurapov/obsidian-mermaid-walkthrough"
   },
   {
     "id": "purewrite-export",
@@ -76630,7 +76609,7 @@
   },
   {
     "id": "map-calendar",
-    "name": "MAPCalendar",
+    "name": "MAPcalender",
     "author": "xuan2025",
     "description": "在 Obsidian 桌面端中嵌入咨询日程面板（独立数据，循环日程）。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xuelierrr/MAPCalendar"
@@ -77264,13 +77243,6 @@
     "author": "Anton Ruban",
     "description": "Review CriticMarkup suggestions in a side panel, table cells included. Accept, reject, or reply. Fork of Track Changes by Phil Baum. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "saneety/cult-track-changes"
-  },
-  {
-    "id": "pustakam",
-    "name": "Pustakam",
-    "author": "Shanmukha",
-    "description": "Clean block-style workspace with pluggable themes, refined typography, nested page sidebar, popovers, slash commands, databases, views, filters, and side-peek drawers. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "memsranga/obsidian-pustakam-plugin"
   },
   {
     "id": "comes",
@@ -79618,13 +79590,6 @@
     "repo": "jackelieson/obsidian-local-note-search"
   },
   {
-    "id": "healthdeck",
-    "name": "HealthDeck",
-    "author": "fjordor-dev",
-    "description": "A personal health journal for tracking medications, lab result trends, doctor visits, referrals, PDF attachments and symptom logs. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "fjordor-dev/healthdeck"
-  },
-  {
     "id": "patchwork",
     "name": "Patchwork",
     "author": "Robert Taylor",
@@ -79971,7 +79936,7 @@
     "id": "encrypted-drive-sync",
     "name": "Encrypted Drive Sync",
     "author": "Li X",
-    "description": "Sync vault notes and large attachments with Google Drive using optional end-to-end encryption and resumable chunked transfers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync vault notes and large attachments with Google Drive using optional end-to-end encryption（Post-Quantum Hybrid，Classic E2EE，Plaintext Mode） and resumable chunked transfers. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nascencex-cell/obsidian-gdrive-e2ee-sync"
   },
   {
@@ -80120,5 +80085,40 @@
     "author": "Uday Prakash",
     "description": "Browse your vault in three calm panes: pinned notes, favourites and notebooks, a note list with previews, and notes with notebook chips and a formatting bar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "udaygprakash/obsidian-quiet-panes"
+  },
+  {
+    "id": "kiokuflow",
+    "name": "kiokuflow - Drive Sync",
+    "author": "TAKESHI MORITA",
+    "description": "Sync vault files with Google Drive through kiokuflow, preview changes, and resolve conflicts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "takeshy/obsidian-kiokuflow"
+  },
+  {
+    "id": "device-file-lock",
+    "name": "Device File Lock",
+    "author": "jpconsuegra",
+    "description": "Locks specific files on this device with a lock icon and prevents opening them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jpconsuegra/obsidian-device-file-lock"
+  },
+  {
+    "id": "gutenpress",
+    "name": "GutenPress",
+    "author": "Jan",
+    "description": "Export notes with pandoc through a transparent dialog that shows every parameter, the exact command and a live log; wikilinks, embeds and comments are handled by an editable Lua filter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sirlaughalot90/obsidian-gutenpress"
+  },
+  {
+    "id": "position-memory",
+    "name": "Position Memory",
+    "author": "OlderTemplar",
+    "description": "Remember each note's last reading position and restore it when the note is opened again. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "oldertemplar/obsidian-position-memory"
+  },
+  {
+    "id": "taskade",
+    "name": "Taskade",
+    "author": "Taskade",
+    "description": "Import open tasks from a Taskade project as a Markdown checklist, and send selected lines to a Taskade project as tasks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johnxie/obsidian-taskade"
   }
 ]
