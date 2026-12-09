@@ -39463,7 +39463,7 @@
     "name": "XU File Catalog",
     "author": "xcloud-ai",
     "description": "Generate clickable table of contents from any Markdown file headings. Supports dynamic code block rendering, command insertion, custom heading levels, styling, and hotkey configuration with conflict detection. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "xcloud-ai/file-catalog"
+    "repo": "xcloud-ai/xu-file-catalog"
   },
   {
     "id": "openloops-hidden-files",
@@ -57414,6 +57414,13 @@
     "repo": "andreygladkov/pix-lifespan-calendar"
   },
   {
+    "id": "session-atlas",
+    "name": "AI Session Atlas",
+    "author": "Oleg Testov",
+    "description": "Search, watch and resume Claude Code and Codex sessions: full-text search, live session cards, usage stats, and agent terminal tabs that come back after a restart. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "olegtestov/obsidian-ai-session-atlas"
+  },
+  {
     "id": "lab-kit",
     "name": "Lab Kit",
     "author": "johnsonolly4",
@@ -74046,13 +74053,6 @@
     "repo": "lemathmath/Obsidian_MM-Canvas-Export"
   },
   {
-    "id": "langscape",
-    "name": "Langscape",
-    "author": "Keylime",
-    "description": "Turn obsidian into your ultimate local first conlanger's toolkit. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "keylimevi/Langscape"
-  },
-  {
     "id": "duo-optimize",
     "name": "Duo Optimize",
     "author": "GINJILISM",
@@ -79987,5 +79987,12 @@
     "author": "Captain H. Barter",
     "description": "Show where you left off and your next step when you open the vault, and get back in with one click. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gudetamafu/where-was-i"
+  },
+  {
+    "id": "vault-graph-mcp",
+    "name": "Vault Graph MCP",
+    "author": "Rahul Gupta",
+    "description": "Serve your vault's link graph to AI assistants through a local, read-only MCP endpoint: backlinks, link paths, hubs, orphans and keyword search. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rrocketter/obsidian-vault-graph"
   }
 ]
