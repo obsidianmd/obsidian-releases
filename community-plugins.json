@@ -70392,13 +70392,6 @@
     "repo": "jimpeterle/Feierabend"
   },
   {
-    "id": "cordee",
-    "name": "Cordee",
-    "author": "RGM",
-    "description": "Share a vault with friends on your own server, with automatic sync and conflict-aware note merging. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "glm02/Obsidian-sync"
-  },
-  {
     "id": "ideamap-sync",
     "name": "ideamap sync",
     "author": "Timothy",
@@ -77079,7 +77072,7 @@
   {
     "id": "better-live-background",
     "name": "Better Live Background",
-    "author": "theofalso",
+    "author": "theocer",
     "description": "Render dynamic wallpapers (images, GIFs, and videos) cleanly behind your notes, PDFs, and images with auto-rotation, schedules, and readability controls. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theocerveralede/obsidian-better-background"
   },
@@ -78150,7 +78143,7 @@
   {
     "id": "code-walkthrough",
     "name": "Code Walkthrough for AI",
-    "author": "theofalso",
+    "author": "theocer",
     "description": "Turn static code blocks into interactive step-by-step walkthroughs with live variables and data structure visualizers (arrays, stacks, queues, linked lists, graphs). - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theocerveralede/obsidian-code-walkthrough"
   },
@@ -78605,7 +78598,7 @@
   {
     "id": "stickytop-notes",
     "name": "StickyTop Notes",
-    "author": "theofalso",
+    "author": "theocer",
     "description": "Place draggable, resizable pastel sticky notes anchored directly inside your notes, with an optional float-on-screen mode. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theocerveralede/obsidian-stickytop-notes"
   },
@@ -79842,6 +79835,13 @@
     "repo": "nascencex-cell/obsidian-gdrive-e2ee-sync"
   },
   {
+    "id": "plan-to-paper",
+    "name": "Plan to Paper",
+    "author": "noah-tran",
+    "description": "PDF plan templates: hyperlinked planners for print and e-ink, prefilled from your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "noah-tran/plan-to-paper"
+  },
+  {
     "id": "taskgroup-progress",
     "name": "Taskgroup progress",
     "author": "Dobya",
@@ -79852,7 +79852,7 @@
     "id": "ibis",
     "name": "Ibis",
     "author": "Diyanko Bhowmik",
-    "description": "Cite from Zotero, BibTeX, CSL-JSON, or RIS as you write. Preview formatted citations and keep a live bibliography. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Cite from Zotero or BibTeX as you write. See citations in over 10,000 styles, keep a live reference list, and copy notes ready to share. Uses the free Ibis app. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ibiscite/obsidian-ibis"
   },
   {
@@ -79936,7 +79936,7 @@
     "id": "mazi-novel",
     "name": "Mazi Novel",
     "author": "law-dot",
-    "description": "长篇小说写作助手：章节树、大纲、角色卡片、关系图谱、伏笔、时间线、组织架构、词条、事件、场景、物品、角色状态时间线、章节元数据分析。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Long-form novel writing assistant: chapter tree, outlines, character cards, relationship graphs, foreshadowing, timelines, org charts, events, scenes, items and chapter analytics. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "law-dot/mazi-obsidian"
   },
   {
@@ -80197,5 +80197,26 @@
     "author": "holaorca",
     "description": "Continuous-scroll calendar for Markdown tasks with multi-day bars, drag-to-resize, recurring skip and abandon, right-click actions, backlog scheduling, Pomodoro timer, and lunar recurrence. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "holaorca/ChronoStream"
+  },
+  {
+    "id": "stock-price-tracker",
+    "name": "Stock Price Tracker",
+    "author": "MelonHub",
+    "description": "Fetch live stock and crypto prices from Yahoo Finance by typing $SYMBOL (e.g. $TSLA) and pressing space. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "melonhubz/Obsidian-Stock-Price-Tracker"
+  },
+  {
+    "id": "tag-section-collector",
+    "name": "Tag Section Collector",
+    "author": "thejifa",
+    "description": "Find heading sections that contain a tag and copy the ones you choose as Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "coreynasfell/tag-section-collector"
+  },
+  {
+    "id": "local-harness",
+    "name": "Local Harness",
+    "author": "liankang",
+    "description": "Run a local AI agent over your vault: it searches and edits notes with tools, shows a diff for every write, and can resume interrupted tasks on mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "liankang0/obsidian-agent"
   }
 ]
