@@ -66304,13 +66304,6 @@
     "repo": "princelundgren/PrinceListsObsidianPlugin"
   },
   {
-    "id": "csv-formula-shield",
-    "name": "CSV Formula Shield",
-    "author": "Michael",
-    "description": "Find formula prefixes in CSV cells and write a separate escaped copy. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/csv-formula-shield"
-  },
-  {
     "id": "amazecomplete",
     "name": "AmazeComplete",
     "author": "nout",
@@ -66358,13 +66351,6 @@
     "author": "Roger Barnes",
     "description": "Validate markdown notes against structured-context schemas, with inline errors, warnings and info in the editor. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mindsocket/obsidian-structured-context"
-  },
-  {
-    "id": "lockfile-upgrade-notes",
-    "name": "Lockfile Upgrade Notes",
-    "author": "Michael",
-    "description": "Compare two npm lockfiles and save a note with package additions, removals, and version changes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/lockfile-upgrade-notes"
   },
   {
     "id": "synology-quicksync",
@@ -78877,7 +78863,7 @@
   },
   {
     "id": "composio-tools",
-    "name": "Composio Tools",
+    "name": "Vault Engine",
     "author": "jaminsmoke",
     "description": "Run your Composio tools without leaving your notes, from a side panel or embedded blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jaminsmoke/obsidian-composio-tools"
@@ -79357,13 +79343,6 @@
     "author": "Obsidian TTRPG Community",
     "description": "Turn any template or any plugin's command into a button — in a toolbar at the top of your notes, the right-click menu, or a sidebar panel. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "obsidian-ttrpg-community/shortcut-bar"
-  },
-  {
-    "id": "smart-workspace-desktop",
-    "name": "Smart WorkSpace",
-    "author": "Smart",
-    "description": "Manage to-dos, plans, projects, habits, and focus records in the local library. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "winter-simon/smart-workspace"
   },
   {
     "id": "rdkit-structures",
@@ -79884,6 +79863,13 @@
     "repo": "enikeevtg/excerpt-notes"
   },
   {
+    "id": "plot-md",
+    "name": "Plot MD",
+    "author": "sophie-altayf",
+    "description": "Fast math plots from plain formulas: functions, complex domain coloring, ODEs, implicit curves, calculus, heatmaps, sliders and export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bloomy-yuki/plot-md"
+  },
+  {
     "id": "where-was-i",
     "name": "Where Was I",
     "author": "Captain H. Barter",
@@ -80108,6 +80094,13 @@
     "repo": "zhaoyunxi802-star/note-snippets"
   },
   {
+    "id": "zotero-literature-importer",
+    "name": "Zotero Literature Importer",
+    "author": "Marius Rueve",
+    "description": "Import papers from your local Zotero library as literature notes with PDF copies and searchable page-marked text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mariusrueve/obsidian-zotero-literature-importer"
+  },
+  {
     "id": "reading-waypoints",
     "name": "Reading Waypoints",
     "author": "Lil' Yabs",
@@ -80290,10 +80283,24 @@
     "repo": "vrytfmcat/brain-scratchpad"
   },
   {
+    "id": "ai-spell-checker",
+    "name": "AI Spell Checker",
+    "author": "SaintByte",
+    "description": "Fixes spelling and grammar in the selected text using an LLM (OpenAI-compatible APIs and OpenRouter). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "saintbyte/ai_spell_checker"
+  },
+  {
     "id": "apple-timer",
     "name": "Apple Timer",
     "author": "KURANADO",
     "description": "A beautiful Pomodoro Technique timer with sound alerts, optional session titles, markdown logs, and task anchors. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kuranado2/obsidian-apple-timer"
+  },
+  {
+    "id": "active-folder-scope",
+    "name": "Active Folder Scope",
+    "author": "Slowpacer9504",
+    "description": "Keep the folder tree visible in File Explorer while the files shown follow your active note, recent folders, and open tabs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "slowpacer9504/active-folder-scope"
   }
 ]
