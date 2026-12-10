@@ -12495,13 +12495,6 @@
     "repo": "linqing24/obsidian-simple-focus"
   },
   {
-    "id": "proletarian-wizard",
-    "name": "Proletarian Wizard Task Manager",
-    "author": "cfe84",
-    "description": "Track your tasks across all the notes in your workspace. Organize your day. Plan your work",
-    "repo": "cfe84/obsidian-pw"
-  },
-  {
     "id": "recently-added-files",
     "name": "Recently Added Files",
     "author": "lemon695",
@@ -40031,13 +40024,6 @@
     "author": "Grub Basket",
     "description": "Excel-grade editable grid over your notes' frontmatter: multi-cell selection, fill down/right, find & replace in selection, keyboard-first editing, heading-content columns. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "grub-basket/gridsense"
-  },
-  {
-    "id": "simple-sticky-notes",
-    "name": "Simple Sticky Notes",
-    "author": "Alper Dogan",
-    "description": "Open floating sticky-note popups with pin, colors, and workspace restore. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rephila/simple-sticky-notes"
   },
   {
     "id": "tidy-titles",
@@ -78716,10 +78702,10 @@
   },
   {
     "id": "html-study-reader",
-    "name": "HTML Study Reader",
+    "name": "HTML Reader and Editor",
     "author": "Vop",
-    "description": "Read local HTML, highlight passages, add notes, and optionally sync plain paragraph edits to matching Markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "632764752j-png/html-study-reader"
+    "description": "Read and edit local HTML, highlight text, add notes, and optionally sync paragraph changes to Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "632764752j-png/Obsidian-html-study-reader"
   },
   {
     "id": "bevia-navigator",
@@ -79726,14 +79712,14 @@
     "id": "ob-fixed-templates",
     "name": "Fixed Templates",
     "author": "Leo_Messi07",
-    "description": "一套固定的中文笔记模板（日记/会议/项目/读书/代码/学习/排障/周报/灵感/剪藏），一条命令新建并按变量填好内容，模板文件可自由修改。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Twenty ready-made note templates (daily, meeting, project, reading, code, study, bug, weekly, idea, web clip, monthly, retro, requirement, interview, content, goals, tasks, API, release, travel), one - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "like6666666666/obsidian-fixed-templates"
   },
   {
     "id": "ob-code-assist",
     "name": "Code Assist",
     "author": "Leo_Messi07",
-    "description": "代码块复制/下载/折叠工具条、代码片段库与 ;; 补全、选区一键包成代码块、清洗网页复制来的代码、生成代码笔记，可选接入 Ollama 解释代码。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Code completion inside code blocks, plus a toolbar for copy/fold/download, ;; snippet expansion, selection wrapping and code cleaning. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "like6666666666/obsidian-code-assist"
   },
   {
@@ -79861,6 +79847,13 @@
     "author": "Dobya",
     "description": "Group your tasks and watch your progress. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dobya11/taskgroup-progress"
+  },
+  {
+    "id": "ibis",
+    "name": "Ibis",
+    "author": "Diyanko Bhowmik",
+    "description": "Cite from Zotero, BibTeX, CSL-JSON, or RIS as you write. Preview formatted citations and keep a live bibliography. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ibiscite/obsidian-ibis"
   },
   {
     "id": "postiz-drafts",
@@ -80190,5 +80183,19 @@
     "author": "Jianyu",
     "description": "Split a double-headed Canvas arrow, or two overlapping opposite arrows, into two side-by-side one-way arrows you can edit separately. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "afterimagellc/Canvas_Split_Arrows_for_obsidian"
+  },
+  {
+    "id": "kanvaso-desegno",
+    "name": "Kanvaso-Desegno",
+    "author": "Nonna Neĝkuniklo",
+    "description": "Draw freehand directly on Canvas, save strokes as standalone theme-aware SVG files, and re-edit drawings anytime. UI in Esperanto. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "negxkuniklo/kanvaso-desegno"
+  },
+  {
+    "id": "chronostream",
+    "name": "ChronoStream",
+    "author": "holaorca",
+    "description": "Continuous-scroll calendar for Markdown tasks with multi-day bars, drag-to-resize, recurring skip and abandon, right-click actions, backlog scheduling, Pomodoro timer, and lunar recurrence. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "holaorca/ChronoStream"
   }
 ]
