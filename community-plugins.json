@@ -18760,6 +18760,13 @@
     "repo": "bpiwowar/obsidian-zotero-annotations"
   },
   {
+    "id": "slyde",
+    "name": "Slyde",
+    "author": "JWC",
+    "description": "Control the readable line width of your notes with a slider in the status bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jasperwoodchuck/slyde"
+  },
+  {
     "id": "dxf-viewer",
     "name": "DXF Viewer",
     "author": "eweinhoffer",
@@ -22930,13 +22937,6 @@
     "author": "rvben",
     "description": "Lint markdown files with rumdl - a fast markdown linter. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rvben/obsidian-rumdl"
-  },
-  {
-    "id": "colorful-heading-underlines",
-    "name": "Colorful Heading Underlines",
-    "author": "churnish",
-    "description": "Add colorful underlines to identify heading levels. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "churnish/colorful-heading-underlines"
   },
   {
     "id": "taskchute-plus",
@@ -70724,7 +70724,7 @@
     "id": "jpeg-xl",
     "name": "JPEG XL",
     "author": "Jack Skipworth",
-    "description": "Shrink the pictures in your vault. Convert PNG, JPEG, WebP and GIF to JPEG XL and view .jxl files in notes. Offline, links updated, originals kept unless you choose otherwise. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Shrink the pictures in your vault. Convert PNG, JPEG, WebP and GIF to JPEG XL and view .jxl files in notes. Offline, links updated, keeps originals unless you choose otherwise. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jackskip22/rapier-plugins"
   },
   {
@@ -72710,7 +72710,7 @@
   },
   {
     "id": "source-workbench",
-    "name": "Guanlan Reader",
+    "name": "Tidepool",
     "author": "帆",
     "description": "Follow sources, read selected articles and videos, and save them to a local reading library. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wangkefan0309-ui/guanlan"
@@ -80108,6 +80108,13 @@
     "repo": "zuojinxin/obsidian-folder-hush"
   },
   {
+    "id": "flareins-companion",
+    "name": "FlareIns Companion",
+    "author": "wbs21",
+    "description": "Sync notes and attachments between Obsidian and FlareIns over an encrypted local network. No cloud or account. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wbs21/FlareIns-Companion"
+  },
+  {
     "id": "audio-transcript-app",
     "name": "Audio Transcript App",
     "author": "Valeri Kluger",
@@ -80537,7 +80544,7 @@
   {
     "id": "bilingual-reading-zh",
     "name": "Bilingual Translation",
-    "author": "冬dongguzai",
+    "author": "Luminous Xanadu",
     "description": "在阅读视图中按段对照简体中文译文和外语原文，支持本机 Codex 和兼容 OpenAI 的模型服务. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dongguzai/bilingual-reading-zh"
   },
@@ -80554,6 +80561,13 @@
     "author": "AIVideoWatch Research",
     "description": "Insert live verified AI video generator and pay-per-second API pricing tables from aivideowatch.com (96 platforms, 33 frontier models). - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "watchingyourback1/obsidian-aivideowatch"
+  },
+  {
+    "id": "antigravity-gemini-chat",
+    "name": "Antigravity Gemini Chat",
+    "author": "Matteo Bonomo",
+    "description": "Chat with Gemini and edit Markdown, Canvas, and binary files directly in your vault via Antigravity CLI - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "17mattee/obsidian-antigravity-chat"
   },
   {
     "id": "zone-overlap",
@@ -80575,5 +80589,19 @@
     "author": "Taiga Koizumi",
     "description": "Turn words from your note into a school of swimming fish. Tap a fish to see its word and how often it appears. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "taigakoizumi/ink-aquarium"
+  },
+  {
+    "id": "yunjian-vault-sync",
+    "name": "Yunjian S3 Sync",
+    "author": "zldf",
+    "description": "通过 S3 兼容对象存储双向同步笔记和附件，支持同步预览、定时同步和冲突处理. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "huyang2019/vault-s3-sync"
+  },
+  {
+    "id": "rocker-gestures",
+    "name": "Rocker Gestures",
+    "author": "xicu",
+    "description": "Go back and forward in note history with mouse rocker gestures: hold the right button and click left to go back, hold left and click right to go forward. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xicum/obsidian-rocker-gestures"
   }
 ]
