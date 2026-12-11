@@ -5579,6 +5579,13 @@
     "repo": "numeroflip/obsidian-auto-template-trigger"
   },
   {
+    "id": "flowershow",
+    "name": "Publish with Flowershow",
+    "author": "Flowershow",
+    "description": "Publish your Obsidian vault as a beautiful website. Perfect for digital gardens, blogs, documentation, wikis, and knowledge bases.",
+    "repo": "flowershow/obsidian-flowershow"
+  },
+  {
     "id": "open-plugin-settings",
     "name": "Open Plugin Settings",
     "author": "Mara",
@@ -6144,13 +6151,6 @@
     "author": "ckt1031",
     "description": "Compress images using TinyPNG to save your storage.",
     "repo": "ckt1031/obsidian-tinypng-plugin"
-  },
-  {
-    "id": "css-editor",
-    "name": "CSS Editor",
-    "author": "zachatoo",
-    "description": "Edit CSS snippet files.",
-    "repo": "zachatoo/obsidian-css-editor"
   },
   {
     "id": "bulk-exporter",
@@ -14614,6 +14614,13 @@
     "author": "hacker-c",
     "description": "Open the current project or file in github.com.",
     "repo": "hacker-c/obsidian-open-in-github-plugin"
+  },
+  {
+    "id": "jira-sync",
+    "name": "Jira Issue Manager",
+    "author": "alamion",
+    "description": "Get Jira issues, create and update them. Issue status and worklog management.",
+    "repo": "alamion/obsidian-jira-sync"
   },
   {
     "id": "data-fetcher",
@@ -64603,13 +64610,6 @@
     "repo": "ashotis/vDocs"
   },
   {
-    "id": "chart-hands",
-    "name": "Chart Hands",
-    "author": "everydaymind",
-    "description": "Render Plotly charts from code blocks and give LLM agents tools to write and check them. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "everydaymind/obsidian-chart-hands"
-  },
-  {
     "id": "organise-tasks",
     "name": "Organise Tasks",
     "author": "davison",
@@ -64813,6 +64813,13 @@
     "repo": "tradoshi-ltd/tradoshi-obsidian"
   },
   {
+    "id": "herdr",
+    "name": "Herdr",
+    "author": "xicu",
+    "description": "Run and watch herdr AI coding agents from a terminal view, on desktop and mobile, and sync this vault with your laptop. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xicum/obsidian-herdr"
+  },
+  {
     "id": "regex-search-bar",
     "name": "Regex Search Bar",
     "author": "Patrick Stephens",
@@ -64846,6 +64853,13 @@
     "author": "nexsis",
     "description": "Track your time in the vault with a calm little watch over your notes. It pauses when you go idle and opens into a calendar with time and word stats. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nexziz/pocket-watch"
+  },
+  {
+    "id": "md-to-hwpx",
+    "name": "HWPX Exporter",
+    "author": "everydaymind",
+    "description": "Export Markdown notes to Hangul HWPX documents formatted by HWPX templates, with an MCP-like API for AI agent plugins. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-hwpx-exporter"
   },
   {
     "id": "relative-image-width",
@@ -70189,6 +70203,13 @@
     "repo": "remriel/morning-pages-analytics"
   },
   {
+    "id": "hwp-hands",
+    "name": "HWP Hands",
+    "author": "everydaymind",
+    "description": "Open and edit HWP and HWPX documents locally with a bundled RHWP engine, and expose a versioned document API to other plugins. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-hwp-hands"
+  },
+  {
     "id": "renor",
     "name": "Renor",
     "author": "Renor",
@@ -70201,6 +70222,13 @@
     "author": "AJ",
     "description": "Write flashcards in your notes and review them in Anki. Incremental sync over AnkiConnect, card templates as commands, maths that never breaks, and nothing ever deleted. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arangutambo/obsidian-anki-desk"
+  },
+  {
+    "id": "kordoc-transform",
+    "name": "KorDoc Transform",
+    "author": "everydaymind",
+    "description": "Convert Korean HWP, HWPX and HWPML documents, PDF, Excel, Word and PowerPoint files to Markdown, preview and edit HWPX, and export Markdown to HWPX offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-kordoc-transform"
   },
   {
     "id": "vault-screen-lock",
@@ -70724,7 +70752,7 @@
     "id": "jpeg-xl",
     "name": "JPEG XL",
     "author": "Jack Skipworth",
-    "description": "Shrink the pictures in your vault. Convert PNG, JPEG, WebP and GIF to JPEG XL and view .jxl files in notes. Offline, links updated, keeps originals unless you choose otherwise. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Shrink pictures in your vault. Convert PNG, JPEG, WebP and GIF to JPEG XL. View .jxl files in notes. Updates links and keeps originals by default, or trash after conversion. Keeps text exact. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jackskip22/rapier-plugins"
   },
   {
@@ -79779,6 +79807,13 @@
     "repo": "guilherme-silva-accioli/obsidian-readest-template-sync"
   },
   {
+    "id": "csv-dashboard",
+    "name": "CSV Dashboard",
+    "author": "Chris Oguntolu",
+    "description": "Turn any list into a little database. Cards, tables and forms for your CSV files, lists that link to each other, saved filters, and dashboards with charts, boards and graphs written as notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chrisurf/obsidian-csv-dashboard"
+  },
+  {
     "id": "spicy-side-quests",
     "name": "Spicy Side Quests",
     "author": "zednx",
@@ -79861,13 +79896,6 @@
     "author": "elab-studio",
     "description": "Offline style checks for clearer writing: long sentences, passive voice, filler words, simpler words and a readability grade. Optional Pro AI grammar fixes and rewrites. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "didrod205/tighten"
-  },
-  {
-    "id": "webbat",
-    "name": "WebBat",
-    "author": "Isaac Friedenson",
-    "description": "A real Chromium browser in a pane beside your notes: tabs, history, bookmarks, downloads, find-in-page, zoom, and clipping pages into Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ifriedenson/webbat"
   },
   {
     "id": "bookbat",
@@ -80290,13 +80318,6 @@
     "repo": "jaminsmoke/obsidian-vault-engine"
   },
   {
-    "id": "epher",
-    "name": "epher",
-    "author": "Upy Esp",
-    "description": "Evaluate math and graphs inside your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "upyesp/obsidian-epher"
-  },
-  {
     "id": "encryptor",
     "name": "Encryptor",
     "author": "Ivan",
@@ -80584,6 +80605,13 @@
     "repo": "taigakoizumi/section-packet"
   },
   {
+    "id": "citations-redux",
+    "name": "Citations redux",
+    "author": "James Jensen",
+    "description": "Automatically search and insert citations from a Zotero library. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jajaperson/obsidian-citation-plugin"
+  },
+  {
     "id": "ink-aquarium",
     "name": "Ink Aquarium",
     "author": "Taiga Koizumi",
@@ -80598,10 +80626,59 @@
     "repo": "huyang2019/vault-s3-sync"
   },
   {
+    "id": "bz-home",
+    "name": "bz home",
+    "author": "叫我包仔",
+    "description": "A dockable home panel for your vault: notes, files, commands and companion plugins in one page, in 11 dockable forms. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yeshimei/bz-home"
+  },
+  {
     "id": "rocker-gestures",
     "name": "Rocker Gestures",
     "author": "xicu",
     "description": "Go back and forward in note history with mouse rocker gestures: hold the right button and click left to go back, hold left and click right to go forward. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xicum/obsidian-rocker-gestures"
+  },
+  {
+    "id": "smart-git",
+    "name": "Smart Git",
+    "author": "xicu",
+    "description": "A lazygit-style git panel: stage lines, rewrite history, resolve conflicts and work inside submodules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xicum/obsidian-smart-git"
+  },
+  {
+    "id": "rpg-publisher",
+    "name": "RPG Publisher",
+    "author": "Christian Buggedei",
+    "description": "Turns a game written in your vault into its published files: compiled text, book PDFs, card sheets and one versioned release. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jollyorc/rpg-publisher"
+  },
+  {
+    "id": "live-preview-svg-compat",
+    "name": "Live Preview SVG Compatibility",
+    "author": "joeljhou",
+    "description": "Fixes visible backslashes and missing arrowheads in embedded SVG images in Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "joeljhou/live-preview-svg-compat"
+  },
+  {
+    "id": "smart-link-updater",
+    "name": "AnchorSync",
+    "author": "ze",
+    "description": "Automatically update Wiki, Markdown, YAML, and Canvas links when moving headings or block IDs across notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "distantlullaby/obsidian-anchorsync"
+  },
+  {
+    "id": "quick-marks",
+    "name": "Quick Marks",
+    "author": "kubamiszcz",
+    "description": "Toggle task priorities and configurable tags, or clear selected tags across your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kubamiszcz/obsidian-quick-marks"
+  },
+  {
+    "id": "prompthub",
+    "name": "PromptHub",
+    "author": "neo466-eacc",
+    "description": "Collect user prompts from local AI coding tools and organize them by platform, project and session. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "neo466-eacc/obsidian-prompthub"
   }
 ]
