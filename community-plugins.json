@@ -1367,7 +1367,7 @@
   {
     "id": "initiative-tracker",
     "name": "Initiative Tracker",
-    "author": "obsidian-ttrpg-community",
+    "author": "Coz",
     "description": "TTRPG initiative tracker.",
     "repo": "obsidian-ttrpg-community/initiative-tracker"
   },
@@ -37018,7 +37018,7 @@
   {
     "id": "universal-timestamp",
     "name": "Universal Timestamp",
-    "author": "Morglaf",
+    "author": "L'Atelier",
     "description": "Insérez des horodatages universels et associez-les à vos enregistrements externes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "atelier-recherche/Universal-Timestamp"
   },
@@ -79968,6 +79968,20 @@
     "repo": "johnxie/obsidian-taskade"
   },
   {
+    "id": "skin-switcher",
+    "name": "Skin Switcher",
+    "author": "riliqueli",
+    "description": "Six artistic UI skins with 50+ palettes, custom color pickers, View Transition note animations, weather effects, and interactive widgets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "riliqueli/obsidian-skin-switcher"
+  },
+  {
+    "id": "art-pomodoro",
+    "name": "Art Pomodoro",
+    "author": "riliqueli",
+    "description": "Focus timer with Web Audio chimes, floating always-on-top pop-out window, multi-device Markdown logs, and adaptive styling for Skin Switcher. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "riliqueli/obsidian-art-pomodoro"
+  },
+  {
     "id": "confluence-markdown-publisher-redux",
     "name": "Confluence Markdown Publisher Redux",
     "author": "kotborealis",
@@ -80015,13 +80029,6 @@
     "author": "hasbati",
     "description": "Insert Umm al-Qura Hijri dates into notes, convert Gregorian dates, add a Hijri date property, and embed monthly Hijri calendars. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hasbati/hasbati-hijri-date-obsidian"
-  },
-  {
-    "id": "outline-tree",
-    "name": "Outline Tree",
-    "author": "am1no",
-    "description": "Browse folders and notes as a collapsible outline: drag to reorder, nest notes as sub-notes linked by a parent property, zoom into branches, and jump to headings. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mymobils/obsidian-outline-tree"
   },
   {
     "id": "crm",
@@ -80983,10 +80990,66 @@
     "repo": "paivel/chemistry-word-report"
   },
   {
+    "id": "fig-view",
+    "name": "Figure View",
+    "author": "zhenbin_huang",
+    "description": "Embed Visio diagrams, PowerPoint slides and draw.io files in notes. Display exported pages and open the originals in their default apps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ncepuee/FigureView"
+  },
+  {
     "id": "reaction-structure-search",
     "name": "Reaction Structure Search",
     "author": "paivel",
     "description": "Search .cdx and .cdxml reaction files (Reactio Draw, ChemDraw) by structure or reaction drawn in Reactio Draw, export reactions as Open Reaction Database (ORD) datasets, and prepare PubChem deposition - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "paivel/reaction-structure-search"
+  },
+  {
+    "id": "kanban-day-planner",
+    "name": "Kanban Day Planner",
+    "author": "paivel",
+    "description": "Keeps a Kanban board as a day planner: a list for each day ahead, a weekly cycle that moves unfinished tasks to Unsorted with a tag, and a Today panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/kanban-day-planner"
+  },
+  {
+    "id": "eln-archive-export",
+    "name": "ELN Archive Export",
+    "author": "paivel",
+    "description": "Freeze notes as HTML that opens in any browser: one file or a folder, original-quality images, search, checksums. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/eln-archive-export"
+  },
+  {
+    "id": "telegram-tlc-image",
+    "name": "TLC Photo Inbox",
+    "author": "paivel",
+    "description": "Adds TLC photos from your own Telegram bot to the TLC table of the matching Journal note: the bot lists the latest reactions to choose from; other messages become notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/telegram-tlc-image"
+  },
+  {
+    "id": "trash-can-undo",
+    "name": "Trash Can Undo",
+    "author": "Matthew",
+    "description": "Undo deleting files and folders with Ctrl/Cmd+Z or Edit › Undo, or restore them from a trash can in the status bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matthew-pot/obsidian-trash-can-undo"
+  },
+  {
+    "id": "nmr-downloader",
+    "name": "NMR Downloader",
+    "author": "paivel",
+    "description": "Downloads NMR spectra archives from Gmail (Gmail API with Google sign-in), unpacks them by frequency or into one folder and opens them in MestReNova or Bruker TopSpin. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/nmr-downloader"
+  },
+  {
+    "id": "safari-paper-reader",
+    "name": "Safari Paper Reader",
+    "author": "ruska",
+    "description": "Transforms Markdown notes into a Safari Reader-inspired floating paper sheet with edge-drag resizing, smart heading deduplication, and 2x Retina PNG export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jqlong17/obsidian-safari-paper-reader"
+  },
+  {
+    "id": "reactio-draw",
+    "name": "Reactio Draw",
+    "author": "paivel",
+    "description": "Draw structures and reactions with Reactio Draw in a tab of its own: search queries for Reaction Structure Search and editable scheme pictures in notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/reactio-draw-for-obsidian"
   }
 ]
