@@ -26124,13 +26124,6 @@
     "repo": "gurjar1/auto-heading-obsidian"
   },
   {
-    "id": "lang-plus",
-    "name": "i18n+",
-    "author": "dangehub",
-    "description": "Manage translations for plugins with hot-reload support and crowdsourced dictionaries. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "open-obsidian-i18n/i18n-plus"
-  },
-  {
     "id": "vault-operator",
     "name": "Vault Operator",
     "author": "Sebastian Hanke",
@@ -60683,39 +60676,11 @@
     "repo": "perezamadorluisenrique-gif/word-lookup"
   },
   {
-    "id": "pocket-mochi-export",
-    "name": "Pocket Mochi Export",
-    "author": "Michael",
-    "description": "Export card tagged notes and their local images to a .mochi archive for Mochi. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/pocket-mochi-export"
-  },
-  {
-    "id": "property-change-ledger",
-    "name": "Property Change Ledger",
-    "author": "Michael",
-    "description": "Record observed changes to selected note properties in a local history file. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/property-change-ledger"
-  },
-  {
-    "id": "bases-property-repair",
-    "name": "Bases Property Repair",
-    "author": "Michael",
-    "description": "Repair exact property references in Base files after a property rename. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-property-repair"
-  },
-  {
     "id": "note-word-comments",
     "name": "Word Comment Export",
     "author": "Michael",
     "description": "Export inline note comments as native Word comments in a new DOCX file. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theluckystrike/note-word-comments"
-  },
-  {
-    "id": "revision-session-marks",
-    "name": "Revision Session Marks",
-    "author": "Michael",
-    "description": "Save a writing baseline and turn later edits into a new CriticMarkup review note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/revision-session-marks"
   },
   {
     "id": "novel-kit",
@@ -68155,7 +68120,7 @@
     "id": "tablature",
     "name": "Tablature",
     "author": "hc-nolan",
-    "description": "Write and edit guitar tabs from the keyboard, in fenced code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Write and edit guitar tabs from the keyboard - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hc-nolan/tablature-obsidian"
   },
   {
@@ -78064,6 +78029,13 @@
     "repo": "kamijoucen/obsidian-short-notes"
   },
   {
+    "id": "decaf",
+    "name": "Decaf",
+    "author": "Christopher Mark Gore",
+    "description": "An AI assistant for your vault. It talks to xAI or an OpenAI-compatible server, reads and searches your notes, and waits for Accept before it changes a note. Each chat is a Markdown note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cgore/decaf"
+  },
+  {
     "id": "in-note-gantt",
     "name": "In-Note Gantt Chart",
     "author": "chris-ba-ba",
@@ -80416,13 +80388,6 @@
     "repo": "wockerwalker/lynx-obsidian"
   },
   {
-    "id": "mermaid-gantt-to-pdf",
-    "name": "MermaidGantt2PDF",
-    "author": "zak799",
-    "description": "Automatically exports mermaid gantt charts to PDF when detected changes are made. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zak799/MermaidGantt2PDF"
-  },
-  {
     "id": "apollo-habits",
     "name": "Apollo Habits",
     "author": "Alex",
@@ -81074,10 +81039,31 @@
     "repo": "paivel/open-files-directly"
   },
   {
+    "id": "z-exporter",
+    "name": "Z-Exporter",
+    "author": "Eugene Zimin",
+    "description": "Export notes to Word (.docx) and PDF with the same look. Pick a preset, fonts and alignment, and both formats are laid out from one shared model, so the Word file stays fully editable and the PDF matches it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eugenezimin/z-exporter"
+  },
+  {
     "id": "last-edited-change-log",
     "name": "Last Edited and Change Log",
     "author": "Liam Gour",
     "description": "When you edit a note, set its last edited property and add a row to its history table with the date and next version number. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "virus7976/obsidian-last-edited-plugin"
+  },
+  {
+    "id": "monograph-companion",
+    "name": "Monograph Companion",
+    "author": "baguma03",
+    "description": "Extends the Monograph theme with a folder label above each note title, keyboard link hints for clicking anything on screen, and an option to hide the interface until hovered. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "baguma03/obsidian-monograph-companion"
+  },
+  {
+    "id": "quiet-home",
+    "name": "Quiet Home",
+    "author": "Gianni Amato",
+    "description": "Organize a personal dashboard with shortcuts, tasks, recent notes, and folders. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "guelfoweb/obsidian-quiet-home"
   }
 ]
