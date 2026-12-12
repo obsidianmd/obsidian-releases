@@ -29773,7 +29773,7 @@
   {
     "id": "pandocit",
     "name": "PandoCit",
-    "author": "l'Atelier",
+    "author": "Morglaf",
     "description": "Citations Pandoc, bibliothèque Zotero (API), lecteurs PDF/EPUB et annotations dans Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "atelier-recherche/pandocit"
   },
@@ -36878,7 +36878,7 @@
   {
     "id": "eink-cursor",
     "name": "Eink Cursor",
-    "author": "l'Atelier",
+    "author": "Morglaf",
     "description": "Static cursor for e-ink displays. No settings, no animations. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "atelier-recherche/einkcursor"
   },
@@ -37014,6 +37014,13 @@
     "author": "rxdxxxx",
     "description": "Smart-routes Mermaid diagrams: beautiful-mermaid for its 6 supported types, Obsidian's built-in engine for everything else. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rxdxxxx/obsidian-auto-beautiful-mermaid"
+  },
+  {
+    "id": "universal-timestamp",
+    "name": "Universal Timestamp",
+    "author": "Morglaf",
+    "description": "Insérez des horodatages universels et associez-les à vos enregistrements externes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "atelier-recherche/Universal-Timestamp"
   },
   {
     "id": "calibre-bridge",
@@ -71120,13 +71127,6 @@
     "repo": "citrussy/obsidian-alt-quick-keys"
   },
   {
-    "id": "onenote-style",
-    "name": "Ribbon Toolbar Office Style",
-    "author": "Sundowna",
-    "description": "The Office-style toolbar ribbon you already know: tabs, groups and buttons for any command, customised by right-click and drag and drop. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sundowna/obsidian-onenote-style"
-  },
-  {
     "id": "cursor-smooth-jump",
     "name": "Cursor Smooth Jump",
     "author": "Citrussy",
@@ -80929,7 +80929,7 @@
   {
     "id": "ariadne-osint",
     "name": "Ariadne OSINT",
-    "author": "ARIADNE",
+    "author": "Killu",
     "description": "Run an ARIADNE open-source intelligence search by username, email, phone, domain or IP and get the results as a ready canvas board. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crypto-killu/ariadne-obsidian"
   },
@@ -80967,5 +80967,26 @@
     "author": "mogger-exe",
     "description": "Create portable databases that store records and attachments in a single file. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "opus721/obsidian-buba-bases"
+  },
+  {
+    "id": "cdx-scheme-image",
+    "name": "CDX Scheme Image",
+    "author": "paivel",
+    "description": "Draws the reaction scheme and reagent table of .cdx and .cdxml files (Reactio Draw, ChemDraw) into the matching reaction note and fills pic::, Mass_pic::, yield::, MW:: and the condition fields. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/cdx-scheme-image"
+  },
+  {
+    "id": "chemistry-word-report",
+    "name": "Chemistry Word Report",
+    "author": "paivel",
+    "description": "Generate an editable Word (DOCX) draft of chemistry Supporting Information from reaction notes listed in a Dataview table. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/chemistry-word-report"
+  },
+  {
+    "id": "reaction-structure-search",
+    "name": "Reaction Structure Search",
+    "author": "paivel",
+    "description": "Search .cdx and .cdxml reaction files (Reactio Draw, ChemDraw) by structure or reaction drawn in Reactio Draw, export reactions as Open Reaction Database (ORD) datasets, and prepare PubChem deposition - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "paivel/reaction-structure-search"
   }
 ]
