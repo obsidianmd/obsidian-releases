@@ -1477,13 +1477,6 @@
     "repo": "jglev/obsidian-apply-patterns-plugin"
   },
   {
-    "id": "longform",
-    "name": "Longform",
-    "author": "kevboh",
-    "description": "Helps you write and edit novels, screenplays, and other long projects.",
-    "repo": "kevboh/longform"
-  },
-  {
     "id": "readwise-official",
     "name": "Readwise Official",
     "author": "readwiseio",
@@ -41617,9 +41610,9 @@
   {
     "id": "reflow",
     "name": "Reflow",
-    "author": "Ampdat",
+    "author": "Robert Currie",
     "description": "Convert a PDF into clean, readable Markdown, and export it to EPUB for e-readers, entirely on your device. Figures, tables, and math survive. No API key, no upload, no page limit. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ampdat/reflow"
+    "repo": "rcurrie/reflow"
   },
   {
     "id": "mindmap-mode",
@@ -76258,13 +76251,6 @@
     "repo": "aradia0001/obsidian-git-zh-cn"
   },
   {
-    "id": "mosaicbackend",
-    "name": "Mosaic-Backend",
-    "author": "bot-tesla396",
-    "description": "Personal dashboard with recent notes, folders and a neural network view of your vault. Spanish interface. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bot-tesla369/Mosaic-Backend"
-  },
-  {
     "id": "rocky-assistant",
     "name": "Rocky Assistant",
     "author": "Reza Ali",
@@ -80367,13 +80353,6 @@
     "repo": "joelgaff/solid-voice-memos-sync"
   },
   {
-    "id": "zotlit-zotflow-bridge",
-    "name": "ZotLit + ZotFlow Bridge",
-    "author": "asstrole",
-    "description": "Unifies ZotLit and ZotFlow with Zotero 7 PDF-to-note drag-and-drop, inline citation popovers, standalone child-note deep-scrolling, deep-link copying, and semantic color shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "asstrole/obsidian-zotlit-zotflow-bridge"
-  },
-  {
     "id": "librenotes",
     "name": "LibreNotes",
     "author": "astrobaris",
@@ -81042,7 +81021,7 @@
     "id": "z-exporter",
     "name": "Z-Exporter",
     "author": "Eugene Zimin",
-    "description": "Export notes to Word (.docx) and PDF with the same look. Pick a preset, fonts and alignment, and both formats are laid out from one shared model, so the Word file stays fully editable and the PDF matches it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export notes to Word (.docx) and PDF with the same look. Pick a preset, fonts, alignment, and both formats are laid out from one shared model, so the Word file stays editable and the PDF matches it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eugenezimin/z-exporter"
   },
   {
@@ -81060,10 +81039,66 @@
     "repo": "baguma03/obsidian-monograph-companion"
   },
   {
+    "id": "filewatch",
+    "name": "FileWatch",
+    "author": "Paul Denni",
+    "description": "Show recently created and modified files in a sidebar panel, including changes made by external tools like Claude. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pauldenni/filewatch"
+  },
+  {
+    "id": "clickedit",
+    "name": "ClickEdit",
+    "author": "Paul Denni",
+    "description": "Double-click to enter edit mode and press Escape to return to reading mode. Triple-click to enter source mode. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pauldenni/clickedit"
+  },
+  {
+    "id": "brewin-ledger",
+    "name": "Brewin Ledger",
+    "author": "Salvador Dali",
+    "description": "Track your money by hand: spending against a budget, bills that post themselves, a joint account, net worth, goals and the months ahead. Everything stays in plain notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lepusgriseo/brewin-ledger"
+  },
+  {
     "id": "quiet-home",
     "name": "Quiet Home",
     "author": "Gianni Amato",
     "description": "Organize a personal dashboard with shortcuts, tasks, recent notes, and folders. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "guelfoweb/obsidian-quiet-home"
+  },
+  {
+    "id": "wiki-builder",
+    "name": "Wiki Builder",
+    "author": "Linkpaladino",
+    "description": "Build custom wikis with infoboxes, art and character galleries, floating images, and customizable note backgrounds. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "linkpaladino/obsidian-wiki-builder"
+  },
+  {
+    "id": "citekey-linker",
+    "name": "Citekey Linker",
+    "author": "btromm",
+    "description": "Turn citekey mentions into links to their ZotLit literature notes as soon as the note exists. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "btromm/obsidian-citekey-linker"
+  },
+  {
+    "id": "people-cards-for-x",
+    "name": "People Cards for X",
+    "author": "floopi",
+    "description": "Hover an X handle in your notes to see who the person is, what they posted last and everything you wrote about them. No login or API key. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "floopi10/people-cards-for-x"
+  },
+  {
+    "id": "x-post-alerts",
+    "name": "X Post Alerts",
+    "author": "floopi",
+    "description": "Get an alert and a saved note each time someone you follow closely posts on X. No login or API key. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "floopi10/x-post-alerts"
+  },
+  {
+    "id": "will-it-hit",
+    "name": "Will It Hit",
+    "author": "floopi",
+    "description": "Estimate the chance that your draft passes 10K views on X while you write it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "floopi10/will-it-hit"
   }
 ]
