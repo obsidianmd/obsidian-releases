@@ -37492,6 +37492,13 @@
     "repo": "laurent-ferier/pm-compass"
   },
   {
+    "id": "relation-weaver",
+    "name": "Relation Weaver",
+    "author": "guilier",
+    "description": "管理人物关系、阵营、时间线，支持热力图、亲密度演化、生命周期可视化、写作仪表盘 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "guilier/relation-weaver"
+  },
+  {
     "id": "folder-backlinks",
     "name": "Folder Backlinks",
     "author": "Vlad",
@@ -66381,13 +66388,6 @@
     "repo": "alnpokrovsky/base-toolbar-config"
   },
   {
-    "id": "card-walk",
-    "name": "Card Walk",
-    "author": "马自立",
-    "description": "Review #card flashcards and ==cloze== blocks from your notes with Anki scheduling. Answers made on your phone reach Anki on your computer within seconds, and every sync step is shown. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matsurimw/card-walk"
-  },
-  {
     "id": "read-and-return",
     "name": "Read and Return",
     "author": "sr",
@@ -67803,7 +67803,7 @@
   },
   {
     "id": "backlinks-magic",
-    "name": "Backlinks Magic",
+    "name": "Backlinks Magic (Logseq Style)",
     "author": "Wojciech",
     "description": "Show linked references the way Logseq does: whole blocks with their children and breadcrumbs, editable in place, under each note and in the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wlecki/backlinks-magic-for-obsidian"
@@ -80305,9 +80305,9 @@
   },
   {
     "id": "pdf-translator",
-    "name": "PDF Inline Translator",
+    "name": "PDF Scholar",
     "author": "yulindai",
-    "description": "Translate selected text in PDFs inline, stitch broken selections, and save results to Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Translate, ask and understand PDF papers while you read. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "daiyonglin/Obsidian-PDF-translator"
   },
   {
@@ -81450,5 +81450,40 @@
     "author": "kmor8",
     "description": "Barra superior de búsqueda y comandos con interruptor, y selector de imagen de fondo para Kami Theme. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kmor8/Kami-UI"
+  },
+  {
+    "id": "notion-bridge-sync",
+    "name": "Notion Bridge",
+    "author": "Huseyn K. Najafli",
+    "description": "Sync notes both ways with Notion: push or pull single notes, folders or the whole vault, keeping callouts, colors, toggles, columns, tables, images and links intact. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hnajafli/notion-bridge-sync"
+  },
+  {
+    "id": "power-table-merges",
+    "name": "Power Table Merges",
+    "author": "Huseyn K. Najafli",
+    "description": "Merge and align Markdown table cells while keeping the original grid editable. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hnajafli/obsidian-power-table-merges"
+  },
+  {
+    "id": "native-quote-colors",
+    "name": "Native Quote Colors",
+    "author": "Huseyn K. Najafli",
+    "description": "Set background and text colors for blockquotes with a color picker or Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hnajafli/obsidian-native-quote-colors"
+  },
+  {
+    "id": "note-alignment",
+    "name": "Note Alignment",
+    "author": "Huseyn K. Najafli",
+    "description": "Set text alignment and page width for individual notes or an entire vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hnajafli/obsidian-note-alignment"
+  },
+  {
+    "id": "vision-paste",
+    "name": "Vision Paste",
+    "author": "Joy Shen",
+    "description": "Paste screenshots of slides, textbooks and formulas as Markdown with LaTeX math, transcribed by a vision model through any OpenAI-compatible, Anthropic or Gemini API. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xiao-la/vision-paste"
   }
 ]
