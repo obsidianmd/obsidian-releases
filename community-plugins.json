@@ -6559,13 +6559,6 @@
     "repo": "jamesmagoo/nostr-writer"
   },
   {
-    "id": "image-converter",
-    "name": "Image Converter",
-    "author": "xryul",
-    "description": "Convert, compress, resize, annotate, markup, draw, crop, rotate, flip, align, drag-resize, rename with variables, and batch process images: WEBP, JPG, PNG, HEIC, TIF",
-    "repo": "xryul/obsidian-image-converter"
-  },
-  {
     "id": "data-entry",
     "name": "Data Entry",
     "author": "waynevanson",
@@ -12997,6 +12990,13 @@
     "author": "land0r",
     "description": "Render flowcharts using flowchart.js markup.",
     "repo": "land0r/obsidian-flowchart-plugin"
+  },
+  {
+    "id": "koreader-highlights-importer",
+    "name": "KOReader Highlight Importer",
+    "author": "t5k6",
+    "description": "Imports highlights and metadata from KoReader",
+    "repo": "t5k6/obsidian-koreader-highlights"
   },
   {
     "id": "large-language-models",
@@ -80381,6 +80381,13 @@
     "repo": "joelgaff/solid-voice-memos-sync"
   },
   {
+    "id": "zotlit-zotflow-bridge",
+    "name": "ZotLit + ZotFlow Bridge",
+    "author": "asstrole",
+    "description": "Unifies ZotLit and ZotFlow with Zotero 7 PDF-to-note drag-and-drop, inline citation popovers, standalone child-note deep-scrolling, deep-link copying, and semantic color shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asstrole/obsidian-zotlit-zotflow-bridge"
+  },
+  {
     "id": "librenotes",
     "name": "LibreNotes",
     "author": "astrobaris",
@@ -80393,6 +80400,13 @@
     "author": "AW",
     "description": "A lean two-pane navigator: folders above tags, uniform note rows, tag icons, drag notes onto tags or folders. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wockerwalker/lynx-obsidian"
+  },
+  {
+    "id": "mermaid-gantt-to-pdf",
+    "name": "MermaidGantt2PDF",
+    "author": "zak799",
+    "description": "Automatically exports mermaid gantt charts to PDF when detected changes are made. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zak799/MermaidGantt2PDF"
   },
   {
     "id": "apollo-habits",
@@ -80729,13 +80743,6 @@
     "author": "koooyooo",
     "description": "Render Minto-style pyramid structures (logic trees with issue/message nodes) from YAML code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "koooyooo/pyramid-structure-obsidian"
-  },
-  {
-    "id": "heypocket-sync",
-    "name": "HeyPocket Sync",
-    "author": "cornerstone-code",
-    "description": "Sync HeyPocket and Pocket AI voice recordings into Markdown notes with summaries, transcripts, action items, and a local mind map. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cornerstonecode/heypocket-to-obsidian"
   },
   {
     "id": "id-from-title",
@@ -81170,5 +81177,61 @@
     "author": "Alejanders",
     "description": "Musucian's helper 1.0.0 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alejanders/Obsidian-Music-Companion"
+  },
+  {
+    "id": "obsoundian",
+    "name": "Aubsoundian",
+    "author": "Sonna",
+    "description": "Play local audio, bookmark timestamps in notes, practice A–B loops, and organize playlists. Control Spotify from your desktop. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sonna-io/obsoundian"
+  },
+  {
+    "id": "compass",
+    "name": "Compass",
+    "author": "Tim",
+    "description": "Keep a Dotted Folgezettel Zettelkasten in order. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "theselftaughtdev42/compass"
+  },
+  {
+    "id": "line-actions",
+    "name": "Line Actions",
+    "author": "Lifein",
+    "description": "Hover a line to reveal a compact gutter toolbar for formatting, editing, inserting, and running Obsidian commands. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ichris007/line-actions"
+  },
+  {
+    "id": "personal-rpg-panel",
+    "name": "Personal RPG Panel",
+    "author": "nkyeah",
+    "description": "Map your skills, organize equipment, turn journal entries into a timeline, and track income and expenses on an RPG character sheet. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nkyeah/personal-rpg-panel"
+  },
+  {
+    "id": "taxonomy-notetaker",
+    "name": "Taxonomy Note-Taker",
+    "author": "asstrole",
+    "description": "Keyboard-first semantic text colors, background highlights, and colored underlines (Alt+1..9, 3-mode floating palette with Aa formatting menu & 5-tier studio audio pronunciation, customizable palette settings, and optional soft dark-mode prose). Companion to Taxonomy Note-Taker for Zotero 7. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asstrole/obsidian-taxonomy-notetaker"
+  },
+  {
+    "id": "canvas-style-studio",
+    "name": "Canvas Style Studio",
+    "author": "yannbellec",
+    "description": "Style Canvas cards and arrows: text size, fonts, colors, alignment, 24 shapes, fills, borders, shadows, animated arrows, presets and an inspector. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yannbellec/canvas-style-studio"
+  },
+  {
+    "id": "vault-solar-system",
+    "name": "Vault Solar System",
+    "author": "granny",
+    "description": "See your vault as a vaporwave 3D solar system: folders become planets, notes become moons and asteroid belts, and links glow between them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "granny90210/vault-solar-system"
+  },
+  {
+    "id": "custom-local-graph",
+    "name": "Custom Local Graph",
+    "author": "tstsukahara",
+    "description": "Preserve local graph settings across tabs, open custom graphs from notes, and sync shared settings from the global graph on demand. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tstsukahara/obsidian-custom-local-graph"
   }
 ]
