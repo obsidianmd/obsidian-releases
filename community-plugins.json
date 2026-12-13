@@ -5215,6 +5215,13 @@
     "repo": "gaetanmuck/obsidian-flashcard-learning"
   },
   {
+    "id": "any-block",
+    "name": "AnyBlock",
+    "author": "linczero",
+    "description": "Take any fragment as a block and render it into multiple effects.",
+    "repo": "any-block/obsidian-any-block"
+  },
+  {
     "id": "file-order",
     "name": "File Order",
     "author": "lukasbach",
@@ -21154,13 +21161,6 @@
     "repo": "buckleyresearchltd/ObsidianGithubPublisher"
   },
   {
-    "id": "dragger",
-    "name": "Dragger",
-    "author": "ariestar",
-    "description": "Drag and drop any block (paragraphs, headings, lists, etc.) to rearrange content like Notion. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ariestar/obsidian-dragger"
-  },
-  {
     "id": "image-grid",
     "name": "Image Grid",
     "author": "skydiver",
@@ -36400,6 +36400,13 @@
     "repo": "khr0907/obsidian-mouse-handwriting"
   },
   {
+    "id": "bamboo-immortals",
+    "name": "Bamboo Immortals",
+    "author": "羽鳞君",
+    "description": "Bamboo Immortals（竹林修仙传）— 基于OGAS理念的中国风目标自动化管理系统。A Chinese-style goal automation system based on OGAS concepts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "miaoziguan/obsidian-bamboo-immortals"
+  },
+  {
     "id": "pie-tasks",
     "name": "Pie Tasks",
     "author": "Pie Of Mind",
@@ -43165,7 +43172,7 @@
     "id": "oh-my-claudian",
     "name": "Oh My Claudian",
     "author": "Lee",
-    "description": "AI Agents in Obsidian: Claude Code, Codex, Cursor, Grok, OpenCode, Oh My Pi, Pi, and DeepSeek Harness for note chat, inline editing, and file diff review. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with Claude Code, Antigravity CLI, Codex, Cursor, Grok, OpenCode, Oh My Pi, Pi, DeepSeek Harness, and Hermes Agent. Review file diffs and edit notes inline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lee259/oh-my-claudian"
   },
   {
@@ -66997,13 +67004,6 @@
     "repo": "casyfill/Agate"
   },
   {
-    "id": "lifeline",
-    "name": "Lifeline",
-    "author": "Aaqil Ilyas",
-    "description": "Back up your YouTube subscriptions, playlists, and Watch Later list into Markdown notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "aaqil101/obsidian-lifeline"
-  },
-  {
     "id": "clipmd-desktop-tools",
     "name": "Clip2MD Desktop Tools",
     "author": "Clip2MD",
@@ -76377,13 +76377,6 @@
     "repo": "zenithrains/obsidian-notula-scores"
   },
   {
-    "id": "ledgerbook",
-    "name": "Ledgerbook",
-    "author": "Vinson",
-    "description": "Track daily expenses and monthly income in a Markdown file, with a month view, yearly summary, stats, budgets and subscriptions. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "vinsonjing/ledgerbook"
-  },
-  {
     "id": "dictat",
     "name": "dictat",
     "author": "gmleuning",
@@ -78554,6 +78547,13 @@
     "repo": "peihenglu/obsidian-google-sync"
   },
   {
+    "id": "carve",
+    "name": "Carve",
+    "author": "Carve Markup",
+    "description": "Edit and read .crv documents using the Carve markup language. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "markup-carve/obsidian-carve"
+  },
+  {
     "id": "research-tree",
     "name": "Research Tree",
     "author": "yunweilu",
@@ -79266,13 +79266,6 @@
     "author": "gmleuning",
     "description": "Keep an endless to-do list and a cadre of the ten things you are working on now, with a page for each item's notes, attachments and sub-deadlines. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gmleuning/massline"
-  },
-  {
-    "id": "daytrail",
-    "name": "Daytrail",
-    "author": "Sahand",
-    "description": "Quick timestamped jots, a to-do tray and a daily stream, stored as plain bullets in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sahandps/obsidian-daytrail"
   },
   {
     "id": "chat-to-markdown",
@@ -81273,8 +81266,8 @@
     "id": "original-footnote-numbers",
     "name": "Writing Fixes",
     "author": "ilo",
-    "description": "Show footnotes with the numbers (or names) you actually wrote in reading mode. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "someone11155/original-footnote-numbers"
+    "description": "Fix for several minor bugs of obsidian rendering and typing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "someone11155/Writing-fixes"
   },
   {
     "id": "bases-video-cards",
@@ -81310,5 +81303,26 @@
     "author": "张汉堡",
     "description": "Sync notes and attachments through your own Baidu Netdisk app with configurable polling, version history and conflict copies. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zeno-007/baidu-vault-sync"
+  },
+  {
+    "id": "excalidraw-stylus-shortcuts",
+    "name": "Excalidraw Stylus Shortcuts",
+    "author": "bobo",
+    "description": "Customize stylus side buttons (such as Xiaomi Smart Pen) in Excalidraw without modifying Excalidraw itself. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "z-ivo/excalidraw-stylus-shortcuts"
+  },
+  {
+    "id": "regulus-html-export",
+    "name": "Regulus HTML Export",
+    "author": "Regulus Corneas",
+    "description": "Export notes as self-contained HTML files for offline viewing and sharing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "trevorwe252-arch/Regulus-HTML-Export"
+  },
+  {
+    "id": "easymindmap",
+    "name": "EasyMindMap",
+    "author": "Harold Jung",
+    "description": "View the current Markdown note as an EasyMindMap mind map beside the editor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "okpojung/easymindmap-obsidian"
   }
 ]
