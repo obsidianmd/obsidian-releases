@@ -8375,7 +8375,7 @@
     "id": "multi-state-checkbox-switcher",
     "name": "Multi State CheckBox Switcher",
     "author": "kubamiszcz",
-    "description": "Click to handle multistate checkboxes.",
+    "description": "Cycle through configurable checkbox states using hotkeys or optional clicks. Supports forward and reverse switching, nested tasks and multiline selections.",
     "repo": "kubamiszcz/MultiStateCheckBoxSwitcher"
   },
   {
@@ -29897,6 +29897,13 @@
     "repo": "sebshq/obsidian-date-list"
   },
   {
+    "id": "apex-dashboard",
+    "name": "Apex Dashboard",
+    "author": "PandoraReads",
+    "description": "Your personal command center — memos, todos, files, projects all connected for better workflow. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pandorareads/apex-dashboard"
+  },
+  {
     "id": "echo-notes",
     "name": "Echo Notes",
     "author": "anbang278",
@@ -34312,6 +34319,13 @@
     "author": "Morpheus Guo",
     "description": "An aesthetic, highly customizable analog and digital world clock. Features precise global timezones, custom dial geometries, and seamless theme integration. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "morpheusxu/meridian-clock"
+  },
+  {
+    "id": "issuetracker",
+    "name": "IssueTracker",
+    "author": "ming",
+    "description": "Sync GitCode issues, classifications, and daily reports into Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eve1329/issuetracker"
   },
   {
     "id": "burnish",
@@ -62853,6 +62867,13 @@
     "repo": "kbmjj123/json-toolbox"
   },
   {
+    "id": "agent-deck",
+    "name": "Agent Deck",
+    "author": "马自立",
+    "description": "Track Claude Code, Codex, Antigravity, and dozens of agents from Obsidian; delegate with a command; keep agent status in the macOS menu bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matsurimw/obsidian-agent-deck"
+  },
+  {
     "id": "pdf-report-exporter",
     "name": "Report Exporter",
     "author": "Maxence HAEGMAN",
@@ -80577,6 +80598,13 @@
     "repo": "xicum/obsidian-smart-git"
   },
   {
+    "id": "rpg-publisher",
+    "name": "RPG Publisher",
+    "author": "Christian Buggedei",
+    "description": "Turns a game written in your vault into its published files: compiled text, book PDFs, card sheets and one versioned release. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jollyorc/rpg-publisher"
+  },
+  {
     "id": "readmore",
     "name": "ReadMore",
     "author": "FRXN",
@@ -80601,7 +80629,7 @@
     "id": "quick-marks",
     "name": "Quick Marks",
     "author": "kubamiszcz",
-    "description": "Toggle task priorities and configurable tags, or clear selected tags across your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Quickly toggle task priorities and custom tags using hotkeys. Preview and clear selected tags from tasks across your entire vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kubamiszcz/obsidian-quick-marks"
   },
   {
@@ -81711,11 +81739,11 @@
     "repo": "davide-lpn/sorted-checklists"
   },
   {
-    "id": "rclone-sync",
-    "name": "Rclone Sync",
-    "author": "YongTso",
-    "description": "Sync your vault with local rclone (bisync, push, pull), real-time progress, auto-sync, proxy, and .rcloneignore support. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yong-tso/obsidian-rclone-sync"
+    "id": "typist",
+    "name": "Typist",
+    "author": "rishisidhu",
+    "description": "Experience distraction-free writing on a typewriter, right inside your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rishisidhu/typist"
   },
   {
     "id": "fast-note-sync-rev",
@@ -81737,5 +81765,26 @@
     "author": "Recordist",
     "description": "Add your Recordist meetings to your vault as Markdown notes, with the notes, the action items and the words said. Requires the Recordist desktop app. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "recordist-app/obsidian-recordist"
+  },
+  {
+    "id": "syncthing-ignore",
+    "name": "Syncthing Ignore",
+    "author": "heyzec",
+    "description": "Generates Syncthing .stignore files from MD file tags. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "heyzec/obsidian-syncthing"
+  },
+  {
+    "id": "anvil-layouts",
+    "name": "Anvil-Layouts",
+    "author": "Aventhar",
+    "description": "Compose reusable, data-bound page layouts. Free-type markdown into blocks or bind them to note properties. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aventhar/anvil-layouts"
+  },
+  {
+    "id": "readable-values",
+    "name": "Readable Values",
+    "author": "Michael Naumov",
+    "description": "Shows numbers, phone numbers, bank account numbers, dates, sizes and durations in a form that is easier to read, while the note and every copy keep the raw value. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mnaoumov/obsidian-readable-values"
   }
 ]
