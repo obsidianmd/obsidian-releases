@@ -2611,13 +2611,6 @@
     "repo": "anselmwang/obsidian-key-sequence-shortcut"
   },
   {
-    "id": "obsidian-full-calendar",
-    "name": "Full Calendar",
-    "author": "Obsidian Community Archive",
-    "description": "Keep events and manage your calendar alongside all your other notes in your vault.",
-    "repo": "community-archive/obsidian-full-calendar"
-  },
-  {
     "id": "heatmap-calendar",
     "name": "Heatmap Calendar",
     "author": "richardsl",
@@ -11408,6 +11401,13 @@
     "author": "Alan Grainger",
     "description": "Load plugins with a delay on startup, so that you can get your app startup down into the sub-second loading time.",
     "repo": "alangrainger/obsidian-lazy-plugins"
+  },
+  {
+    "id": "keepsidian",
+    "name": "KeepSydian",
+    "author": "lc0rp",
+    "description": "Google Keep sync: one or two-way, on-demand or set and forget.",
+    "repo": "lc0rp/KeepSydian"
   },
   {
     "id": "quick-cards",
@@ -34958,20 +34958,6 @@
     "repo": "tahayigitmelek/mermaid-explorer"
   },
   {
-    "id": "note-radar",
-    "name": "Note Radar",
-    "author": "tahayigitmelek",
-    "description": "Track view statistics for your vault notes. Analyze them with a detailed dashboard. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tahayigitmelek/note-radar"
-  },
-  {
-    "id": "status-pilot",
-    "name": "Status Pilot",
-    "author": "tahayigitmelek",
-    "description": "Track note status, priority, and level metadata from a configurable vault dashboard. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tahayigitmelek/status-pilot"
-  },
-  {
     "id": "inkswell",
     "name": "Inkswell",
     "author": "Dan King",
@@ -35089,13 +35075,6 @@
     "author": "rosswang",
     "description": "边对比 / 流程图 / 幻灯片 / 报告 / 时间线 — 在 Obsidian 中直接渲染空间化 HTML 内容。基于 html-effectiveness 方法论。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yanqingwang/obsidian-html-effectiveness"
-  },
-  {
-    "id": "lapis-lazuli-ai-assistant",
-    "name": "Lapis Lazuli AI Assistant",
-    "author": "tahayigitmelek",
-    "description": "Context-aware inline AI assistance for active Markdown notes with DeepSeek, OpenAI, Gemini, and Claude. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tahayigitmelek/lapis-lazuli-ai-assistant"
   },
   {
     "id": "csdn-sync",
@@ -45071,6 +45050,13 @@
     "author": "Jakob He",
     "description": "Team knowledge base client — share, consume, and evolve your company's knowledge through silently synced shared folders. An LLM agent handles all the git plumbing so you never have to. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leweii/covault"
+  },
+  {
+    "id": "gantt-this",
+    "name": "Gantt this",
+    "author": "Altarok",
+    "description": "Interactive Gantt charts for custom TTRPG calendars, with support for Bases views. Track campaign events, eras, and timestamps directly from note frontmatter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "altarok/gantt-this"
   },
   {
     "id": "canvas-image-lod",
@@ -59542,13 +59528,6 @@
     "repo": "tuosang/obsidian-sticky-folders"
   },
   {
-    "id": "heading-link-sync",
-    "name": "Heading Link Sync",
-    "author": "Michael",
-    "description": "Update links and embeds to a heading when you rename the heading text in the editor, with no rename dialog. Pro adds Markdown and block ID links. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/heading-link-sync"
-  },
-  {
     "id": "mermaid-kit",
     "name": "Mermaid Kit",
     "author": "paddy",
@@ -60662,32 +60641,11 @@
     "repo": "perezamadorluisenrique-gif/word-lookup"
   },
   {
-    "id": "note-word-comments",
-    "name": "Word Comment Export",
-    "author": "Michael",
-    "description": "Export inline note comments as native Word comments in a new DOCX file. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/note-word-comments"
-  },
-  {
     "id": "novel-kit",
     "name": "Novel-kit",
     "author": "moke525",
     "description": "Write long-form fiction with a workspace per work, plus graph, timeline, fission board, map, spacetime, cards, table and full-text search over plain Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "moke525/obsidian-novel-kit"
-  },
-  {
-    "id": "pocket-symbolic-solver",
-    "name": "Pocket Symbolic Solver",
-    "author": "Michael",
-    "description": "Solve an equation for a chosen symbol and insert the result as display math. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/pocket-symbolic-solver"
-  },
-  {
-    "id": "note-ris-export",
-    "name": "Note RIS Export",
-    "author": "Michael",
-    "description": "Map reference note properties to fields in a local RIS file. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/note-ris-export"
   },
   {
     "id": "float-note",
@@ -72509,7 +72467,7 @@
     "id": "pele-editor",
     "name": "Pele Editor",
     "author": "Alex Hallajian",
-    "description": "Edit colors in Pele diagrams. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Create, edit, style, animate, and export Pele diagrams with a visual sidebar and right-click controls. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alexhallajian/pele-editor-releases"
   },
   {
@@ -75404,6 +75362,13 @@
     "repo": "aiurartanis/Obsidian-Float-Search-Window"
   },
   {
+    "id": "super-csv-editor",
+    "name": "Super CSV Editor",
+    "author": "@SuperSkypper",
+    "description": "Edit CSV files in a spreadsheet grid with fast cell editing and keyboard navigation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "superskypper/Super-CSV-Editor"
+  },
+  {
     "id": "publy",
     "name": "Publy",
     "author": "JiRen",
@@ -76592,6 +76557,13 @@
     "author": "Baohua Yu",
     "description": "Weave your notes, feeds and media into English lessons — word books, in-note highlighting, rich hover cards and FSRS-powered review. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "clareyu-zzz/Obsidian-Lexora"
+  },
+  {
+    "id": "supernote-sync-transcribe",
+    "name": "Supernote Sync and Transcribe",
+    "author": "Lilco",
+    "description": "Sync Supernote Cloud notebooks into your vault, read and embed them, and transcribe handwriting to Markdown with AI OCR (Mistral, OpenAI). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lilco-dev/supernote-sync-transcribe"
   },
   {
     "id": "finplans",
@@ -81453,7 +81425,7 @@
   },
   {
     "id": "musicians-companion",
-    "name": "Musicians Companion",
+    "name": "Musicians Companion 1.0.10",
     "author": "Alejanders",
     "description": "Musician's helper: Guitar and ukulele chord library & identifier, cicrcle of 5th. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alejanders/Obsidian-Musicians-Companion"
@@ -81567,7 +81539,7 @@
     "id": "daybrief",
     "name": "DayBrief",
     "author": "andreykolygin",
-    "description": "Log daily work, carry tasks forward, and turn work entries into Markdown reports. Interface in Russian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Track daily work, carry tasks forward and generate structured Markdown reports by project or date range. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "andreykolygin/obsidian-daybrief"
   },
   {
@@ -81774,6 +81746,13 @@
     "repo": "lmce72/obsidian-fast-note-sync"
   },
   {
+    "id": "structured-graph",
+    "name": "Structured Graph",
+    "author": "benaurel",
+    "description": "Standalone graph view with Tree hierarchy (up/parent, sibling, down/child) and interactive requires hover lists. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "benjaminkost/structured-graph"
+  },
+  {
     "id": "md-table-checkboxes",
     "name": "Table Checkboxes",
     "author": "Egor Urban",
@@ -81844,6 +81823,13 @@
     "repo": "viggomeesters/obsidian-folder-note-click"
   },
   {
+    "id": "headache-diary",
+    "name": "Headache Diary",
+    "author": "Viggo Meesters",
+    "description": "A quick, private headache and migraine diary: log a day in a few taps, stored as plain Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-headache-diary"
+  },
+  {
     "id": "marquee",
     "name": "Marquee",
     "author": "Viggo Meesters",
@@ -81856,5 +81842,40 @@
     "author": "shipitlater",
     "description": "Search notes, folders, and open tabs from a single modal. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shipitlater/obsidian-leaf-search"
+  },
+  {
+    "id": "open-home",
+    "name": "Open Home",
+    "author": "Viggo Meesters",
+    "description": "Open your home note in the active tab with one command. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-open-home"
+  },
+  {
+    "id": "recently-opened",
+    "name": "Recently Opened",
+    "author": "Viggo Meesters",
+    "description": "A sidebar list of the files you opened last. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-recent-files"
+  },
+  {
+    "id": "view-mode",
+    "name": "View Mode",
+    "author": "Viggo Meesters",
+    "description": "Notes you mark for reading open in reading view. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-view-mode"
+  },
+  {
+    "id": "calendar-light",
+    "name": "Calendar Light",
+    "author": "Viggo Meesters",
+    "description": "A fast month calendar for daily and weekly notes in the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-calendar-light"
+  },
+  {
+    "id": "encore",
+    "name": "Encore",
+    "author": "Viggo Meesters",
+    "description": "A music library: every track you like in one fast list with your own ratings and notes, read from plain CSV files such as a Spotify playlist export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viggomeesters/obsidian-encore"
   }
 ]
