@@ -30996,13 +30996,6 @@
     "repo": "youfoundjk/TeXcore"
   },
   {
-    "id": "notepic-oss",
-    "name": "NotePic",
-    "author": "Luhui Dev",
-    "description": "Upload images referenced in the current note to Aliyun OSS, compress them first, and rewrite the links in place. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "luhui-dev/NotePic-Obsidian"
-  },
-  {
     "id": "mac-now-playing",
     "name": "Mac Now Playing",
     "author": "Hajorda",
@@ -32097,9 +32090,9 @@
   {
     "id": "hindsight",
     "name": "Hindsight",
-    "author": "Vectorize",
+    "author": "hindsightai",
     "description": "Sync your notes into a Hindsight memory bank and chat with an AI agent that answers from your vault and cites the source notes. Obsidian stays your single source of truth. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "vectorize-io/hindsight-obsidian"
+    "repo": "hindsightai/hindsight-obsidian"
   },
   {
     "id": "tandem-comments",
@@ -62303,7 +62296,7 @@
     "id": "daily-notes-stream",
     "name": "Daily Notes Stream",
     "author": "Madhurya",
-    "description": "Read your daily notes as one read-only journal timeline with smooth infinite scroll on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search every note or jump to a date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Read your existing daily notes as one read-only journal timeline with infinite scroll on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search every note or jump to a date. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "madhurya27/daily-notes-stream"
   },
   {
@@ -62802,13 +62795,6 @@
     "author": "Genglin Zheng",
     "description": "View JSON as a collapsible rich tree with inline previews for images, colors, links, timestamps, JWT and more. Format, validate, convert to YAML or a table. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kbmjj123/json-toolbox"
-  },
-  {
-    "id": "agent-deck",
-    "name": "Agent Deck",
-    "author": "马自立",
-    "description": "Track Claude Code, Codex, Antigravity, and dozens of agents from Obsidian; delegate with a command; keep agent status in the macOS menu bar. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matsurimw/obsidian-agent-deck"
   },
   {
     "id": "pdf-report-exporter",
@@ -65315,13 +65301,6 @@
     "author": "EduAIoT",
     "description": "Sync videos, articles, photos, files and voice recordings saved in the Yidu Suishoucun WeChat mini program into your vault, with transcripts and AI notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eduaiot/eduaiot-wechat-sync"
-  },
-  {
-    "id": "helenite",
-    "name": "Helenite",
-    "author": "Jinho Jeong",
-    "description": "Sync your notes and attachments across devices with end-to-end encryption. Use your own computer or server as the host. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jinhojeong/helenite-plugin"
   },
   {
     "id": "sync-evo",
@@ -80178,13 +80157,6 @@
     "repo": "bogghi/obsidian-self-chat"
   },
   {
-    "id": "vault-engine",
-    "name": "Vault Engine Tools",
-    "author": "jaminsmoke",
-    "description": "Turn your vault into a workflow engine: run Composio tools, blocks and automations from a side panel or embedded in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jaminsmoke/obsidian-vault-engine"
-  },
-  {
     "id": "epher",
     "name": "epher",
     "author": "Upy Esp",
@@ -81676,13 +81648,6 @@
     "repo": "sanichka/videomark-obsidian"
   },
   {
-    "id": "zotwrite",
-    "name": "ZotWrite",
-    "author": "nix",
-    "description": "Browse local Zotero collections, read PDFs and HTML, cite passages and export to Word with live Zotero fields or clickable links. Windows desktop. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nixwrk/obsidian-zotwrite"
-  },
-  {
     "id": "masthead-controls",
     "name": "Masthead Controls",
     "author": "이광호",
@@ -81900,6 +81865,13 @@
     "repo": "budmonde/obsidian-category-task-capture"
   },
   {
+    "id": "portable-markdown",
+    "name": "Portable Markdown",
+    "author": "Patrick Boake",
+    "description": "Author, preview, and round-trip Portable Markdown (.pmd) containers across desktop and mobile with lossless section preservation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "netscr1be/PMD-Tools"
+  },
+  {
     "id": "checkmate-checklists",
     "name": "CheckMate Checklists",
     "author": "davide-lpn",
@@ -81933,13 +81905,6 @@
     "author": "4aykovski",
     "description": "Personal work-context tracker: every task is a note that keeps the goal, status, step chain, plan and links, so you can pick up where you stopped. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "4aykovski/taskcontext"
-  },
-  {
-    "id": "selection-mark-menu",
-    "name": "Selection Mark Menu",
-    "author": "CTZ",
-    "description": "Wrap selected text with custom prefixes and suffixes from a pop-up menu. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "chartreuse310/obsidian-selection-mark-menu"
   },
   {
     "id": "cashbook",
@@ -81987,7 +81952,7 @@
     "id": "transcript-studio",
     "name": "Transcript Studio",
     "author": "nromik",
-    "description": "Read, structure, review and export Markdown transcripts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Read, navigate, edit, and annotate synchronized audio and video transcripts directly in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nromik/obsidian-transcript-studio"
   },
   {
@@ -82040,17 +82005,24 @@
     "repo": "bengutteridge1/multi-vault-manager"
   },
   {
-    "id": "vault-guard",
-    "name": "Vault Firewall",
-    "author": "Sahand",
-    "description": "Monitor and control network requests made by community plugins, with per-plugin allow, ask, allowlist and block policies. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sahandps/vault-firewall"
-  },
-  {
     "id": "webdav-syncx",
     "name": "webdav syncx",
     "author": "Shuliang LI",
     "description": "Sync notes and attachments with a WebDAV folder. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lsl00/ObsidianSync"
+  },
+  {
+    "id": "table-view",
+    "name": "Table View",
+    "author": "zhenbin_huang",
+    "description": "Format Markdown tables with academic three-line styles, edit captions, and align text and numbers in Reading view and Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ncepuee/TableView"
+  },
+  {
+    "id": "creator-studio",
+    "name": "Creator Studio",
+    "author": "Nelson Pacheco de ",
+    "description": "Content creation hub with a smooth drag-and-drop production Kanban, video cards, packaging checklists, and linked script notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nelxson2099/obsidian-creator-studio"
   }
 ]
