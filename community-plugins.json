@@ -62296,7 +62296,7 @@
     "id": "daily-notes-stream",
     "name": "Daily Notes Stream",
     "author": "Madhurya",
-    "description": "Read your existing daily notes as one read-only journal timeline with infinite scroll on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search every note or jump to a date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Read your existing daily notes as one read-only journal timeline with infinite scroll on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search all notes or jump to a date. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "madhurya27/daily-notes-stream"
   },
   {
@@ -73773,13 +73773,6 @@
     "repo": "qiujv/obsidian_flomo_preview"
   },
   {
-    "id": "smartmd",
-    "name": "SmartMD",
-    "author": "ChYX",
-    "description": "Publish Markdown to SmartKeep, sync vault files with OneDrive on Windows and Android, and review AI edits. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "chen-muxi/smartmd-obsidian"
-  },
-  {
     "id": "unique-id-generator",
     "name": "Unique ID Generator",
     "author": "cojiso",
@@ -77026,6 +77019,13 @@
     "author": "cavinhuang",
     "description": "Manage daily focus, quick capture, RSS reading, AI assistance, and vault organization from one workbench. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cavinhuang/obsidian-vault-pilot"
+  },
+  {
+    "id": "shibei",
+    "name": "Shibei",
+    "author": "mizuka-wu",
+    "description": "Chat with your notes in a right-side AI panel or a Notion-style standalone page, using skills, MCP tools and reviewed write-back with snapshot rollback. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mizuka-wu/obsidian-shibei"
   },
   {
     "id": "ideas-board",
@@ -81217,7 +81217,7 @@
     "id": "youtube-transcript-simplifier",
     "name": "YouTube Transcript Converter",
     "author": "吴姜盛",
-    "description": "Convert YouTube transcripts between Simplified and Traditional Chinese offline. Process new clips automatically or convert one note at a time, with a backup before each change. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert YouTube transcripts between Simplified Chinese and Traditional Chinese offline with OpenCC. Process new clips automatically or on demand, keeping timestamps, links and a backup of each note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wujiangsheng0-ux/obsidian-youtube-transcript-converter"
   },
   {
@@ -81609,7 +81609,7 @@
     "id": "callout-atelier",
     "name": "Callout Atelier",
     "author": "rohitnahar-offical",
-    "description": "Craft custom multi-column callout dashboards, inline callout pills, gradients, neon glows, and multi-column lists with one click — all in one visual Studio.** - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Craft custom multi-column callout dashboards, inline callout pills, gradients, neon glows, and multi-column lists with one click — all in one visual Studio. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rohitnahar-offical/callout-atelier"
   },
   {
@@ -81907,6 +81907,13 @@
     "repo": "4aykovski/taskcontext"
   },
   {
+    "id": "selection-mark-menu",
+    "name": "Selection Mark Menu",
+    "author": "CTZ",
+    "description": "Wrap selected text with custom prefixes and suffixes from a pop-up menu. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chartreuse310/obsidian-selection-mark-menu"
+  },
+  {
     "id": "cashbook",
     "name": "Cashbook",
     "author": "zenpuro",
@@ -82024,5 +82031,40 @@
     "author": "Nelson Pacheco de ",
     "description": "Content creation hub with a smooth drag-and-drop production Kanban, video cards, packaging checklists, and linked script notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nelxson2099/obsidian-creator-studio"
+  },
+  {
+    "id": "sideink",
+    "name": "Sideink",
+    "author": "关千辰",
+    "description": "Word-style Track Changes, zero-pollution margin comments, and AI co-editing for Markdown manuscripts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zheng-qianchen/sideink-obsidian"
+  },
+  {
+    "id": "ai-reading",
+    "name": "AI Reading",
+    "author": "XiaoYi",
+    "description": "Read and translate PDFs and Markdown, discuss passages with AI, and automatically save reading notes with source links. Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xiaoyi-wei/ai-reading"
+  },
+  {
+    "id": "enter-code-fence",
+    "name": "Enter Code Fence",
+    "author": "Bugra",
+    "description": "Complete Markdown code fences on Enter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hanbugra82/enter-code-fence"
+  },
+  {
+    "id": "copy-as-file",
+    "name": "Copy as File",
+    "author": "GJW",
+    "description": "Copy one or more files from the file explorer to the system clipboard for pasting into other apps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "g-jw/obsidian-copy-as-file"
+  },
+  {
+    "id": "project-dashboard",
+    "name": "Project Dashboard",
+    "author": "Umut Öztürk",
+    "description": "Track your projects as trees of tasks, with the hours you and Claude Code spent on each of them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "himuraw/claude-project-desk"
   }
 ]
