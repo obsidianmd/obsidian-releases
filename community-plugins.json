@@ -16500,10 +16500,10 @@
   },
   {
     "id": "edit-link-alias",
-    "name": "Edit Link Alias",
+    "name": "Link Editor",
     "author": "Michael Naumov",
     "description": "Adds edit link alias command.",
-    "repo": "mnaoumov/obsidian-edit-link-alias"
+    "repo": "mnaoumov/obsidian-link-editor"
   },
   {
     "id": "bibtex-scholar",
@@ -30980,6 +30980,13 @@
     "author": "Jovi Koikkara",
     "description": "Automatic equation numbering, Tex Diagrams rendering, and more for Obsidian.md. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "youfoundjk/TeXcore"
+  },
+  {
+    "id": "notepic-oss",
+    "name": "NotePic",
+    "author": "Luhui Dev",
+    "description": "Upload images referenced in the current note to Aliyun OSS, compress them first, and rewrite the links in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "luhui-dev/NotePic-Obsidian"
   },
   {
     "id": "mac-now-playing",
@@ -56795,7 +56802,7 @@
     "name": "Advanced Export",
     "author": "Michael Naumov",
     "description": "Export notes with their attachments and linked notes, picked in a dependency tree. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mnaoumov/obsidian-advanced-markdown-export"
+    "repo": "mnaoumov/obsidian-advanced-export"
   },
   {
     "id": "alias-quick-switcher",
@@ -61145,13 +61152,6 @@
     "repo": "abdulkader-safi/s-color-inline"
   },
   {
-    "id": "substack-export-import",
-    "name": "Substack Export Import",
-    "author": "Michael",
-    "description": "Import Substack writer exports as notes with post bodies, dates, and publication fields. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/substack-export-import"
-  },
-  {
     "id": "pi-harness",
     "name": "Pi Harness",
     "author": "CHAO0120",
@@ -62310,7 +62310,7 @@
     "id": "daily-notes-stream",
     "name": "Daily Notes Stream",
     "author": "Madhurya",
-    "description": "Read your existing daily notes as a read-only journal timeline with infinite scroll, on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search all notes or jump to a date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Read your daily notes as one read-only journal timeline with smooth infinite scroll on desktop and mobile. Uses your Daily notes or Periodic Notes settings. Search every note or jump to a date. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "madhurya27/daily-notes-stream"
   },
   {
@@ -81933,5 +81933,19 @@
     "author": "lyz",
     "description": "Single-file Markdown Kanban board with priority swimlanes, table view, and lightweight timeline for personal development. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yzforge/kanban-extended"
+  },
+  {
+    "id": "anvil-tools",
+    "name": "Anvil-Tools",
+    "author": "Aventhar",
+    "description": "Small quality-of-life utilities, each switched on when you want it: fold properties on open, keep your spell-check dictionary in the vault, and more. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aventhar/anvil-tools"
+  },
+  {
+    "id": "pandoc-crossref-renderer",
+    "name": "Pandoc Crossref Renderer",
+    "author": "Alessandro Alberto Trani",
+    "description": "Number academic figures, equations, tables and sections in Pandoc Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aatrani/pandoc-crossref-renderer"
   }
 ]
