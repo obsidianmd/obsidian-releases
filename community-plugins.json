@@ -1379,6 +1379,13 @@
     "repo": "michaelpporter/breadcrumbs"
   },
   {
+    "id": "open-vscode",
+    "name": "Open vault in VS Code",
+    "author": "nomarcub",
+    "description": "Ribbon button and command to open vault as a Visual Studio Code (VSCode) workspace.",
+    "repo": "nomarcub/obsidian-open-vscode"
+  },
+  {
     "id": "obsidian-image-uploader",
     "name": "Image Uploader",
     "author": "creling",
@@ -81739,13 +81746,6 @@
     "repo": "viggomeesters/obsidian-folder-note-click"
   },
   {
-    "id": "headache-diary",
-    "name": "Headache Diary",
-    "author": "Viggo Meesters",
-    "description": "A quick, private headache and migraine diary: log a day in a few taps, stored as plain Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "viggomeesters/obsidian-headache-diary"
-  },
-  {
     "id": "marquee",
     "name": "Marquee",
     "author": "Viggo Meesters",
@@ -82141,7 +82141,7 @@
     "id": "md-study-engine",
     "name": "Mockdown Exams",
     "author": "kviktor",
-    "description": "Turn your lecture notes into mock exams. Get graded by your agent. Repeat what you missed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn lecture notes into timed mock exams. Get feedback from your AI agent, practice weak topics and send missed questions to Anki with AnkiConnect. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kenanwienberg/obsidian-md-study-engine"
   },
   {
@@ -82465,5 +82465,19 @@
     "author": "finfantasy",
     "description": "Multi-user login, role-based permissions, personal/public KB isolation, WebDAV sync, and operation history rollback. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "finfantasyx/notelibrary-kb-sync"
+  },
+  {
+    "id": "note-versions",
+    "name": "Note Versions",
+    "author": "Edmond Dantes",
+    "description": "Keep immutable versions of a note inside the same file, and link other notes to a specific version. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "montecristo20205/note-versions"
+  },
+  {
+    "id": "recipio",
+    "name": "Recipio",
+    "author": "markuslitz",
+    "description": "Visual cookbook, live portion scaling, local URL recipe importer, and shopping list integration for Markdown recipes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "markuslitz/obsidian-recipio"
   }
 ]
