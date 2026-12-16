@@ -40117,13 +40117,6 @@
     "repo": "zangeti/obsidian-smart-autocorrect"
   },
   {
-    "id": "visit-history",
-    "name": "Visit History",
-    "author": "Nickolay Kondratyev",
-    "description": "Records the visit history of notes and canvases, and visualizes vault activity as a treemap heatmap. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nickolay-kondratyev/obsidian-visit-history-plugin"
-  },
-  {
     "id": "clang-format-code-blocks",
     "name": "Clang-Format Code Blocks",
     "author": "Ömer Kara",
@@ -62244,6 +62237,13 @@
     "repo": "mtptru/obsidian-search"
   },
   {
+    "id": "tab-groups",
+    "name": "Tab Groups",
+    "author": "imsang27",
+    "description": "Group tabs Chrome-style with colored labels. Collapse, reorder, and drag whole groups, and tabs join or leave groups as you move them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "imsang27/obsidian-tab-groups"
+  },
+  {
     "id": "ai-terminal",
     "name": "AI Terminal",
     "author": "Hyunho Kim",
@@ -65273,6 +65273,13 @@
     "author": "EduAIoT",
     "description": "Sync videos, articles, photos, files and voice recordings saved in the Yidu Suishoucun WeChat mini program into your vault, with transcripts and AI notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eduaiot/eduaiot-wechat-sync"
+  },
+  {
+    "id": "helenite",
+    "name": "Helenite",
+    "author": "Jinho Jeong",
+    "description": "Sync your notes and attachments across devices with end-to-end encryption. Use your own computer or server as the host. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jinhojeong/helenite-plugin"
   },
   {
     "id": "sync-evo",
@@ -70535,7 +70542,7 @@
     "id": "jpeg-xl",
     "name": "JPEG XL",
     "author": "Jack Skipworth",
-    "description": "Shrink pictures in your vault. Convert PNG, JPEG, WebP and GIF to JPEG XL. View .jxl files in notes. Updates links and keeps originals by default, or trash after conversion. Keeps text exact. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Shrink pictures in your vault. Convert PNG, JPEG, WebP and GIF to JPEG XL. View .jxl files in notes. Updates links and keeps originals by default, or trash after conversion. Also supports viewing HEIC - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jackskip22/rapier-plugins"
   },
   {
@@ -81760,6 +81767,13 @@
     "repo": "shipitlater/obsidian-leaf-search"
   },
   {
+    "id": "true-condensated-vault-exporter",
+    "name": "True Condensated Vault Exporter",
+    "author": "Az-nan Triks",
+    "description": "Turn your vault into clean files for NotebookLM, HTML, Markdown, split exports, or ZIP with chunking, scope picker, and a simple Drive → NotebookLM flow. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aznan-triks/true-condensated-vault-exporter"
+  },
+  {
     "id": "open-home",
     "name": "Open Home",
     "author": "Viggo Meesters",
@@ -82229,10 +82243,31 @@
     "repo": "zengkaimin/SproutMap"
   },
   {
+    "id": "fastviz",
+    "name": "FastViz",
+    "author": "LieuxC",
+    "description": "Interactive 2D/3D math plots, sandboxed HTML demos, and pipeline schedules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lieuxc/obsidian-fastviz"
+  },
+  {
     "id": "paste-kit",
     "name": "Paste Kit",
     "author": "elab-studio",
     "description": "Cleaner pastes: spreadsheet rows become tables, PDF text gets its line breaks fixed, links lose their trackers. Optional Pro image to text and AI pastes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "didrod205/paste-kit"
+  },
+  {
+    "id": "selection-assistant",
+    "name": "Selection Assistant",
+    "author": "dustbox",
+    "description": "Translate, summarize, optimize prompts, and read selected text aloud via a floating toolbar, with an optional Windows global companion. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lambda9527-a11y/selection-assistant-obsidian"
+  },
+  {
+    "id": "binderwise",
+    "name": "Binderwise",
+    "author": "Smallbench Labs",
+    "description": "Import Scrivener 3 and 2 projects as folders and notes in binder order, with formatting, footnotes, images and research files. Optional Pro upgrade. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "formchime/binderwise"
   }
 ]
