@@ -1529,7 +1529,7 @@
     "id": "obsidian-view-mode-by-frontmatter",
     "name": "Force note view mode",
     "author": "bwydoogh",
-    "description": "Force the view mode for a note by using frontmatter: YAML block with 'obsidian_ui_mode' as key.",
+    "description": "Force a note's view mode and editing mode through front matter, or per folder, file pattern or tag.",
     "repo": "bwydoogh/obsidian-force-view-mode-of-note"
   },
   {
@@ -4973,7 +4973,7 @@
     "id": "tasks-calendar-wrapper",
     "name": "Tasks Calendar Wrapper",
     "author": "leonezz",
-    "description": "Simple wrapper for Tasks Calendar and Tasks Timeline.",
+    "description": "See what's due today and what's overdue across your notes in one sidebar. No queries to maintain.",
     "repo": "leonezz/obsidian-tasks-calendar-wrapper"
   },
   {
@@ -80937,7 +80937,7 @@
     "id": "line-actions",
     "name": "Line Actions",
     "author": "Lifein",
-    "description": "Hover a line to reveal a compact gutter toolbar for formatting, editing, inserting, and running Obsidian commands. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A contextual toolbar system for Obsidian. Quickly format text, edit lines and multiple blocks, insert content, and access your favorite commands right where you write. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ichris007/line-actions"
   },
   {
@@ -81555,13 +81555,6 @@
     "author": "Egor Urban",
     "description": "Interactive Markdown checkboxes in table cells in Live Preview and Reading view. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "egor-urban/Table-Checkboxes"
-  },
-  {
-    "id": "mamekeynote",
-    "name": "MameKeyNote",
-    "author": "Nywerya",
-    "description": "Visualize, edit, and export keyboard shortcut maps with modifier layers, KLE custom layouts, and PNG output. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mamekokwai/MameKeyNote"
   },
   {
     "id": "purge",
@@ -82524,9 +82517,9 @@
   },
   {
     "id": "xiaozhitiao",
-    "name": "Xiaozhitiao",
+    "name": "Xiaozhitiao - Note to Image",
     "author": "Yuanfou (元否)",
-    "description": "Export Markdown notes as PNG or JPG images. Copy a selection to the clipboard or save an entire note as one long image or a set of cards. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export Markdown notes as PNG or JPG images. Copy selected text as an image or save a long image or paginated cards for Xiaohongshu. Customize fonts, colors, and watermarks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yuanfoudev/obsidian-xiaozhitiao"
   },
   {
@@ -82600,6 +82593,13 @@
     "repo": "zhiyzheng/MyCrypt"
   },
   {
+    "id": "better-soundboard",
+    "name": "Better Soundboard",
+    "author": "Jonathan ROUQUETTE",
+    "description": "Soundboard for tabletop RPG sessions: image tiles, per-sound loop and fades, playlists, Stop All, note buttons, vault or external sound libraries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jorouquette/obsidian-better-soundboard"
+  },
+  {
     "id": "mind-map-embed",
     "name": "Mind Map Embed",
     "author": "automaton-revenue",
@@ -82640,5 +82640,40 @@
     "author": "Michael",
     "description": "Open standard relative Markdown source-code links in your IDE at the exact line number, with hover code preview. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vneo-m/obsidian-ide-line-jump"
+  },
+  {
+    "id": "plantuml-scribe",
+    "name": "PlantUML Scribe",
+    "author": "junlei",
+    "description": "Edit .puml files and PlantUML code blocks in Markdown with live preview, completion, highlighting and diagnostics. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kulei007/obsidian-plantuml-scribe"
+  },
+  {
+    "id": "mindgraph",
+    "name": "MindGraph",
+    "author": "Syed S. Rizvi",
+    "description": "Share chosen folders with MindGraph and see what relates to the note you're writing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shuruheel/mindgraph-obsidian"
+  },
+  {
+    "id": "table-merge",
+    "name": "Table Merge",
+    "author": "Taiga Koizumi",
+    "description": "Merge Excel, Google Sheets, CSV, or TSV updates into existing Markdown tables with selective diff preview while preserving extra columns. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/table-merge"
+  },
+  {
+    "id": "kotaracal",
+    "name": "KotaraCal",
+    "author": "kotara",
+    "description": "Plan tasks on a calendar, link them to Markdown notes, and optionally sync with Dida365, CalDAV, or WebDAV. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "little-by/obsidian-kotaracal"
+  },
+  {
+    "id": "date-shift",
+    "name": "Date Shift",
+    "author": "Taiga Koizumi",
+    "description": "Batch-shift task and schedule dates forward or backward, rebase to an anchor date, skip weekends, and preview every change with Undo. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/date-shift"
   }
 ]
