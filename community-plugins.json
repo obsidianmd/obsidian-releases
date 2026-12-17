@@ -62905,7 +62905,7 @@
     "id": "dualtran-translate",
     "name": "DualTran",
     "author": "Seigwen Lee",
-    "description": "Translate selections and whole notes with Google or your own AI model (20+ BYOK providers). - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Bilingual note translation with a reading view, glossary, folder batch, safe copies and BYOK. Google is free by default. No account, no telemetry. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "seigwen/dualtran-obsidian"
   },
   {
@@ -75435,7 +75435,7 @@
     "id": "paper-bridge",
     "name": "Paper Bridge",
     "author": "Pengyuan Min",
-    "description": "Turn an arXiv or IEEE Xplore link, or a DOI, into a reading note with the paper’s abstract, PDF, and main figure when available. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Import papers from arXiv, IEEE Xplore, or a DOI. Annotate local PDFs, save comments as Markdown, and filter notes across papers by color and tags. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bit-penry/Paper-Bridge"
   },
   {
@@ -79814,6 +79814,13 @@
     "repo": "lgarciasbr/obsidian-crm"
   },
   {
+    "id": "linxshot",
+    "name": "Linxshot",
+    "author": "linxshot",
+    "description": "View Linxshot web captures (.lxshot) with clickable links and searchable page text. Embed them in notes, quote passages, and browse every capture on a capture wall. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "arvin-chengzi/linxshot-obsidian"
+  },
+  {
     "id": "qinggao",
     "name": "Faircopy",
     "author": "SigiL",
@@ -82069,8 +82076,8 @@
   },
   {
     "id": "note-modules",
-    "name": "Note Modules",
-    "author": "Lazzzy",
+    "name": "Agent Widgets",
+    "author": "n1and",
     "description": "Author and run reusable declarative modules inside your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "n1and/obsidian-note-modules"
   },
@@ -82483,7 +82490,7 @@
   {
     "id": "eduba-note-essential",
     "name": "Eduba Note Essential",
-    "author": "ChangJong Lee",
+    "author": "Cj Lee",
     "description": "Display automatic note headers, number headings and control the initial outline state. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "changjonglee96/eduba-note-essential"
   },
@@ -82535,5 +82542,19 @@
     "author": "Jake Camaj",
     "description": "View your vault as a rotating 3D hologram of a brain, spine and beating heart, with your main note at the core and new notes growing down the spine. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jakecamaj/cerebra"
+  },
+  {
+    "id": "password-locker",
+    "name": "Password Locker",
+    "author": "Grady Young",
+    "description": "Lock folders behind a password in the interface, filter them from search, and auto-lock after inactivity. UI-only protection; files are not encrypted. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gradyyoung/Obsidian-Password-Locker"
+  },
+  {
+    "id": "conf-doc",
+    "name": "ConfDoc",
+    "author": "wkm",
+    "description": "Edit paragraphs and tables with one formatting toolbar. Apply text and background colors, manage multiline checklists, and drag rows and columns. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wkmcyz/obsidian-conf-doc"
   }
 ]
