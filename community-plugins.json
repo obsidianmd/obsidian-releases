@@ -1666,6 +1666,13 @@
     "repo": "nemoandrea/obsidian-daily-named-folder"
   },
   {
+    "id": "obsidian-annotator",
+    "name": "Annotator",
+    "author": "elias-sundqvist",
+    "description": "Read and annotate PDFs and EPUB files.",
+    "repo": "elias-sundqvist/obsidian-annotator"
+  },
+  {
     "id": "customjs",
     "name": "CustomJS",
     "author": "saml-dev",
@@ -51751,13 +51758,6 @@
     "repo": "tutivsoft-com/tool-app-Obsidian-Kairo-Quick-Capture"
   },
   {
-    "id": "cairn-vault-linter",
-    "name": "Cairn Vault Linter",
-    "author": "TutivSoft",
-    "description": "Offline vault health report for broken links, duplicate references, block IDs, and dangling stubs. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tutivsoft-com/tool-app-Obsidian-Cairn-Vault-Linter"
-  },
-  {
     "id": "tundra-frontmatter-wrangler",
     "name": "Tundra AI Frontmatter Wrangler",
     "author": "TutivSoft",
@@ -82222,13 +82222,6 @@
     "repo": "formchime/binderwise"
   },
   {
-    "id": "inkcommons",
-    "name": "InkCommons",
-    "author": "InkCommons",
-    "description": "Create and replay handwriting sketches as InkML attachments. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "inkcommons/inkcommons-obsidian"
-  },
-  {
     "id": "slipbox-clusters",
     "name": "Slip-box Clusters",
     "author": "Heming Qian",
@@ -82411,6 +82404,13 @@
     "repo": "formchime/sheetwise"
   },
   {
+    "id": "mapwise",
+    "name": "Mapwise",
+    "author": "Smallbench Labs",
+    "description": "See any note as a mind map built from its headings and lists, export it as SVG or PNG, and import or export XMind, OPML and FreeMind maps. Optional Pro upgrade. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "formchime/mapwise"
+  },
+  {
     "id": "folder-hierarchy-links-np",
     "name": "Folder Hierarchy Links NP",
     "author": "leruetkins",
@@ -82439,6 +82439,13 @@
     "repo": "markuslitz/obsidian-recipio"
   },
   {
+    "id": "image-station",
+    "name": "Image Station",
+    "author": "devguyrash",
+    "description": "Shrink, convert, resize, edit and organize pictures. Optimize one image or whole folders, set display sizes per folder, and undo any change. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "devguyrash/image-station"
+  },
+  {
     "id": "media-engine",
     "name": "Media Engine",
     "author": "Yona",
@@ -82451,5 +82458,19 @@
     "author": "Sway",
     "description": "Style nested bullet lists with alternating filled circles, hollow circles, and squares in Reading view and Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "09cd/notion-style-bullets"
+  },
+  {
+    "id": "taxonomy-constellation",
+    "name": "Taxonomy Constellation",
+    "author": "asstrole",
+    "description": "Cross-corpus epistemic synthesis & discovery: offline TF-IDF/Louvain graph, Swanson A-B-C bridges, Gap-to-Finding matchmaker, UV Blacklight, Panoramic Murals (.excalidraw.md/.svg/.pdf), .base/.csv, Advisor HTML & optional BYOK/Ollama. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asstrole/obsidian-taxonomy-constellation"
+  },
+  {
+    "id": "citation-provenance",
+    "name": "Citation Provenance Auditor",
+    "author": "asstrole",
+    "description": "Audit drafts for verbatim quote accuracy, page locators, missing or orphan references, and retracted sources. Retraction checks (Crossref, OpenAlex) run only when you ask. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asstrole/obsidian-citation-provenance"
   }
 ]
