@@ -3430,13 +3430,6 @@
     "repo": "dpickett/open-related-url"
   },
   {
-    "id": "podnotes",
-    "name": "PodNotes",
-    "author": "chhoumann",
-    "description": "Write notes on podcasts with ease.",
-    "repo": "chhoumann/PodNotes"
-  },
-  {
     "id": "simple-note-review",
     "name": "Simple Note Review",
     "author": "Daniel Nikolaev",
@@ -9728,6 +9721,13 @@
     "author": "wish5115",
     "description": "Quickly insert common Markdown code and HTML code, and customize your own insertion commands.",
     "repo": "wish5115/obsidian-ii-quicker"
+  },
+  {
+    "id": "autoplay-and-loop",
+    "name": "Autoplay and Loop",
+    "author": "wapply",
+    "description": "AutoPlay videos inside and outside notes.",
+    "repo": "wapply/obsidian-autoplay-and-loop"
   },
   {
     "id": "ink",
@@ -75173,6 +75173,13 @@
     "repo": "mfaveri/obsidian-brailliant"
   },
   {
+    "id": "canvas-lod",
+    "name": "Canvas Pro",
+    "author": "yuzu",
+    "description": "Draw, annotate, organize nested canvases, and study with FSRS spaced repetition. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "asyuzual/obsidian-canvas-pro"
+  },
+  {
     "id": "clipverb",
     "name": "Clipverb",
     "author": "Hardbound Studio",
@@ -82012,13 +82019,6 @@
     "repo": "niche-knack-apps/obsidian-notifier"
   },
   {
-    "id": "md-study-engine",
-    "name": "Mockdown Exams",
-    "author": "kviktor",
-    "description": "Turn lecture notes into timed mock exams. Get feedback from your AI agent, practice weak topics and send missed questions to Anki with AnkiConnect. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kenanwienberg/obsidian-md-study-engine"
-  },
-  {
     "id": "lean-canvas",
     "name": "Lean Canvas",
     "author": "koooyooo",
@@ -82724,5 +82724,40 @@
     "author": "Sebastien Lemieux",
     "description": "Ask AI about your vault, preview edits, and draft daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "demo-kode/prompt-terminal"
+  },
+  {
+    "id": "idea-ledger",
+    "name": "Idea Ledger",
+    "author": "Lithos2004",
+    "description": "Keep every idea on one shelf with a status, a verdict, and the evidence for and against it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lithos2004/idea-ledger"
+  },
+  {
+    "id": "file-boards",
+    "name": "File Boards",
+    "author": "wapply",
+    "description": "Displays notes as cards/pins on a board for easy visualization. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wapply/obsidian-file-boards"
+  },
+  {
+    "id": "text-replacer",
+    "name": "Text Replacer",
+    "author": "wapply",
+    "description": "Replace text between specified delimiters. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wapply/obsidian-text-replacer"
+  },
+  {
+    "id": "idea-analytics",
+    "name": "Idea Analytics",
+    "author": "Lithos2004",
+    "description": "See where your attention went by day, week or month, with every project broken out and work you later shelved. Works well with Idea Ledger. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lithos2004/idea-analytics"
+  },
+  {
+    "id": "pano-design-references",
+    "name": "PANO Design References",
+    "author": "Hüseyin Gayiran",
+    "description": "Search for design references or insert a public PANO board into a note with images and source links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "huseyingayiran/pano-obsidian"
   }
 ]
