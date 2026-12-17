@@ -32546,7 +32546,7 @@
     "id": "lumina",
     "name": "Lumina",
     "author": "Lumina",
-    "description": "Free AI Copilot, Chat & MCP Agent: Claude Code, OpenCode, Gemini, Codex, Ollama & Local LLMs. Zero-config RAG, Semantic Vector Search, Auto Embeddings, Inline Diff Edit, Voice & Smart Tagging. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Free AI Copilot, Chat & MCP Agent: Claude Code, OpenCode, Gemini, OpenAI GPT, Codex, Ollama & Local LLMs. RAG, Semantic Vector Search, Embeddings, Inline Diff, YouTube/PDF/Web Summary, Voice & Tags. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lumina-apps/obsidian-lumina"
   },
   {
@@ -78711,7 +78711,7 @@
     "id": "code-notes",
     "name": "Code Notes",
     "author": "Ali Can Keskin",
-    "description": "Link notes to code: hover cards, a code panel with the notes for each file, and broken link checks. Reads contexture codemaps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Link notes to code: hover cards, a code panel, broken link checks, module notes, an import map and UML class diagrams. Reads contexture codemaps. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ackeskin/code-notes"
   },
   {
@@ -82355,6 +82355,13 @@
     "repo": "thehaseebshah/diwan-sync"
   },
   {
+    "id": "mind-outline",
+    "name": "Mind Outline",
+    "author": "rockdorky",
+    "description": "Create and edit standalone mind map files with automatic rightward layout, a synced outline view, keyboard-first editing, and Markdown, OPML, FreeMind, Mermaid, PNG, and SVG export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rockdork/mind-outline"
+  },
+  {
     "id": "dbml-layout",
     "name": "DBML Layout",
     "author": "franz",
@@ -82479,5 +82486,12 @@
     "author": "ChangJong Lee",
     "description": "Display automatic note headers, number headings and control the initial outline state. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "changjonglee96/eduba-note-essential"
+  },
+  {
+    "id": "airlock",
+    "name": "Airlock",
+    "author": "hugoh",
+    "description": "Hold community plugin updates until they are old enough, verify their build attestations, and review the changes before installing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hugoh/obsidian-airlock"
   }
 ]
