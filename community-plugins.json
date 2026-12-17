@@ -59752,13 +59752,6 @@
     "repo": "ming145/Vtable"
   },
   {
-    "id": "shortcuts-bridge",
-    "name": "Shortcuts Bridge",
-    "author": "Michael",
-    "description": "Runs an Apple Shortcut from a note or a command and passes text to it. Works on iPhone, iPad and Mac. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/shortcuts-bridge"
-  },
-  {
     "id": "clarity-ledger",
     "name": "Clarity Ledger",
     "author": "kelon0522",
@@ -60485,6 +60478,13 @@
     "author": "69jesse",
     "description": "Easy, uncompromising Git sync for your vault, on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "69jesse/obsidian-easy-git-sync"
+  },
+  {
+    "id": "onedrive-vault-sync",
+    "name": "OneDrive Vault Sync",
+    "author": "seed",
+    "description": "Sync your Obsidian vault with OneDrive (personal, App Folder). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "myplugin/obsidian-onedrive-sync"
   },
   {
     "id": "whiteboat",
@@ -62104,6 +62104,13 @@
     "repo": "bluebeard63/obsidian-projects-system"
   },
   {
+    "id": "just-simple-slides",
+    "name": "Just Simple Slides",
+    "author": "David Hurt",
+    "description": "Edit Markdown presentations with slide thumbnails, automatic layouts, and a full-screen player that follows your theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "davidhurtadoai/just-simple-slides"
+  },
+  {
     "id": "open-folder-in-vscode",
     "name": "Open Folder in VS Code",
     "author": "Synaphi",
@@ -63243,13 +63250,6 @@
     "author": "bufan",
     "description": "Highlight and underline text, add footnote thoughts, and export excerpts with a reading sidebar and e-ink display. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bufan1024/obsidian-inkstone-annotations"
-  },
-  {
-    "id": "tag-properties",
-    "name": "Tag Properties",
-    "author": "Michael",
-    "description": "Show a custom list property as tags. Browse the property values as clickable tags in a view, with note counts and Bases filters. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/tag-properties"
   },
   {
     "id": "bases-manual-order",
@@ -72394,13 +72394,6 @@
     "repo": "gvschroder/obsidian-whatsapp-desktop-notes"
   },
   {
-    "id": "native-file-drag",
-    "name": "Native File Drag",
-    "author": "crisxuan",
-    "description": "Drag Markdown notes and attachments out of the file explorer on macOS and Windows. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "crisxuan/native-file-drag"
-  },
-  {
     "id": "callout-edit-button-only",
     "name": "Callout Edit Button Only",
     "author": "ancient77",
@@ -81319,6 +81312,13 @@
     "repo": "mustafmst/pathfinder-session-obsidian"
   },
   {
+    "id": "daybrief",
+    "name": "DayBrief",
+    "author": "andreykolygin",
+    "description": "Track daily work, carry tasks forward and generate structured Markdown reports by project or date range. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "andreykolygin/obsidian-daybrief"
+  },
+  {
     "id": "atoz-lite",
     "name": "ATOZ Lite",
     "author": "supatipanno5611",
@@ -82621,10 +82621,24 @@
     "repo": "rockdork/light-board"
   },
   {
+    "id": "amos-extension-manager",
+    "name": "Amos Extension Manager",
+    "author": "amos",
+    "description": "Add Chinese aliases, explanations, and personal notes to installed community plugins, plus on-demand plugin/theme UI translation and fingertip dictionary lookup with pronunciation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "huangchen-byte/obsidian-amos-plugin-management"
+  },
+  {
     "id": "amos-git-sync",
     "name": "Amos Git Sync",
     "author": "amos",
     "description": "Sync your vault to a Gitee, GitHub, GitLab, or Gitea repository. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "huangchen-byte/obsidian-amos-git-sync"
+  },
+  {
+    "id": "ide-line-jump",
+    "name": "IDE Line Jump",
+    "author": "Michael",
+    "description": "Open standard relative Markdown source-code links in your IDE at the exact line number, with hover code preview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vneo-m/obsidian-ide-line-jump"
   }
 ]
