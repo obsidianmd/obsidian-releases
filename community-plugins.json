@@ -80990,13 +80990,6 @@
     "repo": "jccmak/pi-scheduled-agents"
   },
   {
-    "id": "wb-web-clipper",
-    "name": "WB Web Clipper",
-    "author": "W.F.",
-    "description": "将任意网页剪藏为 Markdown 笔记：微信公众号、今日头条、知乎回答/文章/想法/问题页及通用文章，保留排版与图片。支持系统分享、命令面板与协议链接. 抓取网页需要联网. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "awanfen-sh/wb-web-clipper"
-  },
-  {
     "id": "original-footnote-numbers",
     "name": "Writing Fixes",
     "author": "ilo",
@@ -82740,10 +82733,31 @@
     "repo": "huseyingayiran/pano-obsidian"
   },
   {
+    "id": "home-library",
+    "name": "Home Library",
+    "author": "robsreads",
+    "description": "Track books you own, read, want to read, and are reading. Search by title, author or ISBN and browse them on shelves as covers or spines. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rob-simp/Home-Librarian"
+  },
+  {
     "id": "neural-brain-graph",
     "name": "Neural Brain Atlas",
     "author": "malonginshanghai",
     "description": "Turn your vault into a glowing 3D brain: notes are placed into functional brain regions, linked as a neural network, and animated with firing pulses, with live vault metrics on both sides. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "malonginshanghai/obsidian-neural-brain-atlas"
+  },
+  {
+    "id": "yutori-sync",
+    "name": "Yutori Sync",
+    "author": "yutori",
+    "description": "Sync your vault with a private GitHub repository, sending only changed files. Works on desktop and mobile, and keeps both versions when a note conflicts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yutori-kun01/yutori-sync"
+  },
+  {
+    "id": "cloudmind",
+    "name": "CloudMind",
+    "author": "be1human",
+    "description": "Edit Markdown notes as XMind-style mind maps with a dockable or floating toolbar, themes and wikilink references. Everything is stored in the note itself. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "be1human/obsidian-cloudmind"
   }
 ]
