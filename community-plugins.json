@@ -3430,6 +3430,13 @@
     "repo": "dpickett/open-related-url"
   },
   {
+    "id": "podnotes",
+    "name": "PodNotes",
+    "author": "chhoumann",
+    "description": "Write notes on podcasts with ease.",
+    "repo": "chhoumann/PodNotes"
+  },
+  {
     "id": "simple-note-review",
     "name": "Simple Note Review",
     "author": "Daniel Nikolaev",
@@ -5572,13 +5579,6 @@
     "repo": "okamiwong/obsidian-custom-state-for-task-list"
   },
   {
-    "id": "findoc",
-    "name": "Financial Doc",
-    "author": "studiowebux",
-    "description": "Financial documentation and tracking using CSV format and Chart.js.",
-    "repo": "studiowebux/obsidian-findoc"
-  },
-  {
     "id": "auto-template-trigger",
     "name": "Auto Template Trigger",
     "author": "numeroflip",
@@ -5898,7 +5898,7 @@
     "name": "Cloudinary",
     "author": "uday-samsani",
     "description": "Upload content (images, videos, audio) to Cloudinary and insert (copy or drag both) them into your notes.",
-    "repo": "uday-samsani/obsidian-cloudinary"
+    "repo": "udayaha/obsidian-cloudinary"
   },
   {
     "id": "movie-obsidian",
@@ -18469,7 +18469,7 @@
     "id": "yoofloe",
     "name": "Yoofloe",
     "author": "yoofloe",
-    "description": "Research, write, and organize notes with your OpenAI API key. Convert emails and Excel attachments to Markdown locally. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Search, summarize, and edit notes with AI. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yoofloe/yoofloe-obsidian"
   },
   {
@@ -23138,7 +23138,7 @@
     "id": "automatic-installation-of-plugins",
     "name": "Community Install Manager",
     "author": "Konstantin Volobuev",
-    "description": "Install, enable, and configure community plugins from JSON files, and sync your theme, snippets, hotkeys and Obsidian settings across devices. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Move your plugins with their settings, theme, snippets and hotkeys to a new device or vault, or share your whole setup with one link. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "skilletron/obsidian-automatic-installation-of-plugins"
   },
   {
@@ -46337,7 +46337,7 @@
     "name": "Local Font Loader",
     "author": "InVerse",
     "description": "Load local fonts (TTF/OTF/WOFF/WOFF2) straight from your vault. Manage UI, text, code, and math fonts separately. Support cross-device font presets. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lmce72/obsidian-local-font-loader"
+    "repo": "sliverwind-ginnokaze/obsidian-local-font-loader"
   },
   {
     "id": "local-note-share",
@@ -57194,7 +57194,7 @@
     "name": "Close Reflect",
     "author": "InVerse",
     "description": "Intercept the app quit and show a reflection prompt with an editable title, Markdown body and action buttons before the window closes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lmce72/obsidian-close-reflect"
+    "repo": "sliverwind-ginnokaze/obsidian-close-reflect"
   },
   {
     "id": "dictionary-notes",
@@ -58174,7 +58174,7 @@
     "name": "IntelliScroll",
     "author": "InVerse",
     "description": "Resurface your own notes on a spaced-repetition schedule. Nothing is ever written into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lmce72/intelliscroll"
+    "repo": "sliverwind-ginnokaze/intelliscroll"
   },
   {
     "id": "vscode-search",
@@ -59514,32 +59514,11 @@
     "repo": "haomiaoonline/obsidian-publisher"
   },
   {
-    "id": "bases-note-templates",
-    "name": "Bases Note Templates",
-    "author": "Michael",
-    "description": "Create each new note from a template when you press New in Bases. The New button adds the base filter values as properties, in a folder you choose, with a name pattern. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-note-templates"
-  },
-  {
-    "id": "bases-link-graph",
-    "name": "Bases Link Graph",
-    "author": "Michael",
-    "description": "Draw the notes of a base as a graph view. Arrows point each link at its target, and a hover card shows link types such as parent. Click a node to open its note. Pro colors each link type. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-link-graph"
-  },
-  {
     "id": "hz-workbench",
     "name": "HZ Workbench",
     "author": "hz347006366-max",
     "description": "Manage your daily journal, tasks, and projects from a draggable dashboard for PARA vaults. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hz347006366-max/hz-workbench"
-  },
-  {
-    "id": "flatten-table",
-    "name": "Flatten Table",
-    "author": "Michael",
-    "description": "Shows one table row for each item of a list property, as a Bases view, so one note can give many rows. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/flatten-table"
   },
   {
     "id": "beancount",
@@ -60151,20 +60130,6 @@
     "repo": "atmiaobo/clastic-flow"
   },
   {
-    "id": "task-field-labels",
-    "name": "Task Field Labels",
-    "author": "Michael",
-    "description": "Show text labels for dates, priority, and recurrence in rendered tasks. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/task-field-labels"
-  },
-  {
-    "id": "kanban-draft-vault",
-    "name": "Kanban Draft Vault",
-    "author": "Michael",
-    "description": "Recover lost text of new Kanban cards when a click outside or Escape closes the form. Keep each draft, open the recovery list and copy the text back. Needs Kanban. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/kanban-draft-vault"
-  },
-  {
     "id": "loose-json",
     "name": "Loose JSON",
     "author": "cynthia-ding",
@@ -60184,13 +60149,6 @@
     "author": "hellokunzai",
     "description": "Open EPUB, MOBI, AZW3, FB2, CBZ and TXT in a clean reader: paginated or continuous scrolling, adjustable font size, reading themes, table of contents, full-text search, a progress bookshelf and reading-time tracking. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hellokunzai/obsidian-epub-viewer"
-  },
-  {
-    "id": "live-template-results",
-    "name": "Live Template Results",
-    "author": "Michael",
-    "description": "Show dynamic template results while you edit notes in Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/live-template-results"
   },
   {
     "id": "enterprise-issue-cards",
@@ -61359,7 +61317,7 @@
     "name": "Radar Search",
     "author": "InVerse",
     "description": "Unified vault, command, property, link, and web search, with CJK full-text indexing and a floating search bar. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lmce72/radar-search"
+    "repo": "sliverwind-ginnokaze/radar-search"
   },
   {
     "id": "transparent-translate",
@@ -62123,6 +62081,13 @@
     "author": "Finn-Christopher Krause",
     "description": "Assign emoji icons to notes and folders in the file explorer to make your vault feel a little cozier. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "finnxwz/notemoji"
+  },
+  {
+    "id": "finances-daily",
+    "name": "Finances Daily",
+    "author": "Nelson Pacheco de ",
+    "description": "Visualize and balance your finances with an interactive 8-dimension Wheel of Life expense tracker synced to your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nelxson2099/obsidian-finances-daily"
   },
   {
     "id": "google-classroom-sync",
