@@ -27020,13 +27020,6 @@
     "repo": "whatsyourwhy/Cognitive-Glow"
   },
   {
-    "id": "codex-echoink",
-    "name": "EchoInk Agent",
-    "author": "Akin-Lvyf",
-    "description": "Chat with your notes, get cited answers from your vault, and let AI agents organize sources into a knowledge base. Keeps long-term memory you can view and edit. Works with OpenAI-compatible models usi - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "akin-lvyifang/codex-echoink"
-  },
-  {
     "id": "kai-command-center",
     "name": "KAI Command Center",
     "author": "Jason Peters",
@@ -31764,6 +31757,13 @@
     "author": "Sebastien",
     "description": "Render bullet-journal markers (events, migration, future log, emotions) in your notes in the same way you would on paper. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sebshq/better-bujo"
+  },
+  {
+    "id": "claude-companion",
+    "name": "Companion for Claude",
+    "author": "Sasan Sotoodehfar",
+    "description": "Chat with Claude inside your vault, generate gallery-grade interactive planning artifacts, and sync everything Claude produces back into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cavi-ai/companion-for-claude"
   },
   {
     "id": "markcalc",
@@ -63196,20 +63196,6 @@
     "repo": "bufan1024/obsidian-inkstone-annotations"
   },
   {
-    "id": "bases-manual-order",
-    "name": "Bases Manual Order",
-    "author": "Michael",
-    "description": "Drag rows into a lasting order stored in a numeric note property. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-manual-order"
-  },
-  {
-    "id": "bases-multi-edit",
-    "name": "Bases Multi-Row Edit",
-    "author": "Michael",
-    "description": "Bulk edit properties of selected rows in a Bases table. Set, append or remove a property in multiple notes in one batch, with a preview and undo. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-multi-edit"
-  },
-  {
     "id": "word-count-property",
     "name": "Word Count Property",
     "author": "Michael",
@@ -78897,13 +78883,6 @@
     "repo": "ze-zeone/obsidian-harada-grid"
   },
   {
-    "id": "sketchnote",
-    "name": "Sketchnote",
-    "author": "Holweck",
-    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bigorneau15652/sketchnote-obsidian"
-  },
-  {
     "id": "shortcut-bar",
     "name": "Shortcut Bar",
     "author": "Obsidian TTRPG Community",
@@ -82414,7 +82393,7 @@
     "id": "airlock",
     "name": "Airlock",
     "author": "hugoh",
-    "description": "Hold community plugin updates until they are old enough, verify their build attestations, and review the changes before installing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Obsidian plugin: hold community plugin and theme updates until they are old enough, verify their build attestations, and review the changes before installing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hugoh/obsidian-airlock"
   },
   {
@@ -82906,5 +82885,26 @@
     "author": "argsno",
     "description": "Keep your vault lightweight: auto upload pasted screenshots, images, PDFs & MP3s to a public or private GitHub repo and replace them with fast hosted links. Encrypted token storage, desktop & mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "argsno/GitAsset"
+  },
+  {
+    "id": "plain-calendar",
+    "name": "Plain Calendar",
+    "author": "Luke Wilson",
+    "description": "Browse daily notes and other notes by date in year, month, week and day views, with a calendar layout for Bases. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lukewilson2002/plain-calendar"
+  },
+  {
+    "id": "anyview",
+    "name": "AnyView",
+    "author": "Drake_chao",
+    "description": "Open and edit text, code, CSV and HTML files, and preview DOCX, XLSX and PPTX files read-only inside the app. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "itsdalk-lane/AnyView"
+  },
+  {
+    "id": "task-push-dingtalk",
+    "name": "Task Push (DingTalk)",
+    "author": "ccstar",
+    "description": "定时汇总任务并按负责人推送到钉钉，支持群机器人与企业内部应用私聊。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dhstone1/obsidian-task-push"
   }
 ]
