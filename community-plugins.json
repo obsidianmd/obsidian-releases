@@ -69783,13 +69783,6 @@
     "repo": "arangutambo/obsidian-anki-desk"
   },
   {
-    "id": "kordoc-transform",
-    "name": "KorDoc Transform",
-    "author": "everydaymind",
-    "description": "Convert Korean HWP, HWPX and HWPML documents, PDF, Excel, Word and PowerPoint files to Markdown, preview and edit HWPX, and export Markdown to HWPX offline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "everydaymind/obsidian-kordoc-transform"
-  },
-  {
     "id": "vault-screen-lock",
     "name": "Vault Screen Lock",
     "author": "Zhiyuan Ju",
@@ -83055,6 +83048,13 @@
     "repo": "emeeran/youtube-to-note"
   },
   {
+    "id": "markdown-crm",
+    "name": "Markdown CRM",
+    "author": "lasagne",
+    "description": "A CRM on plain markdown notes: YAML-configured classes, JSON data tables, timelines, maps, and automatic folder-note filing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lasagne20/obsidian-CRM"
+  },
+  {
     "id": "zite",
     "name": "Zite",
     "author": "Jonathan Chen",
@@ -83074,6 +83074,13 @@
     "author": "Alexander Chernyshov",
     "description": "Split a callout into colored sections by [!type] markers inside the quote, with automatic titles and side-by-side figure blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "checkbg/obsidian-math-callout-sections"
+  },
+  {
+    "id": "video-to-knowledge-companion",
+    "name": "Video2Knowledge Companion",
+    "author": "HAC Eternal",
+    "description": "Capture YouTube transcripts and use a local Video2Knowledge service for transcription and summaries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "eternal-hac/video2knowledge-companion"
   },
   {
     "id": "sidebar-name-peek",
@@ -83102,5 +83109,40 @@
     "author": "glow",
     "description": "Use Pretty Properties colors in Bases group headings and show compact dates, link labels, and group counts in Bases views. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hibernalglow/obsidian-pretty-bases-groups"
+  },
+  {
+    "id": "hwpx-export",
+    "name": "HWPX Export",
+    "author": "Nanika Studio",
+    "description": "Export notes to real Hancom Hangul .hwpx (OWPML 1.x) files, fully offline. Free: current note export. Pro: batch folders, wikilink/syntax cleanup, frontmatter table, and font/margin presets. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nanikastudio/obsidian-hwpx-export"
+  },
+  {
+    "id": "polish-notes",
+    "name": "Polish Notes",
+    "author": "Himanshu Lohaniwal",
+    "description": "Polish rough Markdown notes into structured academic notes with your local Ollama model, with a diff preview and one-step undo. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "himanshulohaniwal/polish-my-fking-notes"
+  },
+  {
+    "id": "confirm-move",
+    "name": "Confirm Move",
+    "author": "glow",
+    "description": "Ask for confirmation with full source and destination paths before moving files or folders to another folder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-confirm-move"
+  },
+  {
+    "id": "linktree-folder",
+    "name": "linktree folder",
+    "author": "lxl448080113",
+    "description": "将双链笔记组织成多上级知识树 / Organize linked notes into a multi-parent tree with drag-and-drop sorting. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lxl448080113/linktree-folder"
+  },
+  {
+    "id": "ob-logic",
+    "name": "Logic Schematic",
+    "author": "fengle",
+    "description": "Map causal relationships, track task completion and simulate confidence changes across linked notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fengle992/logic-schematic"
   }
 ]
