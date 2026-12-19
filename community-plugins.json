@@ -13506,7 +13506,7 @@
     "id": "enhanced-canvas",
     "name": "Enhanced Canvas",
     "author": "robertttbs",
-    "description": "Syncs Canvas node connections with properties in note, automating document relationship management.",
+    "description": "Syncs Canvas cards and edges into note properties. Adds find in Canvas, text search in images and PDFs, card splitting by headings, adding notes by tag, and auto-resizing cards.",
     "repo": "robertttbs/obsidian-enhanced-canvas"
   },
   {
@@ -75761,13 +75761,6 @@
     "repo": "nikonhub/obsidian-mdblist-plugin"
   },
   {
-    "id": "sierrastudio-html-editor",
-    "name": "HTMLeditor+",
-    "author": "murasaki_aki",
-    "description": "Open, preview, and visually edit HTML documents, tables, and charts in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "poopoo5194379/HTMLeditor-plus"
-  },
-  {
     "id": "vault-relay-mix",
     "name": "Vault Relay Mix",
     "author": "8855080@163.com",
@@ -82964,6 +82957,13 @@
     "repo": "damer666/docflow-toolbar"
   },
   {
+    "id": "shufang",
+    "name": "Shufang",
+    "author": "yuyaoshen",
+    "description": "Reading and movie library: local EPUB shelf and reader with highlights, plus a cover-wall movie/TV library with ratings, reviews, filters, sorting and drag-to-reorder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yys806/OB-Reader"
+  },
+  {
     "id": "video-tools",
     "name": "Video Tools",
     "author": "yujia",
@@ -82997,5 +82997,19 @@
     "author": "disinvoke",
     "description": "Lets RoGenie, the AI agent for Roblox Studio, search and read your notes while it builds your game. A change it suggests waits for you to accept it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "disinvoke/obsidian-rogenie"
+  },
+  {
+    "id": "copilot-voice",
+    "name": "Copilot Voice",
+    "author": "小唐",
+    "description": "Read Copilot chat replies aloud with ElevenLabs or Edge neural voices, and talk back: dictate with local Whisper or Scribe, auto-send, and enjoy hands-free call mode with streaming speech and barge-in. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tiderecmyk/obsidian-copilot-voice"
+  },
+  {
+    "id": "review-card",
+    "name": "ReviewCard",
+    "author": "Zzl",
+    "description": "Spaced repetition and forgetting-curve review planner for Obsidian notes: flexible intervals, active recall, due reminders, and streaks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hsisyphus/Review-Card"
   }
 ]
