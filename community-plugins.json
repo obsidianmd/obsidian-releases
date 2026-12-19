@@ -8204,6 +8204,13 @@
     "repo": "vburzynski/obsidian-task-status"
   },
   {
+    "id": "docxer",
+    "name": "Docxer",
+    "author": "mika-dev",
+    "description": "Import Word files easily. Adds a preview mode for .docx files and the ability to convert them to markdown (.md) files.",
+    "repo": "developer-mike/obsidian-docxer"
+  },
+  {
     "id": "copy-without-links",
     "name": "Strip Internal Links",
     "author": "Adi Ron",
@@ -41020,6 +41027,13 @@
     "repo": "ionmint/get-covers"
   },
   {
+    "id": "llm-hub",
+    "name": "LLM Hub",
+    "author": "TAKESHI MORITA",
+    "description": "Chat with your notes, search your vault by meaning (RAG), and automate tasks with visual workflows. Choose from Gemini, OpenAI, Claude, OpenRouter, Grok, or local LLMs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "takeshy/obsidian-llm-hub"
+  },
+  {
     "id": "foldable-embedded-notes",
     "name": "Foldable Embedded Notes",
     "author": "Nickolay Kondratyev",
@@ -58373,13 +58387,6 @@
     "repo": "markaschmidt/Rhen-Vault"
   },
   {
-    "id": "rev-view",
-    "name": "Rev-view",
-    "author": "RethinkWu",
-    "description": "Nested kanban view for Bases. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rethinkwu/Rev-view"
-  },
-  {
     "id": "betternotebooks",
     "name": "BetterNoteBooks",
     "author": "Maik Schultheiß",
@@ -65903,13 +65910,6 @@
     "author": "yidachen-14",
     "description": "An infinite whiteboard that opens your native .canvas files, with rich text cards, mind maps, image arranging and full export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yidachen-14/director-canvas"
-  },
-  {
-    "id": "joplin-import",
-    "name": "Joplin Export Import",
-    "author": "Michael",
-    "description": "Import Joplin archives as linked Markdown notes with tags, dates, and local attachments. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/joplin-import"
   },
   {
     "id": "structured-context",
@@ -80500,6 +80500,13 @@
     "repo": "lemon695/obsidian-hardware-deck-bridge"
   },
   {
+    "id": "daily-workbench",
+    "name": "Daily Workbench",
+    "author": "beaufang",
+    "description": "Capture notes, turn them into linked tasks, and review your week directly in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "beaufang/daily-workbench"
+  },
+  {
     "id": "agenda-link",
     "name": "Agenda Link",
     "author": "Thomas ",
@@ -82400,7 +82407,7 @@
     "id": "xiaozhitiao",
     "name": "Xiaozhitiao - Note to Image",
     "author": "Yuanfou (元否)",
-    "description": "Copy selected text as an image or export Markdown notes as a long PNG or JPG. Create paginated cards for Xiaohongshu with five styles, local images, highlights, and tables. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Export Markdown notes as a bookmarked PDF, a long PNG or JPG, or paginated cards for Xiaohongshu. Copy selected text as an image or save selected passages as a PDF. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yuanfoudev/obsidian-xiaozhitiao"
   },
   {
@@ -82957,13 +82964,6 @@
     "repo": "leeruolin/video-notes-obsidian"
   },
   {
-    "id": "designnotate",
-    "name": "Designnotate",
-    "author": "ppicos",
-    "description": "Formularios y dependencias de decisiones de diseño en Markdown, compatibles con una IA externa. Requiere Dataview. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "pablopicose/DesignNotate"
-  },
-  {
     "id": "code-block-checker",
     "name": "Code Block Checker",
     "author": "Atlas Creative",
@@ -83058,7 +83058,7 @@
     "id": "zite",
     "name": "Zite",
     "author": "Jonathan Chen",
-    "description": "Zotero citations you can copy into Google Docs or Word. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Zotero citations you can copy into Google Docs or Word - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jowch/Zite"
   },
   {
@@ -83067,5 +83067,40 @@
     "author": "sa1fer",
     "description": "Turn pasted links into preview cards with a cover image, title, description and site icon. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sa1f3r/my-pretty-links"
+  },
+  {
+    "id": "math-callout-sections",
+    "name": "Math Callout Sections",
+    "author": "Alexander Chernyshov",
+    "description": "Split a callout into colored sections by [!type] markers inside the quote, with automatic titles and side-by-side figure blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "checkbg/obsidian-math-callout-sections"
+  },
+  {
+    "id": "sidebar-name-peek",
+    "name": "Sidebar Name Peek",
+    "author": "glow",
+    "description": "Expand truncated file, folder, and Folder Git names in place on hover while preserving native clicks, drag, and layout. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-sidebar-name-peek"
+  },
+  {
+    "id": "block-to-base",
+    "name": "Block to Base",
+    "author": "glow",
+    "description": "Add editor blocks to Bases databases from the context menu, with block embeds, folding, note extraction, and optional Dragger actions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-block-to-base"
+  },
+  {
+    "id": "neo-fusion",
+    "name": "Neo Fusion",
+    "author": "glow",
+    "description": "Show compact property summaries in short panes, add keyboard grid navigation to the core slash menu, and move the vault switcher and settings to the left ribbon. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-neo-fusion"
+  },
+  {
+    "id": "pretty-bases-groups",
+    "name": "Pretty Bases Groups",
+    "author": "glow",
+    "description": "Use Pretty Properties colors in Bases group headings and show compact dates, link labels, and group counts in Bases views. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hibernalglow/obsidian-pretty-bases-groups"
   }
 ]
