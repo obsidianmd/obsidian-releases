@@ -35756,13 +35756,6 @@
     "repo": "yu-zou/obsidian-auto-numbered-headings"
   },
   {
-    "id": "smart-red",
-    "name": "Smart RED",
-    "author": "Viy1204",
-    "description": "Convert Obsidian notes to Xiaohongshu (RED) style images - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "viy1204/smart-red-public"
-  },
-  {
     "id": "momentum-life",
     "name": "Momentum Life",
     "author": "loud pumpkin",
@@ -60403,13 +60396,6 @@
     "repo": "circleyan/whiteboat-obsidian-water"
   },
   {
-    "id": "ticktick-bridge",
-    "name": "TickTick Bridge",
-    "author": "puria",
-    "description": "A standalone TickTick task bridge for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "puriakazemieh/ticktick-bridge"
-  },
-  {
     "id": "planning-dashboard",
     "name": "Planning Dashboard",
     "author": "puria",
@@ -81812,7 +81798,7 @@
     "id": "copy-as-file",
     "name": "Copy as File",
     "author": "GJW",
-    "description": "Copy one or more files from the file explorer to the system clipboard for pasting into other apps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Copy notes, PDFs, and images to paste into AI chats, emails, or folders. On mobile, use the share sheet when direct copying is unavailable. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "g-jw/obsidian-copy-as-file"
   },
   {
@@ -82143,6 +82129,13 @@
     "author": "haseebshah",
     "description": "Sync notes and attachments with your own Diwan server. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thehaseebshah/diwan-sync"
+  },
+  {
+    "id": "mind-outline",
+    "name": "Mind Outline",
+    "author": "rockdorky",
+    "description": "Create and edit standalone mind map files with automatic rightward layout, a synced outline view, keyboard-first editing, and Markdown, OPML, FreeMind, Mermaid, PNG, and SVG export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rockdork/mind-outline"
   },
   {
     "id": "dbml-layout",
@@ -83317,7 +83310,7 @@
     "id": "snapvault-backup",
     "name": "SnapVault",
     "author": "TangYu",
-    "description": "Back up your Obsidian vault on a schedule. Choose full-only or full plus timed incremental backups, local folders or Alibaba Cloud OSS storage, and automatic cleanup of old recovery points to protect your notes from data loss. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A scheduled backup plugin for your Obsidian vault. It supports full backup and incremental backup with customizable backup rules. Support NAT/OSS/LOCATION - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "staycurrent/snapvault"
   },
   {
@@ -83459,5 +83452,26 @@
     "author": "Daniel Wu",
     "description": "Sync your vault on mobile with a GitHub repo through the GitHub API, without git. Works alongside a git plugin on desktop. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "winaduel/obsidian-phone-sync"
+  },
+  {
+    "id": "md-tree-writer",
+    "name": "MD Tree Writer",
+    "author": "AdamZh0u",
+    "description": "Write Markdown as a tree of cards in columns: plan the outline on the left, write the text on the right. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "adamzh0u/md-tree-writer"
+  },
+  {
+    "id": "daily-note-offset",
+    "name": "Daily Note Offset",
+    "author": "GJW",
+    "description": "Choose when today starts for daily notes and Calendar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "g-jw/obsidian-daily-note-offset"
+  },
+  {
+    "id": "read-my-draft",
+    "name": "Read My Draft",
+    "author": "Iggy Research",
+    "description": "Get 3 to 5 editor's comments on a draft, right under your paragraphs. AI asks questions and points out weak spots, but never rewrites your text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "iggy-research/iggy-research-obsidian"
   }
 ]
