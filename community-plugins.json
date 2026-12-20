@@ -32539,7 +32539,7 @@
     "id": "lumina",
     "name": "Lumina",
     "author": "Lumina",
-    "description": "Free AI Copilot, Chat & MCP Agent: Claude Code, OpenCode, Gemini, OpenAI GPT, Codex, Ollama & Local LLMs. RAG, Semantic Vector Search, Embeddings, Inline Diff, YouTube/PDF/Web Summary, Voice & Tags. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Free AI Copilot, Chat & MCP Agent: Claude Code, Antigravity, OpenCode, Gemini, OpenAI GPT, Codex, Ollama & Local LLMs. RAG, Semantic Vector Search, Inline Diff, YouTube/PDF/Web Summary, Voice & Tags. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lumina-apps/obsidian-lumina"
   },
   {
@@ -60165,20 +60165,6 @@
     "repo": "andrewbroz/obsidian-transclusion-extractor"
   },
   {
-    "id": "sync-churn-watch",
-    "name": "Sync Churn Watch",
-    "author": "Michael",
-    "description": "Find files rewritten often by your vault, such as settings files, to see what fills your sync history size. Start a watch session, use your vault, then read the table. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/sync-churn-watch"
-  },
-  {
-    "id": "journey-import",
-    "name": "Journey Diary Import",
-    "author": "Michael",
-    "description": "Convert Journey diary ZIP backups into dated Markdown notes with photos. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/journey-import"
-  },
-  {
     "id": "vault-loss-alarm",
     "name": "Vault Loss Alarm",
     "author": "Michael",
@@ -63880,6 +63866,13 @@
     "author": "Shangrui",
     "description": "Replace selected or preceding terminology with configurable literal text. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wool0312/obsidian-terminology-replacer"
+  },
+  {
+    "id": "tlt-timeline-things",
+    "name": "TLT - Timeline + Tasks",
+    "author": "sean-390",
+    "description": "Timeline-first task and message workbench · 以时间线为中心的任务与消息工作台 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sxinyuhoo/TLT-timeline-things"
   },
   {
     "id": "markdown-rss",
@@ -73477,6 +73470,13 @@
     "author": "qiujv",
     "description": "Preview private flomo memo links without changing your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "qiujv/obsidian_flomo_preview"
+  },
+  {
+    "id": "smartmd",
+    "name": "SmartMD",
+    "author": "ChYX",
+    "description": "Publish Markdown to SmartKeep, sync vault files with OneDrive on Windows and Android, and review AI edits. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chen-muxi/smartmd-obsidian"
   },
   {
     "id": "unique-id-generator",
@@ -83268,7 +83268,7 @@
     "id": "offline-dictation",
     "name": "Offline Dictation",
     "author": "scriptgenerator64",
-    "description": "Private, offline voice to text on desktop and mobile. Transcribes your speech on your device. A local alternative to Whisper transcription. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Private, offline voice to text on desktop and mobile. Transcribes your speech on your device. A local alternative to Whisper transcription - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scriptgenerator64/offline-dictation"
   },
   {
@@ -83284,5 +83284,12 @@
     "author": "Nanika Studio",
     "description": "On-save auto-updating SVG snapshots (not HTML export): export a Canvas to a static .snapshot.svg next to it, then embed ![[Board.snapshot.svg]] to show the board, text included, in any note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nanikastudio/obsidian-canvas-auto-snapshot"
+  },
+  {
+    "id": "brokspace",
+    "name": "Brokspace",
+    "author": "Brokspace",
+    "description": "Search your code, decisions and notes with Brokspace from inside the vault. It runs the brok on this computer; nothing is sent anywhere else. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "brokspace/brok-obsidian"
   }
 ]
