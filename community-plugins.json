@@ -43281,13 +43281,6 @@
     "repo": "tionis/obsidian-seafile-improved"
   },
   {
-    "id": "native-git-bridge",
-    "name": "Native Git Bridge",
-    "author": "Kalem",
-    "description": "WIP. Android only. Run Git on your vault through the real Git binary in Termux, with sparse-checkout safety. No background services, no servers, no open ports. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "maxkalem/obsidian-native-git-bridge"
-  },
-  {
     "id": "task-radar",
     "name": "Task Radar",
     "author": "Aura 88 Tech",
@@ -70826,13 +70819,6 @@
     "repo": "committed-sins/obsidian-plugin-revision-marks"
   },
   {
-    "id": "lilium",
-    "name": "Lilium",
-    "author": "奼某",
-    "description": "Universal dictionary & transliteration — Sanskrit, Pali, Tibetan, Mongolian, Manchu, Uyghur, Siddham, 'Phags-pa and more. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "quasicry/lilium"
-  },
-  {
     "id": "webdavrsync",
     "name": "WebDAVrSync",
     "author": "Eton Xie",
@@ -83212,7 +83198,7 @@
     "id": "local-web-viewer",
     "name": "Local Web Viewer",
     "author": "shanheguanjia-L",
-    "description": "Preview local HTML and XHTML files in a tab and refresh them automatically when the page or its assets change. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Run local HTML tools beside your notes. Preview HTML and XHTML files in a tab that refreshes when you save changes to the page or its assets. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shanheguanjia-l/local-web-viewer"
   },
   {
@@ -83284,5 +83270,19 @@
     "author": "Nanika Studio",
     "description": "On-save auto-updating SVG snapshots (not HTML export): export a Canvas to a static .snapshot.svg next to it, then embed ![[Board.snapshot.svg]] to show the board, text included, in any note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nanikastudio/obsidian-canvas-auto-snapshot"
+  },
+  {
+    "id": "a-timeline",
+    "name": "A Timeline",
+    "author": "lss",
+    "description": "Turn a folder of daily Markdown notes into a calendar, a searchable timeline and a mood tracker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "codel6i/obsidian-a-timeline"
+  },
+  {
+    "id": "color-format",
+    "name": "color-format",
+    "author": "欧兆辉",
+    "description": "AI 一键排版与上色：智能整理选中段落或整篇，支持配色板、正文上色、标题等级，另含文档整理小助手. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ozh3272674/obsidian-color-format"
   }
 ]
