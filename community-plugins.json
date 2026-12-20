@@ -4606,6 +4606,13 @@
     "repo": "meeptech/obsidian-custom-file-extensions-plugin"
   },
   {
+    "id": "incremental-id",
+    "name": "Incremental ID",
+    "author": "adziok",
+    "description": "Generate Jira-like IDs for each note.",
+    "repo": "adziok/obsidian-incremental-id"
+  },
+  {
     "id": "canvas-mindmap",
     "name": "Canvas Mindmap",
     "author": "Boninall",
@@ -9630,6 +9637,13 @@
     "author": "ryanhalliday",
     "description": "Generate prompts to keep you writing with AI.",
     "repo": "ryanhalliday/obsidian-reverse-prompter"
+  },
+  {
+    "id": "current-folder-notes-pamphlet",
+    "name": "Current Folder Notes",
+    "author": "Pamela",
+    "description": "Shows a list of notes in the current folder, and allows you to filter the titles to include or exclude notes.",
+    "repo": "caffa/Obsidian-Current-Folder-Note-Display-Plugin"
   },
   {
     "id": "univer",
@@ -17799,13 +17813,6 @@
     "author": "thdngan",
     "description": "Turn every deletion into a visible strikethrough, and keep a history of thought process with color-coded highlights and an annotation sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thdngan/permanent-ink"
-  },
-  {
-    "id": "kobo-note-sync",
-    "name": "Kobo Note Sync",
-    "author": "kennkyou",
-    "description": "Import highlights and annotations from your Kobo e-reader into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kennkyou/obsidian-kobo-note-sync"
   },
   {
     "id": "graph-label-above",
@@ -61155,7 +61162,7 @@
     "id": "overpoweredcanvas",
     "name": "Overpowered Canvas",
     "author": "KfirG",
-    "description": "You're either perfect or you're not me (Perfect Cell , 2016). Includes all the features from both Advanced canvas and Canvas mindmap plugins , and far more , the perfected form of ULTRA INSTINCT. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "80+ canvas plugins integrated in a single plugin with extra features, Defying it is defying perfection itself. And perfection cannot be defeated. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kfirgumay2005-hash/Overpowered-Canvas"
   },
   {
@@ -64804,13 +64811,6 @@
     "author": "Philip Linden",
     "description": "Displays curly quotes, dashes, ellipses, and arrows without changing the file. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "philiplinden/obsidian-pretty-punctuation"
-  },
-  {
-    "id": "icon-frontmatter-mirror",
-    "name": "Icon Frontmatter Mirror",
-    "author": "Michael",
-    "description": "Copies the file icons that you set in Iconize to a property in each note, and keeps the property current. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/icon-frontmatter-mirror"
   },
   {
     "id": "pin-daily-note",
@@ -69046,13 +69046,6 @@
     "author": "Jie Tang",
     "description": "Resize and move PDF++ regions to update the source Markdown link, matching Canvas cards and native Excalidraw PDF crops together. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tang-jay/obsidain-pdf-rect-editor"
-  },
-  {
-    "id": "wordcensus",
-    "name": "Word Census",
-    "author": "lvnacy",
-    "description": "Count words within a specific region of your note. Includes stopwatch, countdown, and session timers, and an updating code block processor to see word count inline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lvnacy-notes/wordcensus"
   },
   {
     "id": "external-vault",
@@ -80458,13 +80451,6 @@
     "repo": "lemon695/obsidian-hardware-deck-bridge"
   },
   {
-    "id": "daily-workbench",
-    "name": "Daily Workbench",
-    "author": "beaufang",
-    "description": "Capture notes, turn them into linked tasks, and review your week directly in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "beaufang/daily-workbench"
-  },
-  {
     "id": "agenda-link",
     "name": "Agenda Link",
     "author": "Thomas ",
@@ -83361,5 +83347,33 @@
     "author": "Rie Tamura",
     "description": "Draw pictures with watercolor, pencil and layers, and keep them in your vault as PNG images. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rietamura/Oekaki"
+  },
+  {
+    "id": "canvas-text-fit",
+    "name": "Canvas Text Fit",
+    "author": "jerhannsebastianxich",
+    "description": "Automatically resizes Canvas text cards to fit live preview and reading view content. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jerhannsebastianxich/canvas-text-fit"
+  },
+  {
+    "id": "copy-as-markdown-link",
+    "name": "Copy as Markdown link",
+    "author": "Strangled Stork Studios",
+    "description": "Copy notes as Markdown links that open them from other vaults and apps. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "strangled-stork-studios/obsidian-copy-as-markdown-link"
+  },
+  {
+    "id": "penvoryn",
+    "name": "Penvoryn Personal Sync for Baidu Netdisk",
+    "author": "花臂小火龙",
+    "description": "Sync notes and attachments with your own Baidu Netdisk application or keep separate desktop recovery points. Test vaults only. Cloud content is not encrypted by the plugin. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "t2charmander/penvoryn"
+  },
+  {
+    "id": "copy-file-link-hotkey",
+    "name": "Copy File Link Hotkey",
+    "author": "Pamela",
+    "description": "Copy the link of the current file (in wikilink format) to the clipboard with a hotkey. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "caffa/Copy-File-Link-Hotkey"
   }
 ]
