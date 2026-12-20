@@ -20072,7 +20072,7 @@
     "id": "local-llm-hub",
     "name": "Local LLM Hub",
     "author": "TAKESHI MORITA",
-    "description": "Chat with local LLMs (Ollama, LM Studio) with local embeddings RAG, file encryption, edit history, slash commands, and workflow automation. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with notes and PDFs, search by meaning, and automate tasks with AI running on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-local-llm-hub"
   },
   {
@@ -24897,13 +24897,6 @@
     "author": "blackajiro",
     "description": "A local-first AI recorder with live transcription, diagnostics, and session-based notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "blackajiro/Resonance"
-  },
-  {
-    "id": "synch",
-    "name": "Synchrun",
-    "author": "hjinco",
-    "description": "Sync your vault across devices with end-to-end encryption. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "hjinco/synch"
   },
   {
     "id": "harness-noting",
@@ -41037,7 +41030,7 @@
     "id": "llm-hub",
     "name": "LLM Hub",
     "author": "TAKESHI MORITA",
-    "description": "Chat with your notes, search your vault by meaning (RAG), and automate tasks with visual workflows. Choose from Gemini, OpenAI, Claude, OpenRouter, Grok, or local LLMs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chat with your notes and PDFs, search by meaning, and automate tasks with visual workflows. Choose from cloud AI models, local LLMs, or coding agents. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-llm-hub"
   },
   {
@@ -53042,7 +53035,7 @@
     "id": "visual-agent-map",
     "name": "Visual Agent Map",
     "author": "Kevin Tsai",
-    "description": "Explore complex questions with visual research maps and AI conversations, keeping results as editable Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn a fuzzy question into a map you can see, with AI that helps you think instead of thinking for you. Start from a question, a topic or a picture; everything stays as editable Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kevcltsai/visual-agent-map"
   },
   {
@@ -81396,6 +81389,13 @@
     "repo": "egor-urban/Table-Checkboxes"
   },
   {
+    "id": "mamekeynote",
+    "name": "MameKeyNote",
+    "author": "Nywerya",
+    "description": "Visualize, edit, and export keyboard shortcut maps with modifier layers, KLE custom layouts, and PNG output. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mamekokwai/MameKeyNote"
+  },
+  {
     "id": "purge",
     "name": "Purge",
     "author": "Ruan",
@@ -83088,13 +83088,6 @@
     "author": "Nanika Studio",
     "description": "Export notes to real Hancom Hangul .hwpx (OWPML 1.x) files, fully offline. Free: current note export. Pro: batch folders, wikilink/syntax cleanup, frontmatter table, and font/margin presets. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nanikastudio/obsidian-hwpx-export"
-  },
-  {
-    "id": "polish-notes",
-    "name": "Polish Notes",
-    "author": "Himanshu Lohaniwal",
-    "description": "Polish rough Markdown notes into structured academic notes with your local Ollama model, with a diff preview and one-step undo. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "himanshulohaniwal/polish-my-fking-notes"
   },
   {
     "id": "confirm-move",
