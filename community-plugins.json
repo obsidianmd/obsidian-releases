@@ -6139,6 +6139,13 @@
     "repo": "qing3962/password-protection"
   },
   {
+    "id": "lds-scriptures-reference",
+    "name": "LDS Scriptures Reference",
+    "author": "pacokwon",
+    "description": "Easily insert references to LDS scriptures.",
+    "repo": "pacokwon/obsidian-lds-library-plugin"
+  },
+  {
     "id": "edit-history",
     "name": "Edit History",
     "author": "antoniotejada",
@@ -68064,7 +68071,7 @@
     "id": "owla-butler",
     "name": "OWLA Butler",
     "author": "Filip",
-    "description": "Chat with Codex using your open note, selected text, images and vault context. Review edits before applying them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "An AI assistant chat in your Obsidian sidebar, powered by Codex, Claude Code, Gemini, OpenCode or Hermes Agent. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pilafdob/owla-butler"
   },
   {
@@ -78204,6 +78211,13 @@
     "repo": "olegg90/obsidian-code-reader-plg"
   },
   {
+    "id": "synx",
+    "name": "Synx",
+    "author": "Rascvet",
+    "description": "Two-way sync of your vault with a folder in your own Google Drive, on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rascvet/obsidian-synx"
+  },
+  {
     "id": "html-study-reader",
     "name": "HTML Reader and Editor",
     "author": "Vop",
@@ -83254,7 +83268,7 @@
     "id": "tracked-changes",
     "name": "Tracked Changes",
     "author": "Devin Newby",
-    "description": "Track selected notes recursively, append compact timestamped edits, and reconstruct highlighted historical documents. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Track changes made to selected notes with timestamped entries and review changes made over time in a convenient, human-readable viewer - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "devinnewbyart/Tracked-Changes-Obsidian"
   },
   {
@@ -83277,5 +83291,19 @@
     "author": "Maximilian Jesch",
     "description": "Navigate and arrange branches, color topics by depth, attach screenshots and add comments on Canvas. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "max-jesch/obsidian-canvas-branches"
+  },
+  {
+    "id": "slow-reveal",
+    "name": "Slow Reveal",
+    "author": "mz",
+    "description": "Reveal text gradually, like typing, when another program writes to an open note or when you open one. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "michele-zhu/obsidian-slow-reveal"
+  },
+  {
+    "id": "canvas-auto-snapshot",
+    "name": "Canvas Auto Snapshot",
+    "author": "Nanika Studio",
+    "description": "On-save auto-updating SVG snapshots (not HTML export): export a Canvas to a static .snapshot.svg next to it, then embed ![[Board.snapshot.svg]] to show the board, text included, in any note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nanikastudio/obsidian-canvas-auto-snapshot"
   }
 ]
