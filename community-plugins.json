@@ -2387,13 +2387,6 @@
     "repo": "qawatake/obsidian-binary-file-manager-plugin"
   },
   {
-    "id": "obsidian-memos",
-    "name": "Thino",
-    "author": "Boninall",
-    "description": "Quickly capture memos and display them in the sidebar with a heatmap. (Closed source)",
-    "repo": "quorafind/Obsidian-Thino"
-  },
-  {
     "id": "para-shortcuts",
     "name": "PARA Shortcuts",
     "author": "goatiful",
@@ -2931,13 +2924,6 @@
     "author": "davfive",
     "description": "Add guitar chords and tabs to your notes with jTab code blocks.",
     "repo": "davfive/obsidian-jtab"
-  },
-  {
-    "id": "obsidian-book-search-plugin",
-    "name": "Book Search",
-    "author": "anpigon",
-    "description": "Create book notes and insert book metadata from providers including Google Books and Naver.",
-    "repo": "anpigon/obsidian-book-search-plugin"
   },
   {
     "id": "obsidian-paste-image-rename",
@@ -46242,6 +46228,13 @@
     "repo": "mikolajsapek/obsidian-havemind"
   },
   {
+    "id": "worklife-calendar",
+    "name": "WorkLife Calendar",
+    "author": "RavenLife",
+    "description": "Calendar, task tracker, habit tracker, and financial planner — all in one plugin for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "atinss/WorkLife-Calendar-for-Obsidian"
+  },
+  {
     "id": "task-sorter",
     "name": "Task Sorter",
     "author": "Artem Oreshkin",
@@ -47836,6 +47829,13 @@
     "author": "shayherchen",
     "description": "A vault dashboard with an activity heatmap, folder distribution, and configurable visual-folder quick links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "shayher5525/obsidian-vault-dashboard"
+  },
+  {
+    "id": "chemspec",
+    "name": "ChemSpec",
+    "author": "Ruzal Sitdikov",
+    "description": "An interactive, offline viewer for NMR, FT-IR, and analytical chemistry spectra directly inside your electronic lab notebook. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ruzx/chemspec"
   },
   {
     "id": "vinyle",
@@ -73150,13 +73150,6 @@
     "repo": "lightpurple/obsidian-linear-board"
   },
   {
-    "id": "rudonium-anki-toolkit",
-    "name": "Rudonium Anki Toolkit",
-    "author": "dashiwak",
-    "description": "Sync Markdown flashcards with Anki, review planned changes, and audit decks for missing notes and conflicts. Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dashiwak/rudonium-anki-toolkit"
-  },
-  {
     "id": "fighting-game-notation",
     "name": "Fighting Game Notation",
     "author": "Jeremy Farmer",
@@ -78400,6 +78393,13 @@
     "repo": "mnaoumov/obsidian-vault-caretaker"
   },
   {
+    "id": "dice-plus",
+    "name": "Dice+",
+    "author": "MissingLinkDev",
+    "description": "3D physics dice in your notes: click notation to roll it, a dice grid, your Dice+ bag, and shared Rooms. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "missinglinkdev/obsidian-dice-plus"
+  },
+  {
     "id": "ascii-eye",
     "name": "ASCII Eye",
     "author": "Богдан",
@@ -83464,7 +83464,28 @@
     "id": "ink-garden-free",
     "name": "Ink Garden Free",
     "author": "b05u3",
-    "description": "Grow a 3D orchard from your Markdown folders and track your writing activity locally. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Grow a 3D orchard from Markdown folders, track your writing goals, and save a PNG postcard of your daily progress. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b05u3/ink-garden-free"
+  },
+  {
+    "id": "tephra",
+    "name": "Tephra",
+    "author": "johnnyjack123",
+    "description": "Chat with an AI agent about the open note. The agent only sees notes you explicitly share, proposes edits for review, comments inline and points with its own cursor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johnnyjack123/obsidian-tephra"
+  },
+  {
+    "id": "agenda-em-blocos",
+    "name": "Agenda em Blocos",
+    "author": "Leonardo",
+    "description": "Plan tasks in Portuguese with a drag-and-drop calendar, recurring time blocks and a Markdown backlog. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "leoperez8/agenda"
+  },
+  {
+    "id": "llm-wiki-tools",
+    "name": "LLM Wiki Tools",
+    "author": "Uli Schulze-Eyßing",
+    "description": "Maintain LLM wikis stored as Open Knowledge Format (OKF) bundles: filter and color pages by their properties, review, deprecate, lint and log. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ulise/obsidian-wiki-tools"
   }
 ]
