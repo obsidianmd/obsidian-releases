@@ -12950,13 +12950,6 @@
     "repo": "jamiefdhurst/obsidian-inbox-organiser"
   },
   {
-    "id": "color-folders-files",
-    "name": "Color Folders and Files",
-    "author": "mithadon",
-    "description": "Customize the appearance of folders and files in the file explorer.",
-    "repo": "mithadon/obsidian-color-folders-files"
-  },
-  {
     "id": "template-by-note-name",
     "name": "Template by Note Name",
     "author": "jacoblearned",
@@ -80552,14 +80545,14 @@
     "id": "accounting",
     "name": "Accounting",
     "author": "TAKESHI MORITA",
-    "description": "Manage plain-text Beancount ledgers, record transactions and view financial reports in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Manage plain-text Beancount ledgers and check business rules with custom ontologies. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-accounting"
   },
   {
     "id": "audio-score",
     "name": "Audio Score",
     "author": "TAKESHI MORITA",
-    "description": "Transcribe audio, view sheet music, and export MIDI and PDF in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn audio recordings into playable sheet music offline. Export as MIDI or PDF - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "takeshy/obsidian-audio-score"
   },
   {
@@ -82495,6 +82488,13 @@
     "repo": "huangchen-byte/obsidian-amos-git-sync"
   },
   {
+    "id": "t-three-codian",
+    "name": "T3-Codian",
+    "author": "sido",
+    "description": "Bring local T3 Code coding agents (Codex, Claude Agent, Antigravity) into a sidebar. Use notes and selections as context. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sido-meet/T3-Codian"
+  },
+  {
     "id": "ide-line-jump",
     "name": "IDE Line Jump",
     "author": "Michael",
@@ -83284,12 +83284,5 @@
     "author": "Nanika Studio",
     "description": "On-save auto-updating SVG snapshots (not HTML export): export a Canvas to a static .snapshot.svg next to it, then embed ![[Board.snapshot.svg]] to show the board, text included, in any note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nanikastudio/obsidian-canvas-auto-snapshot"
-  },
-  {
-    "id": "brokspace",
-    "name": "Brokspace",
-    "author": "Brokspace",
-    "description": "Search your code, decisions and notes with Brokspace from inside the vault. It runs the brok on this computer; nothing is sent anywhere else. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "brokspace/brok-obsidian"
   }
 ]
