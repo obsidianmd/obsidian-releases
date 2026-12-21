@@ -10138,8 +10138,8 @@
   {
     "id": "most-used",
     "name": "MostUsed",
-    "author": "levi-ivel",
-    "description": "Creates a list from your 100 most commonly used words",
+    "author": "levi",
+    "description": "Graph word frequency in a note, folder, or vault. Filter out noise, share the graph as a PNG, or export the full word list.",
     "repo": "levi-ivel/MostUsed"
   },
   {
@@ -24306,7 +24306,7 @@
   {
     "id": "simple-merge",
     "name": "SimpleMerge",
-    "author": "mss051",
+    "author": "Massimo Sabba",
     "description": "Merges linked notes into a single document, keeping them perfectly synced and formatted. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mss051/obsidian-simple-merge"
   },
@@ -39044,6 +39044,13 @@
     "author": "newcodejin",
     "description": "A minimal calendar you can lightly decorate. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "newcodejin/simple-calendar"
+  },
+  {
+    "id": "easy-sync",
+    "name": "EasySync",
+    "author": "Jiao Yingxing",
+    "description": "在电脑、手机和平板之间轻松同步你的仓库。Easily keep your vault in sync across your computer, phone, and tablet. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jiaoyingxing/easy-sync"
   },
   {
     "id": "no-more-untitled",
@@ -68306,6 +68313,13 @@
     "repo": "tonypeonio/obsidian-local-vault-agent"
   },
   {
+    "id": "vault-index-search",
+    "name": "Vault Index Search",
+    "author": "L'Atelier",
+    "description": "Recherche plein texte dans le vault via SQLite FTS4 (index construit par l'indexeur CLI associé). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "atelier-recherche/obsidian-indexer"
+  },
+  {
     "id": "svg-studio",
     "name": "SVG Studio",
     "author": "Johannes Kaindl",
@@ -82187,13 +82201,6 @@
     "repo": "thehaseebshah/diwan-sync"
   },
   {
-    "id": "mind-outline",
-    "name": "Mind Outline",
-    "author": "rockdorky",
-    "description": "Create and edit standalone mind map files with automatic rightward layout, a synced outline view, keyboard-first editing, and Markdown, OPML, FreeMind, Mermaid, PNG, and SVG export. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rockdork/mind-outline"
-  },
-  {
     "id": "dbml-layout",
     "name": "DBML Layout",
     "author": "franz",
@@ -83914,5 +83921,12 @@
     "author": "Brunno dos Santos",
     "description": "Bounded random N-card review sessions and conflict-free study statistics for Spaced Repetition. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "squiter/obsidian-sr-companion"
+  },
+  {
+    "id": "taros-tarot-daily-journal",
+    "name": "Tarot Daily Journal",
+    "author": "Taro Schenker",
+    "description": "Draw today's tarot card, insert three-card spreads, render daily card code blocks, and search all 78 Rider-Waite-Smith card meanings offline in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taroschenker/obsidian-taros-tarot"
   }
 ]
