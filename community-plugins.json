@@ -26636,9 +26636,9 @@
   },
   {
     "id": "bp-wiki-starter",
-    "name": "BP-Wiki Starter",
+    "name": "BP-Wiki ADE",
     "author": "Jie Huang",
-    "description": "Create bilingual starter vaults for knowledge work with 12 templates, setup guides, and optional BP-Wiki Pro upgrade paths. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Build a local AI workbench with source-preserving intake, project handoffs, and review-first governance. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "michael-uplive021/bp-wiki-starter"
   },
   {
@@ -30707,13 +30707,6 @@
     "author": "sec-ml",
     "description": "Automatically change file extensions based on a trickle-down ruleset. Rules can match directory path, file content (using RegEx), or both. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sec-ml/obsidian-auto-file-extension"
-  },
-  {
-    "id": "kanban-pro-boards",
-    "name": "Kanban for Professionals",
-    "author": "Icarian Systems",
-    "description": "Local-first Kanban / project boards. Reads and writes the same on-disk board format used by the community Kanban plugin. Includes optional paid Pro features. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "icarian-systems/kanban-pro-plugin"
   },
   {
     "id": "calendar-list",
@@ -60375,13 +60368,6 @@
     "repo": "xcloud-ai/xu-git-pull"
   },
   {
-    "id": "remnote-json-import",
-    "name": "RemNote JSON Import",
-    "author": "Michael",
-    "description": "Import RemNote JSON notes with parent links and references. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/remnote-json-import"
-  },
-  {
     "id": "diaro-backup-import",
     "name": "Diaro Backup Import",
     "author": "Michael",
@@ -76510,6 +76496,13 @@
     "repo": "kier0nb/project-time-tracker"
   },
   {
+    "id": "atlas-portrait-stage",
+    "name": "Portrait Stage for Atlas VTT",
+    "author": "Wil",
+    "description": "Visual novel portraits over the Atlas VTT player view: spotlight, saved scenes, the game system's conditions with effects, and a turn portrait with health in combat. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wilastrea/portrait-stage-for-atlas-vtt"
+  },
+  {
     "id": "prismatica-recall",
     "name": "Prismatica Recall",
     "author": "br1ghtburn",
@@ -83907,5 +83900,19 @@
     "author": "Alyx",
     "description": "Illustrate the original selection with OpenAI or Gemini and insert a lossless WebP above the current cursor line. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dnarts/svg-concept"
+  },
+  {
+    "id": "link-boomerang",
+    "name": "Link Boomerang",
+    "author": "everydaymind",
+    "description": "Hold Alt and tap the bracket keys to select text around the cursor. Release Alt to turn it into a link and carry on typing where you were. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "everydaymind/obsidian-link-boomerang"
+  },
+  {
+    "id": "sr-companion",
+    "name": "SR Companion",
+    "author": "Brunno dos Santos",
+    "description": "Bounded random N-card review sessions and conflict-free study statistics for Spaced Repetition. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "squiter/obsidian-sr-companion"
   }
 ]
