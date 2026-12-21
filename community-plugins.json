@@ -20363,13 +20363,6 @@
     "repo": "saltyfireball/obsidian-sfb-open-in-new-tab"
   },
   {
-    "id": "focus-mode-pro",
-    "name": "Focus Mode Pro",
-    "author": "mvru",
-    "description": "Premium Focus Mode plugin with File Finder and Tab Switcher. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "mvru/focus-mode-pro"
-  },
-  {
     "id": "notebook-mindmap-to-canvas",
     "name": "NotebookLM Mindmap to Canvas",
     "author": "ayv4zyan",
@@ -35775,6 +35768,13 @@
     "author": "Yu Zou",
     "description": "Automatically numbers headings in your Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yu-zou/obsidian-auto-numbered-headings"
+  },
+  {
+    "id": "smart-red",
+    "name": "Smart RED",
+    "author": "Viy1204",
+    "description": "Convert Obsidian notes to Xiaohongshu (RED) style images - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "viy1204/smart-red-public"
   },
   {
     "id": "momentum-life",
@@ -75177,7 +75177,7 @@
     "name": "LaTeX Bridge",
     "author": "tokarievnikitas",
     "description": "Clean up pasted LaTeX, edit formulas with a live preview, and write readable pseudocode. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tokarievnikitas/latex-bridge"
+    "repo": "akirakurose/latex-bridge"
   },
   {
     "id": "dnd-sheet",
@@ -81246,7 +81246,7 @@
     "name": "Vision Journal",
     "author": "daniel",
     "description": "A quiet trade journal in glass. Log every trade as a Markdown note, review it with guided questions, and read your edge at a glance: P&L, win rate and the habits behind them. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dansodumb/vision-obsidian"
+    "repo": "danieomai/vision-obsidian"
   },
   {
     "id": "study-map",
@@ -83043,7 +83043,7 @@
   {
     "id": "copilot-voice",
     "name": "Copilot Voice",
-    "author": "小唐",
+    "author": "tide",
     "description": "Read Copilot chat replies aloud with ElevenLabs or Edge neural voices, and talk back: dictate with local Whisper or Scribe, auto-send, and enjoy hands-free call mode with streaming speech and barge-in. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tiderecmyk/obsidian-copilot-voice"
   },
@@ -83545,13 +83545,6 @@
     "repo": "laylsondealbuquerque/painel-do-cofre"
   },
   {
-    "id": "kgstrata-graph",
-    "name": "KGStrata",
-    "author": "岁寿",
-    "description": "以分层 3D 知识图谱展示标签与文稿的映射关系，由 kgstrata 驱动。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zhouzhouzhouzhouzhouxuan/kgstrata-obsidian"
-  },
-  {
     "id": "linkwarden-sync",
     "name": "Linkwarden Sync",
     "author": "agentoprimus",
@@ -83797,10 +83790,38 @@
     "repo": "zhang-shoushou/obsidian-mirror-diary-portrait"
   },
   {
+    "id": "tts-reader",
+    "name": "TTS Reader",
+    "author": "gnuhpc",
+    "description": "Read Markdown notes and PDFs aloud with real-time word-level highlighting, a floating player, per-document resume, an audio disk cache, and pluggable TTS backends (Edge Neural, Readify AI, OpenAI, DashScope, Web Speech), plus MP3/WAV export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gnuhpc/tts-reader"
+  },
+  {
     "id": "note-page-navigation",
     "name": "Note Page Navigation",
     "author": "joeljhou",
     "description": "Browse Markdown notes in the same folder with previous and next cards at the bottom of each note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "joeljhou/note-page-navigation"
+  },
+  {
+    "id": "chat-emoji-picker",
+    "name": "Chat Emoji Picker",
+    "author": "tide",
+    "description": "Add a categorized emoji picker to Copilot chat, insert emoji at the caret, and remember recent selections locally without network requests. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tiderecmyk/obsidian-chat-emoji-picker"
+  },
+  {
+    "id": "grok-bot-launcher",
+    "name": "Desktop Launcher",
+    "author": "tide",
+    "description": "Launch Windows apps from the ribbon or command palette, open Gemini in a main-editor tab, and apply an optional purple starlight theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tiderecmyk/obsidian-grok-bot-launcher"
+  },
+  {
+    "id": "open-in-morz",
+    "name": "Open in Morz",
+    "author": "cumany",
+    "description": "Open notes or vaults in Morz at the same line, and export as PDF, Word, HTML, or Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cumany/obsidian-open-in-morz"
   }
 ]
