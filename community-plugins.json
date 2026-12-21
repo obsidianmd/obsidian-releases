@@ -60816,20 +60816,6 @@
     "repo": "noop-ptf/OpenAlephExplore"
   },
   {
-    "id": "zettelkasten-archive-import",
-    "name": "Zettelkasten Archive Import",
-    "author": "Michael",
-    "description": "Convert version 3.8 Zettelkasten archives into notes with keywords, links, and note sequences. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/zettelkasten-archive-import"
-  },
-  {
-    "id": "subtitle-sentence-miner",
-    "name": "Subtitle Sentence Miner",
-    "author": "Michael",
-    "description": "Create sentence cards from local subtitle files and keep each source path and timestamp. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/subtitle-sentence-miner"
-  },
-  {
     "id": "openapi-spec-viewer",
     "name": "Local API Reference",
     "author": "Michael",
@@ -80619,6 +80605,13 @@
     "repo": "paivel/nmr-downloader"
   },
   {
+    "id": "safari-paper-reader",
+    "name": "Safari Paper Reader",
+    "author": "ruska",
+    "description": "Transforms Markdown notes into a Safari Reader-inspired floating paper sheet with edge-drag resizing, smart heading deduplication, and 2x Retina PNG export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jqlong17/obsidian-safari-paper-reader"
+  },
+  {
     "id": "reactio-draw",
     "name": "Reactio Draw",
     "author": "paivel",
@@ -81597,13 +81590,6 @@
     "author": "davide-lpn",
     "description": "Turn notes into reusable checklists: checked items move to a Done section, each section sorted A to Z or kept in your own order. Autocomplete reuses existing items, so no duplicates. Drag and drop, check all, mobile ready. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "davide-lpn/CheckMate-Checklists"
-  },
-  {
-    "id": "kanban-extended",
-    "name": "Kanban Extended",
-    "author": "lyz",
-    "description": "Single-file Markdown Kanban board with priority swimlanes, table view, and lightweight timeline for personal development. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yzforge/kanban-extended"
   },
   {
     "id": "anvil-tools",
@@ -83657,6 +83643,13 @@
     "repo": "kpeez/obsidian-color-palette-manager"
   },
   {
+    "id": "font-manager",
+    "name": "Font Manager",
+    "author": "kpeez",
+    "description": "Manage custom fonts with automatic family grouping, live Google-Fonts-style previews, custom name aliases, and per-note overrides. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kpeez/obsidian-font-manager"
+  },
+  {
     "id": "daily-folio",
     "name": "Daily Folio",
     "author": "zhiqli",
@@ -83683,5 +83676,47 @@
     "author": "J",
     "description": "Manage events in day, week, and month views, link notes, and keep your schedule in one Markdown file. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "geekepub/orbit-calendar"
+  },
+  {
+    "id": "clipmark-web-clipper",
+    "name": "ClipMark - Web to Markdown Clipper",
+    "author": "Ohtoson",
+    "description": "Clip web pages into clean Markdown notes with YAML frontmatter, metadata, outlines, and link lists. Supports single or batch clipping, custom templates, and optional hybrid extraction. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gaiceson/clipmark-web-clipper"
+  },
+  {
+    "id": "mpclipper-sync",
+    "name": "MpClipper Sync",
+    "author": "MK",
+    "description": "Sync Markdown notes one-way from S3-compatible cloud storage (AWS S3, Aliyun OSS, Tencent COS, MinIO) with a Sync Center dashboard and Bases generator. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ismaike/mpclipper-sync"
+  },
+  {
+    "id": "pulse-graph",
+    "name": "Pulse Graph",
+    "author": "zephyr",
+    "description": "Explore your notes in a lightweight 2D graph where light pulses travel along the links of the note you hover. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zephyr0705/pulse-graph"
+  },
+  {
+    "id": "media-capture",
+    "name": "Media Capture",
+    "author": "chillnoodle",
+    "description": "Capture podcasts and videos with Markdown templates and configurable write rules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ch1llnoodle/obsidian-media-capture"
+  },
+  {
+    "id": "inkprint",
+    "name": "Inkprint",
+    "author": "3 Tree",
+    "description": "AI writes its own. I write mine. A local-first journal for human-authored notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "spikekkk/Inkprint"
+  },
+  {
+    "id": "loxovi",
+    "name": "loxovi",
+    "author": "loxovi",
+    "description": "Save each loxovi recording as two linked notes — a summary and a speaker-timed transcript. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "loxovi-ai/loxovi-obsidian"
   }
 ]
