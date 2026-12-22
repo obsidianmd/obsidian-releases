@@ -2933,6 +2933,13 @@
     "repo": "davfive/obsidian-jtab"
   },
   {
+    "id": "obsidian-book-search-plugin",
+    "name": "Book Search",
+    "author": "anpigon",
+    "description": "Create book notes and insert book metadata from providers including Google Books and Naver.",
+    "repo": "anpigon/obsidian-book-search-plugin"
+  },
+  {
     "id": "obsidian-paste-image-rename",
     "name": "Paste image rename",
     "author": "reorx",
@@ -80206,6 +80213,13 @@
     "repo": "jordanmoore/meaningful-embed-ids"
   },
   {
+    "id": "heading-trail",
+    "name": "Heading Trail",
+    "author": "Christian Helm",
+    "description": "Keep the current heading path visible while scrolling a note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "obsidian-addons/obsidian-plugin-headingtrail"
+  },
+  {
     "id": "year-in-notes",
     "name": "Year in Notes",
     "author": "Kayne Lee",
@@ -80274,13 +80288,6 @@
     "author": "Helge Tobias Kosuch",
     "description": "Generates a URL-friendly camelCase id property in the active note's YAML frontmatter from its title. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "silidev/obsidian-id-from-title"
-  },
-  {
-    "id": "year-wrapped",
-    "name": "Vault Wrapped",
-    "author": "jolizeh",
-    "description": "Your year in notes: a colourful, shareable year-in-review of your vault with exact stats, links to your notes and a comparison with last year. Works fully offline, no AI. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jolizeh/vault-wrapped"
   },
   {
     "id": "tab-to-verse",
@@ -83247,7 +83254,7 @@
     "id": "offline-dictation",
     "name": "Offline Dictation",
     "author": "scriptgenerator64",
-    "description": "Private, offline voice to text on desktop and mobile. Transcribes your speech on your device. A local alternative to Whisper transcription - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Private, actually-good offline voice to text on desktop and mobile. Transcribes your speech on your device. A local alternative to Whisper transcription - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scriptgenerator64/offline-dictation"
   },
   {
@@ -84152,5 +84159,12 @@
     "author": "Ren",
     "description": "Preview local HTML files in a sandboxed tab with relative images and opt-in interactive mode. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "greentailtohru-arch/local-html-shelf"
+  },
+  {
+    "id": "moc-tree",
+    "name": "MOC Tree",
+    "author": "Josias Strobel",
+    "description": "Structure notes without folders: MOC notes with a children list form a tree in the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "josiastrobel/moc-tree"
   }
 ]
