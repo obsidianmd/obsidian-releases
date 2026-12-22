@@ -27671,13 +27671,6 @@
     "repo": "springrain1/obsidian-xmind-plugin"
   },
   {
-    "id": "pdf-to-md",
-    "name": "pdf-to-md",
-    "author": "kkbin505",
-    "description": "Convert handwritten PDFs to Markdown with LaTeX formulas using AI (OpenAI GPT or Alibaba Qwen). - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kkbin505/pdf-to-md"
-  },
-  {
     "id": "iconik",
     "name": "Iconik",
     "author": "CrEagleOne",
@@ -31092,6 +31085,13 @@
     "author": "Alex Peczon",
     "description": "Review spelling and grammar issues in the current note from a Google Docs-style suggestion menu. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bakedsoups/quick-autocorrect"
+  },
+  {
+    "id": "smart-table",
+    "name": "Smart Table",
+    "author": "maniarasan.s",
+    "description": "Interactive tables in your notes: typed columns, sorting, filtering, status pills, and add or remove columns and rows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "maniarasan-zuper/smart-table"
   },
   {
     "id": "literature-flow",
@@ -74396,13 +74396,6 @@
     "repo": "chi-li-peppers/obsidian-youtube-study-hub"
   },
   {
-    "id": "openmarks",
-    "name": "OpenMarks",
-    "author": "LanternSquid",
-    "description": "Keep web bookmarks as Markdown notes in your vault. Switch browsers without moving your collection and sync it across devices with your preferred vault sync method. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "exploitedblackduck/OpenMarks"
-  },
-  {
     "id": "vaultsmith",
     "name": "Vaultsmith",
     "author": "nihadcommits",
@@ -78064,13 +78057,6 @@
     "repo": "muelphil/obsidian-paper-manager"
   },
   {
-    "id": "task-matrix-eisenhower",
-    "name": "Task Matrix",
-    "author": "denka-nicee",
-    "description": "Eisenhower matrix and auto-sorted task lists from your Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "denka-nicee/tasks-matrix"
-  },
-  {
     "id": "delemin",
     "name": "delemin",
     "author": "delemin",
@@ -78970,7 +78956,7 @@
     "id": "writing-den",
     "name": "Writers Den",
     "author": "erankatz",
-    "description": "Write long-form projects in plain Markdown: focus and typewriter modes, project shelf, organizer, corkboard, outline, writing log, prose check, wiki underlining, and citations from Zotero or BibTeX/RIS files. English and Hebrew. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Write a book, a paper or a thesis in plain Markdown, with the feel of Scrivener: Outline, corkboard, story bible, manuscript, writing log, prose check and Zotero or BibTeX citations. RTL Support too. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "erankatz2020/writers-den"
   },
   {
@@ -84126,6 +84112,13 @@
     "repo": "davidmasp/doi-search"
   },
   {
+    "id": "grafana-metrics",
+    "name": "Grafana Metrics",
+    "author": "DontDDoS",
+    "description": "Show live Prometheus results from Grafana in note properties and Bases tables. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ddosian/obsidian-grafana-metrics-plugin"
+  },
+  {
     "id": "vl-markdown",
     "name": "VL Markdown",
     "author": "Yuri Rodionov",
@@ -84145,5 +84138,19 @@
     "author": "s-titanium-74",
     "description": "Sync vault files with pCloud, review conflicts and restore local backups. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "s-titanium-74/obsidian-pcloud-clearsync"
+  },
+  {
+    "id": "finance-plot",
+    "name": "Finance Plot",
+    "author": "ani9476",
+    "description": "Draw finance & accounting diagrams with your mouse — no function formulas needed. Arcs, wavy lines, solid markers, colors and timelines make the logic behind financial concepts easy to see. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ani9476/obsidian-finance-plot"
+  },
+  {
+    "id": "local-html-shelf",
+    "name": "Local HTML Shelf",
+    "author": "Ren",
+    "description": "Preview local HTML files in a sandboxed tab with relative images and opt-in interactive mode. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "greentailtohru-arch/local-html-shelf"
   }
 ]
