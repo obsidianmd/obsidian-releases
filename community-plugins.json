@@ -30702,6 +30702,13 @@
     "repo": "sec-ml/obsidian-auto-file-extension"
   },
   {
+    "id": "kanban-pro-boards",
+    "name": "Kanban for Professionals",
+    "author": "Icarian Systems",
+    "description": "Local-first Kanban / project boards. Reads and writes the same on-disk board format used by the community Kanban plugin. Includes optional paid Pro features. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "icarian-systems/kanban-pro-plugin"
+  },
+  {
     "id": "calendar-list",
     "name": "Calendar List",
     "author": "Sebastien",
@@ -60039,13 +60046,6 @@
     "repo": "zhangloveyan/obsidian-to-x"
   },
   {
-    "id": "zim-notebook-import",
-    "name": "Zim Notebook Import",
-    "author": "Michael",
-    "description": "Convert basic Zim Desktop Wiki pages into linked Markdown notes. Migrate a Zim notebook folder with a preview, and write the Markdown pages to a new folder. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/zim-notebook-import"
-  },
-  {
     "id": "standard-notes-import",
     "name": "Standard Notes Import",
     "author": "Michael",
@@ -60366,13 +60366,6 @@
     "author": "xcloud-ai",
     "description": "远程资料拉取：从 GitHub 公开/私有仓库拉取指定分支或提交的文件到本地 vault，差异预览后一键覆盖，手机平板单向同步资料. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xcloud-ai/xu-git-pull"
-  },
-  {
-    "id": "diaro-backup-import",
-    "name": "Diaro Backup Import",
-    "author": "Michael",
-    "description": "Import a Diaro backup with journal entries, tags, and photos. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/diaro-backup-import"
   },
   {
     "id": "finder-pdf",
@@ -80290,6 +80283,13 @@
     "repo": "silidev/obsidian-id-from-title"
   },
   {
+    "id": "year-wrapped",
+    "name": "Vault Wrapped",
+    "author": "jolizeh",
+    "description": "Your year in notes: a colourful, shareable year-in-review of your vault with exact stats, links to your notes and a comparison with last year. Works fully offline, no AI. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jolizeh/vault-wrapped"
+  },
+  {
     "id": "tab-to-verse",
     "name": "Tab to Verse",
     "author": "trekkateer",
@@ -83510,6 +83510,13 @@
     "repo": "agentoprimus/obsidian-linkwarden-sync"
   },
   {
+    "id": "taskforge",
+    "name": "TaskForge",
+    "author": "Azhar",
+    "description": "Plan your day with Today, Upcoming and board views of the tasks already in your vault. Reads Tasks and TaskNotes formats as they are, with no setup. Works with or without the TaskForge app. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "azhard/taskforge-obsidian"
+  },
+  {
     "id": "agent-workbench",
     "name": "Agent Workbench",
     "author": "MYPoems",
@@ -84166,5 +84173,12 @@
     "author": "Josias Strobel",
     "description": "Structure notes without folders: MOC notes with a children list form a tree in the sidebar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "josiastrobel/moc-tree"
+  },
+  {
+    "id": "foldable-content",
+    "name": "Foldable Content",
+    "author": "Adrian Tobar",
+    "description": "用同一套 details / summary 标签折叠正文与代码块中的长内容，让教程主线始终紧凑易读。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "y-adrian/foldable-content"
   }
 ]
