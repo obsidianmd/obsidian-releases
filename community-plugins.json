@@ -18287,7 +18287,7 @@
     "id": "budget-planner",
     "name": "Budget Planner",
     "author": "Ivan Kalinichenko",
-    "description": "A minimalist budget planning tool. Create, track, and manage budgets using markdown code blocks directly in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Plugin for people who plan a budget in their notes: it turns budget code blocks into editable tables with categories, checkboxes and totals. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kalinichenko88/obsidian-budget-planner-plugin"
   },
   {
@@ -24561,6 +24561,13 @@
     "author": "p1tt1",
     "description": "Toggle Dataview auto-refresh on/off from the status bar or command palette. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "p1tt1/obsidian-dataview-toggle"
+  },
+  {
+    "id": "bragi-canvas",
+    "name": "Bragi Canvas",
+    "author": "nextbound",
+    "description": "Turn Canvas into a node-based AI generation pipeline for images, video, text, and audio. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nextbound/bragi-canvas"
   },
   {
     "id": "flomo-sync",
@@ -77420,6 +77427,13 @@
     "repo": "marxmitx/obsidian-audio-deck"
   },
   {
+    "id": "sunlight",
+    "name": "Sunlight",
+    "author": "Cloudy Wong",
+    "description": "An offline-first workbench that brings tasks, queries, journals, projects, research, and capture into one vault — 14 modular domains, networking off by default. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cloudy-wong/Sunlight"
+  },
+  {
     "id": "tubs-renderer",
     "name": "TUBS Renderer",
     "author": "Rupel",
@@ -78685,6 +78699,13 @@
     "author": "Obsidian TTRPG Community",
     "description": "Turn any template or any plugin's command into a button — in a toolbar at the top of your notes, the right-click menu, or a sidebar panel. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "obsidian-ttrpg-community/shortcut-bar"
+  },
+  {
+    "id": "smart-workspace-desktop",
+    "name": "Smart WorkSpace",
+    "author": "Smart",
+    "description": "Manage to-dos, plans, projects, habits, and focus records in the local library. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "winter-simon/obsidian-smart-workspace"
   },
   {
     "id": "rdkit-structures",
@@ -82387,7 +82408,7 @@
     "name": "CIFER Vault",
     "author": "mickael Canu",
     "description": "Send selected notes and attachments to a CIFER Vault room, or sync a folder of Markdown notes to that room as you write. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "natural-eaglets/obsidian-cifer-vault"
+    "repo": "m1ckal/obsidian-cifer-vault"
   },
   {
     "id": "light-board",
@@ -84105,13 +84126,6 @@
     "repo": "s-titanium-74/obsidian-pcloud-clearsync"
   },
   {
-    "id": "composure-companion",
-    "name": "Composure Companion",
-    "author": "Robert Taylor",
-    "description": "Get the most from the Composure theme. Pick each note's style and width from a menu, style callouts, quotes and images, change every theme setting on one page, and keep Properties tidy. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rztaylor/composure-companion"
-  },
-  {
     "id": "finance-plot",
     "name": "Finance Plot",
     "author": "ani9476",
@@ -84318,7 +84332,7 @@
     "id": "pencil-marks",
     "name": "Pencil Marks",
     "author": "jin",
-    "description": "Highlight and underline Markdown in Reading view with Apple Pencil or a mouse. Add comments and export passages without changing the original note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Write six native highlight colors and colored underlines directly to Markdown in Reading view with Apple Pencil or a mouse. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b613jk-code/pencil-marks"
   },
   {
@@ -84399,6 +84413,20 @@
     "repo": "pijusran/obsidian-archive-panel"
   },
   {
+    "id": "marked-transcript",
+    "name": "Marked Transcript",
+    "author": "Josias Strobel",
+    "description": "Record voice notes, correct the transcript with your own word list and jump from text to audio with time markers. Transcribes online via Mistral, Groq or a custom endpoint. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "josiastrobel/marked-transcript"
+  },
+  {
+    "id": "gemini-turbo-scribe",
+    "name": "Gemini Turbo Scribe",
+    "author": "D. Verhaeghe",
+    "description": "Token- & request-efficient Gemini assistant for your vault with parallel tool calling, batch/diff tools, and smart context compaction. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dadaverver2/gemini-turbo-scribe"
+  },
+  {
     "id": "dateisymbole",
     "name": "Visual File Tree",
     "author": "vince42",
@@ -84425,5 +84453,12 @@
     "author": "pranavshantagiri2",
     "description": "Keeps pasted images out of the file explorer and gives files, folders and images a cleaner look. Also finds unused images. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pranavshantagiri/quiet-explorer"
+  },
+  {
+    "id": "simple-code-file-viewer",
+    "name": "Simple Code File Viewer",
+    "author": "Ioannis Protonotarios",
+    "description": "View and edit code files with syntax highlighting. Choose which file extensions appear in the file explorer, instead of showing them all. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "protonotarios/simple-code-file-viewer"
   }
 ]
