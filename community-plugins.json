@@ -18284,13 +18284,6 @@
     "repo": "dzplnk/obsidian-unread-badge"
   },
   {
-    "id": "budget-planner",
-    "name": "Budget Planner",
-    "author": "Ivan Kalinichenko",
-    "description": "Plugin for people who plan a budget in their notes: it turns budget code blocks into editable tables with categories, checkboxes and totals. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kalinichenko88/obsidian-budget-planner-plugin"
-  },
-  {
     "id": "vault-plus",
     "name": "Vault Plus",
     "author": "jabaho9523",
@@ -60032,13 +60025,6 @@
     "repo": "zhangloveyan/obsidian-to-x"
   },
   {
-    "id": "standard-notes-import",
-    "name": "Standard Notes Import",
-    "author": "Michael",
-    "description": "Import decrypted Standard Notes backups with tags and dates. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/standard-notes-import"
-  },
-  {
     "id": "embedded-text-finder",
     "name": "Embedded Text Finder",
     "author": "Michael",
@@ -60051,13 +60037,6 @@
     "author": "Michael",
     "description": "Convert outline exports into ordered Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theluckystrike/opml-note-import"
-  },
-  {
-    "id": "bases-transpose-table",
-    "name": "Bases Transpose Table",
-    "author": "Michael",
-    "description": "Show the notes of a base in a rotated table view, with note names across the top and properties down the left. Compare notes in columns, and edit simple properties in rows. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-transpose-table"
   },
   {
     "id": "export-folder-to-zip",
@@ -67329,7 +67308,7 @@
     "id": "doable",
     "name": "Doable",
     "author": "Elliott Park",
-    "description": "A calm agenda for the tasks already in your notes. Add tasks in plain words, see dates as readable chips, and keep the Tasks plugin format. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "One simple to-do list for the tasks already in your notes: overdue, today, upcoming. No queries, no boards, no setup. Reads and writes the Tasks format, repeats included. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "elliott-json-park/obsidian-doable"
   },
   {
@@ -82034,10 +82013,10 @@
   },
   {
     "id": "open-with-slidev",
-    "name": "Open with Slidev",
+    "name": "Hossam Open with Slidev for Ops",
     "author": "이광호",
     "description": "Preview a note as Slidev slides next to the editor and export it to HTML, PDF and Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "leekh4232/open-with-slidev-obsidian"
+    "repo": "leekh4232/hossam-open-with-slidev-for-ops"
   },
   {
     "id": "hex-tiles-for-atlas",
@@ -82059,13 +82038,6 @@
     "author": "vicmosin",
     "description": "Two-way sync between your Obsidian vault and a Dropbox folder, built for iPhone and iPad. Free and open source. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vicmosin/obsidian-synced-up"
-  },
-  {
-    "id": "kasten",
-    "name": "Kasten",
-    "author": "Rémy Cassagne",
-    "description": "Open a desk over your vault, in the style of an old library card catalogue: today's daily note, orphans to file, notes created each month, recent and most cited notes, and shelves of your own. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "remyshift/kasten-obsidian"
   },
   {
     "id": "concentric-graph",
@@ -84126,6 +84098,13 @@
     "repo": "s-titanium-74/obsidian-pcloud-clearsync"
   },
   {
+    "id": "composure-companion",
+    "name": "Composure Companion",
+    "author": "Robert Taylor",
+    "description": "Get the most from the Composure theme. Pick each note's style and width from a menu, style callouts, quotes and images, change every theme setting on one page, and keep Properties tidy. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rztaylor/composure-companion"
+  },
+  {
     "id": "finance-plot",
     "name": "Finance Plot",
     "author": "ani9476",
@@ -84460,5 +84439,47 @@
     "author": "Ioannis Protonotarios",
     "description": "View and edit code files with syntax highlighting. Choose which file extensions appear in the file explorer, instead of showing them all. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "protonotarios/simple-code-file-viewer"
+  },
+  {
+    "id": "mantra-svara",
+    "name": "Mantra Svara",
+    "author": "Oleksandr Popov",
+    "description": "Format selected verses as multiline Mantra Svara blocks with adjustable font size, stacked svaras, note numbers and overlines. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "popovoleksandr/obsidian-mantra-svara-plugin"
+  },
+  {
+    "id": "iiif-plus",
+    "name": "IIIF++",
+    "author": "maribakulj",
+    "description": "Import IIIF manifests from libraries, museums and archives as notes, cut out image regions, and keep every detail citable. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "maribakulj/obsidian-iiif"
+  },
+  {
+    "id": "pomodoro-focus",
+    "name": "Pomodoro Focus",
+    "author": "yasin azizi",
+    "description": "A polished Pomodoro timer with a circular progress ring, focus and break modes, daily stats and a live status bar countdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yasinaziziclud-rgb/pomodoro-en"
+  },
+  {
+    "id": "link-brain-actions",
+    "name": "Link Brain Actions",
+    "author": "cybermist123",
+    "description": "Archive Xiaohongshu favorites, browse saved posts, search locally, and optionally ask AI questions with source links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cybermist123/link-brain"
+  },
+  {
+    "id": "aiql",
+    "name": "AiQL",
+    "author": "AiQL",
+    "description": "Sends your notes to AiQL as you write, so you can ask questions across them. Types, properties, tags and links are understood as you wrote them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aiql-io/aiql-obsidian"
+  },
+  {
+    "id": "lyt-linear-calendar",
+    "name": "LYT Linear Calendar",
+    "author": "Linking Your Thinking",
+    "description": "See your whole year as a linear calendar, built from your plans and reflections as Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nickmilo/lyt-linear-calendar"
   }
 ]
