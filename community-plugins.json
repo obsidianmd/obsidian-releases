@@ -51682,7 +51682,7 @@
   },
   {
     "id": "yue-douyin-knowledge",
-    "name": "Yue Douyin Knowledge",
+    "name": "Source Scout",
     "author": "孤月",
     "description": "Import Douyin captions, searches, and related content into a local Markdown knowledge base. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "yuegu7800/yue-douyin-knowledge"
@@ -58296,6 +58296,13 @@
     "repo": "tunahanaltintop/xwiki-publisher"
   },
   {
+    "id": "dot-kanban",
+    "name": "dot-kanban",
+    "author": "deepika",
+    "description": "Kanban board of the vault's tasks, one column per checkbox status, configured by dot-kanban code blocks. Works with the Tasks plugin's formats. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "deepika-public/dot-kanban"
+  },
+  {
     "id": "code-emphasis",
     "name": "Code Emphasis",
     "author": "elfmedy",
@@ -59813,13 +59820,6 @@
     "author": "TenW",
     "description": "Connect Eagle assets with Obsidian notes and canvases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ten-w/OE-Link"
-  },
-  {
-    "id": "knowledge-topography",
-    "name": "Knowledge Topography",
-    "author": "joffoo",
-    "description": "Interactive semantic topographic contour map for your Obsidian vault. Explore note density, clusters, and peaks as a living landscape. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "joffoo/obsidian-knowledge-topography"
   },
   {
     "id": "atmos",
@@ -84367,7 +84367,35 @@
     "id": "jxgai-image-creator",
     "name": "JXG GPT Image Creator",
     "author": "JxgAI",
-    "description": "A GPT Image generation and editing tool: supports custom API relays, generates and edits images from the sidebar, command palette, or selected text in a note, and automatically saves them to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A GPT Image generation and editing tool: supports custom API relays, generates and edits images from the sidebar, command palette, or selected text in a note, and saves them to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dazhizn/jxgai-image-creator"
+  },
+  {
+    "id": "novdora",
+    "name": "Novdora",
+    "author": "owen",
+    "description": "Search your Novdora links, insert them into notes, and save URLs to Novdora. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "owengithub1/novdora-obsidian"
+  },
+  {
+    "id": "five-state-checkboxes",
+    "name": "Five-state checkboxes",
+    "author": "Tae Kim",
+    "description": "Cycle task checkboxes through open, done, pending, blocked and cancelled, each with its own icon and text style. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "rlaxogus/five-state-checkboxes"
+  },
+  {
+    "id": "archive-panel",
+    "name": "Archive Panel",
+    "author": "ran0ns",
+    "description": "Archive notes and folders out of the file explorer and browse them in their own sidebar panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pijusran/obsidian-archive-panel"
+  },
+  {
+    "id": "file-colours",
+    "name": "File Colours",
+    "author": "Dev",
+    "description": "Give files and folders a colour dot in the file explorer and tabs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hackrlife/file-colours"
   }
 ]
