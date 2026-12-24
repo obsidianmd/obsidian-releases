@@ -9166,7 +9166,7 @@
     "id": "contextual-note-templating",
     "name": "Contextual note templating",
     "author": "balibaloo",
-    "description": "Prompts for values and templates to create notes.",
+    "description": "Frontmatter Recipes to make notes with templates and value inputs.",
     "repo": "balibaloo/obsidian-contextual-note-templating"
   },
   {
@@ -22566,6 +22566,13 @@
     "author": "fdirham",
     "description": "Timer and word count plugin for writing sessions. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fdirham/fbd-obsidian-writing-timer"
+  },
+  {
+    "id": "vaultquery",
+    "name": "VaultQuery",
+    "author": "bobstanton",
+    "description": "Query and edit notes, properties, tasks, tables, CSV and JSON files, and SQLite databases using SQL. Display results as tables, charts, calendars, or Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobstanton/vaultquery"
   },
   {
     "id": "lock-cards",
@@ -62370,6 +62377,13 @@
     "repo": "kbmjj123/json-toolbox"
   },
   {
+    "id": "agent-deck",
+    "name": "Agent Deck",
+    "author": "马自立",
+    "description": "Track Claude Code, Codex, Antigravity, and dozens of agents from Obsidian; delegate with a command; keep agent status in the macOS menu bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matsurimw/obsidian-agent-deck"
+  },
+  {
     "id": "pdf-report-exporter",
     "name": "Report Exporter",
     "author": "Maxence HAEGMAN",
@@ -75812,9 +75826,9 @@
   {
     "id": "postly-publisher",
     "name": "Postly",
-    "author": "JiRen",
+    "author": "turlamai-labs",
     "description": "Publish selected notes and images to a GitHub repository for your Postly blog. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "turlamai/obsidian-postly"
+    "repo": "turlamai-labs/obsidian-postly"
   },
   {
     "id": "ecu-gitgraph",
@@ -84462,6 +84476,13 @@
     "repo": "rancangnalar/litmus"
   },
   {
+    "id": "multi-ai-sidebar",
+    "name": "Astronote",
+    "author": "Haota Chou",
+    "description": "Use local AI agents, model APIs, or Ollama in Obsidian. Resume CLI sessions, search your vault, review edits, and turn conversations into notes with source links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "haota-chou/astronote"
+  },
+  {
     "id": "frontyp",
     "name": "FronTyp",
     "author": "abismalmx",
@@ -84502,13 +84523,6 @@
     "author": "Ce",
     "description": "A simple plugin to track how character changes during a story. Keep several versions in one note and jump between them whenever you want! - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "meimnot-0314/character-tracker"
-  },
-  {
-    "id": "photo-gallery",
-    "name": "Photo Gallery",
-    "author": "Alfonso Muñoz",
-    "description": "Browse a folder as a photo gallery, with adjustable thumbnails, search, grouping, and a fullscreen viewer. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "alfonsom/photo-gallery"
   },
   {
     "id": "wiki-export",
@@ -84863,8 +84877,8 @@
   {
     "id": "vaultmind-local-search",
     "name": "VaultMind Local Search",
-    "author": "Daniil",
-    "description": "Search Markdown notes by meaning with an on-device multilingual model. - This plugin has not been manually reviewed by Obsidian staff.",
+    "author": "wersennyy",
+    "description": "Search notes by meaning with a local multilingual model. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wersennyy/vaultmind"
   },
   {
@@ -84917,6 +84931,13 @@
     "repo": "jjean2006/obsidian-shotgun"
   },
   {
+    "id": "encrypted-github-backup",
+    "name": "Encrypted GitHub Backup",
+    "author": "alexboden",
+    "description": "Encrypt your vault locally and push snapshots directly to GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alexboden/obsidian-encrypted-github-backup"
+  },
+  {
     "id": "baro",
     "name": "BARO",
     "author": "jun-ov",
@@ -84936,5 +84957,26 @@
     "author": "Juan Navarro",
     "description": "Explore your notes as a 3D graph where each top-level folder is a project with its own space and color legend. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "navarrojuan212/project-spheres"
+  },
+  {
+    "id": "zinn-publish",
+    "name": "Zinn Publish",
+    "author": "Zinn Digital",
+    "description": "Publish a note as its own website on Zinn Digital, images included, with a live link in seconds. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zinn-digital/zinn-publish-obsidian"
+  },
+  {
+    "id": "right-notes",
+    "name": "Right Notes",
+    "author": "semiquant",
+    "description": "Click anywhere, press one key, and type a note that sits in a column on the right, level with that spot. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "semiquant/obsidian-right-notes"
+  },
+  {
+    "id": "right-column",
+    "name": "Right Column",
+    "author": "semiquant",
+    "description": "Give any page a narrow second column on the right that scrolls with the page. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "semiquant/obsidian-right-column"
   }
 ]
