@@ -19103,13 +19103,6 @@
     "repo": "addozhang/obsidian-mermaid-exporter"
   },
   {
-    "id": "graph-edge-notes",
-    "name": "Graph Edge Notes",
-    "author": "li-zane",
-    "description": "Display and edit short relationship labels on graph edges. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "li-zane/obsidian-graph-edge-notes"
-  },
-  {
     "id": "copy-all",
     "name": "Copy All",
     "author": "eliasfloreteng",
@@ -36662,7 +36655,7 @@
     "id": "obsyncian",
     "name": "Syncian",
     "author": "Almas Abulkhairov",
-    "description": "Sync and back up your vault across devices with end-to-end encryption. Requires a paid Obsyncian plan. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "End-to-end encrypted vault sync for desktop and mobile, with nothing to host. Files up to 25, 100 or 250 MB by plan. Requires a paid Obsyncian plan, by card or crypto. First day free. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aabulkhairov/obsyncian"
   },
   {
@@ -54348,6 +54341,13 @@
     "repo": "littlexiaocai/just-type"
   },
   {
+    "id": "better-md-diff",
+    "name": "Better MD Diff",
+    "author": "kamacheng",
+    "description": "Compare Markdown with Git HEAD using paired diffs, synchronized navigation, and confirmed per-hunk restoration. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kamacheng/better-md-diff"
+  },
+  {
     "id": "longshot-pdf",
     "name": "Longshot PDF",
     "author": "midokarin",
@@ -60954,27 +60954,6 @@
     "author": "Juan Carlos Esguerra",
     "description": "Browse, organize and edit flashcards written as list items in your notes, grouped by the concepts they link to, with a concept map and one-way Anki sync. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jcesguerram/flashcard-bank"
-  },
-  {
-    "id": "tbx-term-import",
-    "name": "TBX Term Import",
-    "author": "Michael",
-    "description": "Import local term records with language labels into a glossary table. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/tbx-term-import"
-  },
-  {
-    "id": "bases-checkbox-router",
-    "name": "Bases Checkbox Router",
-    "author": "Michael",
-    "description": "Edit a checkbox property of each note in one Bases column. Each toggle goes to the first Boolean property in your key list that the note has. The column shows its source key. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/bases-checkbox-router"
-  },
-  {
-    "id": "pdf-quote-join",
-    "name": "PDF Quote Join",
-    "author": "Michael",
-    "description": "Join two saved PDF quote callouts in a note and keep both source links. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/pdf-quote-join"
   },
   {
     "id": "property-hag",
@@ -70033,13 +70012,6 @@
     "author": "thefellow",
     "description": "Syntax highlighting for Cedar policy language and Cedar schema code blocks - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thefellow/obsidian-cedar"
-  },
-  {
-    "id": "fifth-edition-vault",
-    "name": "Fifth Edition Vault",
-    "author": "gabrielegarulli",
-    "description": "SRD catalogs and characters compatible with Atlas VTT. Community extension; not made, endorsed or supported by Atlas VTT or Atlas Online. Issues: github.com/gabrielegarulli/fifth-edition-vault/issues - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gabrielegarulli/fifth-edition-vault"
   },
   {
     "id": "typefeel",
@@ -84770,6 +84742,13 @@
     "repo": "mister-iskan/voxtream_tts_obsidian"
   },
   {
+    "id": "lumin-review",
+    "name": "Lumin Review",
+    "author": "nhantct-lumin",
+    "description": "Send a note as a PDF to anyone for feedback in Lumin. Their comments come back into your vault as a new note, grouped under the sections they are about. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nhantct-lumin/obsidian-lumin-review"
+  },
+  {
     "id": "butler",
     "name": "Butler",
     "author": "pranavshantagiri2",
@@ -84796,5 +84775,26 @@
     "author": "strannii-ya",
     "description": "Turn Canvas into a pixel art detective board with paper notes, pinned photos, red threads, and a hanging lamp. Choose a theme for each canvas. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "strannii-ya/noir-board"
+  },
+  {
+    "id": "metaforge-properties",
+    "name": "MetaForge - Frontmatter Linter and Migrator",
+    "author": "Ohtoson",
+    "description": "Lint YAML frontmatter against schemas, sort keys, clean empty properties, unify dates, normalize tags and aliases, and bulk-migrate vault notes with rollback snapshots. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gaiceson/metaforge-obsidian"
+  },
+  {
+    "id": "sticky-board",
+    "name": "Sticky Board",
+    "author": "yunn",
+    "description": "Share a sticky-note project board with a teammate: columns by type, dependency ordering, comments, images, and who is viewing which card. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yunn0123/obsidian-board"
+  },
+  {
+    "id": "tasknotes-gantt-planner",
+    "name": "TaskNotes Gantt Planner",
+    "author": "Alin AM Morosanu",
+    "description": "Gantt chart, critical path and resource planning for TaskNotes projects. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alin-morosanu/tasknotes-gantt"
   }
 ]
