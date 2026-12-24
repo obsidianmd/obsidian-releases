@@ -11977,6 +11977,13 @@
     "repo": "watsonbox/obsidian-strava-sync"
   },
   {
+    "id": "another-simple-todoist-sync",
+    "name": "Another Simple Todoist Sync",
+    "author": "eudennis",
+    "description": "Simple plugin to sync with Todoist. Fork from Ultimate Todoist Sync plugin.",
+    "repo": "eudennis/ultimate-todoist-sync-for-obsidian-experiment"
+  },
+  {
     "id": "translate-inline",
     "name": "Translate Inline",
     "author": "kon-foo",
@@ -53487,13 +53494,6 @@
     "repo": "tiga89/syncvault"
   },
   {
-    "id": "keep-writing",
-    "name": "keep-writing",
-    "author": "suffername",
-    "description": "Asks you one question a day, inside your own notes. You answer in your words and get asked a followup question. Later it builds new questions out of writing you already did. You keep writing. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "micahchoo/keep-writing"
-  },
-  {
     "id": "darkroom",
     "name": "Darkroom",
     "author": "Consonance Trad",
@@ -81728,7 +81728,7 @@
     "id": "html-wysiwyg-editor",
     "name": "HTML WYSIWYG Editor",
     "author": "duanxin",
-    "description": "View and WYSIWYG-edit standalone HTML files while preserving original CSS, layout, relative assets, and internal vault links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "View and WYSIWYG-edit standalone HTML files with CSS, relative assets, and vault links preserved. HTML 所见即所得编辑器：保留原样式与图片直接阅读、高亮和编辑网页报告. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "duanxin926/obsidian-html-wysiwyg-editor"
   },
   {
@@ -84164,7 +84164,7 @@
     "id": "foldable-content",
     "name": "Foldable Content",
     "author": "Adrian Tobar",
-    "description": "用同一套 details / summary 标签折叠正文与代码块中的长内容，让教程主线始终紧凑易读。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Fold long prose and code excerpts into expandable details sections without turning a whole code block into a fold. Includes editor completion, in-place editing, and keyboard shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "y-adrian/foldable-content"
   },
   {
@@ -84504,6 +84504,13 @@
     "repo": "yasinaziziclud-rgb/pomodoro-en"
   },
   {
+    "id": "better-kanban",
+    "name": "Better Kanban",
+    "author": "InVerse",
+    "description": "Organize Markdown cards, track nested tasks, and compare progress across lists with custom checkbox states. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sliverwind-ginnokaze/obsidian-kanban"
+  },
+  {
     "id": "link-brain-actions",
     "name": "Link Brain Actions",
     "author": "cybermist123",
@@ -84691,5 +84698,33 @@
     "author": "necromanceren",
     "description": "A slim rail of tick marks on the left edge of the editor: one tick per H1-H3 heading. Hover a tick for a preview of the section, click it to jump straight to the heading. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "necromanceren/heading-ticks"
+  },
+  {
+    "id": "cheatsheet-export",
+    "name": "Cheat Sheet Export",
+    "author": "braveguyisme",
+    "description": "Export notes as a multi-column A4/A5 cheat-sheet PDF with adjustable themes, heading highlights, font size, line height, margins, TOC, and batch export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "braveguyisme/obsidian-cheatsheet-export"
+  },
+  {
+    "id": "graph-node-weight",
+    "name": "Graph Node Weight",
+    "author": "su592",
+    "description": "Colors graph nodes (white, blue, purple, pink, red) by inbound backlinks and manual 1-5 weight markers in notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "su7964/graph-node-weight"
+  },
+  {
+    "id": "litbar",
+    "name": "Litbar",
+    "author": "Bakk Norbert",
+    "description": "A modern, responsive formatting toolbar that follows the Markdown at your cursor. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "norbertbakk/litbar"
+  },
+  {
+    "id": "life-crumbs",
+    "name": "Life Crumbs",
+    "author": "zoanun",
+    "description": "Jot down moments of your day, let AI add moods, tags and pictures, and see it all on a homepage. Chinese interface. 随手记下生活碎片，AI 自动补心情、标签和配图，汇成一个好看的首页。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zoanun/life-crumbs"
   }
 ]
