@@ -8225,13 +8225,6 @@
     "repo": "adiron/obsidian-strip-internal-links"
   },
   {
-    "id": "imdb-sync",
-    "name": "IMDb",
-    "author": "aaachen",
-    "description": "Sync your IMDb list.",
-    "repo": "aaachen/IMDb-Obsidian"
-  },
-  {
     "id": "coco-askai",
     "name": "CoCo AskAI",
     "author": "yamfeel",
@@ -38577,13 +38570,6 @@
     "repo": "dyllonwright/Obsidian-Daily-Note-Lookback-Plugin"
   },
   {
-    "id": "slop-chop",
-    "name": "slop-chop",
-    "author": "dcadolph",
-    "description": "Chop AI slop from your notes. The rules engine runs locally in the app; your text never leaves the vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dcadolph/slop-chop-obsidian"
-  },
-  {
     "id": "workbuddian",
     "name": "Workbuddian",
     "author": "jiang198012",
@@ -66893,10 +66879,10 @@
   },
   {
     "id": "vault-agents",
-    "name": "Vault Agents",
+    "name": "Conduit",
     "author": "Giulio Mapelli",
     "description": "Multi-agent AI orchestrator: connect local CLI agents (Antigravity, OpenCode, Hermes, Pi) directly to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "godjeam/vault-agents"
+    "repo": "godjeam/conduit"
   },
   {
     "id": "mathjax-complete",
@@ -69818,13 +69804,6 @@
     "repo": "yaloalo/obsidian_relationship_radar"
   },
   {
-    "id": "vellum",
-    "name": "Vellum",
-    "author": "Zaviel",
-    "description": "Lay out app screens on real device frames, in your vault. Each screen is a small JSON file your coding agent reads, edits and builds from; its changes wait for your review. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zelvet-velvet/vellum"
-  },
-  {
     "id": "artoo-veetoo",
     "name": "R2V2",
     "author": "Daiki Yoshimitsu",
@@ -70887,13 +70866,6 @@
     "author": "jackiechan24",
     "description": "Independent Obsidian studio for Xiaohongshu cover/detail PNGs with multiple templates, local images, draggable custom modules, and high-resolution export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jackiechan24/xhs_card_studio"
-  },
-  {
-    "id": "deepseek-vault-agent",
-    "name": "DeepSeek Vault Agent",
-    "author": "任阿福",
-    "description": "Speak or type — DeepSeek plans, searches the web, reads links, and writes notes or folders in your vault. Bring your own key; runs on iPhone. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "raf-159357/deepseek-vault-agent"
   },
   {
     "id": "recurrent-dates",
@@ -84912,7 +84884,7 @@
   {
     "id": "eisenhower-folder-matrix",
     "name": "Eisenhower Folder Matrix",
-    "author": "Jef Cooper",
+    "author": "San4ezz28",
     "description": "Interactive 2x2 Eisenhower matrices in portable Markdown notes. Folder and file task sources without tags. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "san4ezz28/obsidian-eisenhower-folder-matrix"
   },
@@ -84931,10 +84903,38 @@
     "repo": "bzucker4/obsidian-task-syntax-checker"
   },
   {
+    "id": "postmark",
+    "name": "Postmark",
+    "author": "kaveeshagim",
+    "description": "Seal a note with wax until a date. On the day it arrives, and you break the seal to read it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kaveeshagimw/postmark"
+  },
+  {
     "id": "shotgun",
     "name": "Shotgun",
     "author": "Jacob Jean",
     "description": "Ride shotgun through research, studies, and creation with local AI (Ollama, llama.cpp) and Google Gemini, scoped vault tools, and inline edit review. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jjean2006/obsidian-shotgun"
+  },
+  {
+    "id": "baro",
+    "name": "BARO",
+    "author": "jun-ov",
+    "description": "A minimal focus timer. Focus on your own, or against a friend. Needs an account, free during beta. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jun-ov/BARO"
+  },
+  {
+    "id": "wanderers-map",
+    "name": "Wanderers Map",
+    "author": "kaveeshagim",
+    "description": "A parchment map of your vault, with ink footsteps that follow you from note to note. Speak the opening words to reveal it. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kaveeshagimw/wanderers-map-plugin"
+  },
+  {
+    "id": "project-spheres",
+    "name": "Project Spheres",
+    "author": "Juan Navarro",
+    "description": "Explore your notes as a 3D graph where each top-level folder is a project with its own space and color legend. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "navarrojuan212/project-spheres"
   }
 ]
