@@ -26603,7 +26603,7 @@
     "id": "iso-me-maps",
     "name": "Whereday Maps",
     "author": "codybontecou",
-    "description": "Render Leaflet maps inline from iso.me exports. Supports JSON, CSV, Markdown, OwnTracks, Overland, and GPX formats with stats and duration-encoded markers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Map your visits, routes and days from Whereday location exports inside your notes. Also reads GPX, OwnTracks and Overland files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "codybontecou/whereday-maps"
   },
   {
@@ -60039,20 +60039,6 @@
     "repo": "zhangloveyan/obsidian-to-x"
   },
   {
-    "id": "embedded-text-finder",
-    "name": "Embedded Text Finder",
-    "author": "Michael",
-    "description": "Find containing notes by text in their Markdown embeds. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/embedded-text-finder"
-  },
-  {
-    "id": "opml-note-import",
-    "name": "OPML Note Import",
-    "author": "Michael",
-    "description": "Convert outline exports into ordered Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/opml-note-import"
-  },
-  {
     "id": "export-folder-to-zip",
     "name": "Export Folder to ZIP",
     "author": "Radix",
@@ -82306,6 +82292,13 @@
     "repo": "larryxu001/post-publish"
   },
   {
+    "id": "shiori",
+    "name": "Shiori",
+    "author": "kudo masaya",
+    "description": "Track which notes are unread, in progress, or read by placing a bookmark in the Markdown body. Made for vaults where notes are generated or appended by AI pipelines. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "baseball9781-sudo/obsidian-shiori"
+  },
+  {
     "id": "icon-atlas",
     "name": "Icon Atlas",
     "author": "Denis Kudinov",
@@ -84609,6 +84602,13 @@
     "repo": "lmillerl/obsidian-cult-canvas-plus"
   },
   {
+    "id": "gamedev-schemes",
+    "name": "GameDev Schemes",
+    "author": "Mil_leR",
+    "description": "Visual gamedev editors for dialogues, quest/flag graphs, finite state machines, and metric level-design maps with playtest, AI Markdown spec copy, and Godot 4.8 export. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lmillerl/obsidian-gamedev-schemes"
+  },
+  {
     "id": "larprary",
     "name": "Larprary",
     "author": "echo4eva",
@@ -84880,5 +84880,12 @@
     "author": "朱騏 (Chi Chu)",
     "description": "View private Google Drive photos in your notes without saving image attachments to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vizance/google-drive-image-viewer"
+  },
+  {
+    "id": "chinese-super-studio",
+    "name": "Chinese Super Studio",
+    "author": "AlistairZhang",
+    "description": "All-in-one toolkit for Chinese writing, with a persistent Feishu-style outline and right-click Chinese date/time insertion. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alistairzhang/chinese-super-studio"
   }
 ]
