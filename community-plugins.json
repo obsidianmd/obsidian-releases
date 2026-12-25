@@ -30137,8 +30137,8 @@
   {
     "id": "sage",
     "name": "Sage",
-    "author": "networkgestalt",
-    "description": "Generate linked concept notes from selected text in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "author": "nicholasjroy",
+    "description": "Generate linked concept notes from selected text using the Anthropic API. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nicholasjroy/obsidian-sage"
   },
   {
@@ -64339,7 +64339,7 @@
   {
     "id": "stellar-graph",
     "name": "Stellar Graph 3D",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "Explore your notes as a glowing 3D galaxy: comets along links, time travel, spiral mode, routes, constellations and more. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/stellar-graph-3d"
   },
@@ -65543,7 +65543,7 @@
   {
     "id": "dsgvo-guard",
     "name": "DSGVO Guard",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "Find personal data such as IBANs, tax IDs and API keys in your vault, redact it with a single undo, and block risky Git commits. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/dsgvo-guard"
   },
@@ -83680,7 +83680,7 @@
   {
     "id": "argus-graph",
     "name": "Argus Graph",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "A focus graph shaped like an eye: the active note is the pupil, its links and backlinks glow as fibres with light flowing in link direction. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/argus-graph"
   },
@@ -84065,7 +84065,7 @@
   {
     "id": "blendwerk",
     "name": "Blendwerk",
-    "author": "thor040175",
+    "author": "noekk-werft",
     "description": "Manage parts, assemblies, parts lists and drawings of Blender projects, with a structure tree, 3D views and revision comparison. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "thor040175/blendwerk"
   },
@@ -85179,14 +85179,14 @@
     "id": "fieldmerge",
     "name": "Fieldmerge",
     "author": "Paperwork Tools",
-    "description": "Fill your own Word (.docx) templates with note properties. Markers like {client} become the values, and a new Word file is saved in your vault. Filling one note at a time is free. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Fill your own Word (.docx) templates from note properties: invoice, contract, letter or certificate. Free one note at a time. Paid mail merge covers a folder or base. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ahulax/fieldmerge"
   },
   {
     "id": "paper-sets",
     "name": "Paper Sets",
     "author": "Paperwork Tools",
-    "description": "Turn test questions written in a note into Word papers and answer keys. One student paper and its key are free. A license unlocks shuffled versions A to F. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn exam, test or quiz questions in a note into a printable Word (.docx) paper or worksheet with an answer key. One paper and its key are free. A license unlocks shuffled versions A to F. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ahulax/paper-sets"
   },
   {
@@ -85195,6 +85195,13 @@
     "author": "Sapphire",
     "description": "Put refractive glass with its own wallpaper behind the notes you pick, and shape the look of the rest of the workspace. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sapphirealpha/glasspane"
+  },
+  {
+    "id": "yap-voice-dictation",
+    "name": "Yap",
+    "author": "Founden",
+    "description": "Local on-device voice dictation and vault audio transcription with custom words and note-title spelling. No API key or cloud upload. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "founden-bot/yap-obsidian"
   },
   {
     "id": "prisme",
@@ -85209,5 +85216,19 @@
     "author": "Founden",
     "description": "Expand /keyword text snippets in your notes and optionally sync one library across desktop, browser, and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "founden-bot/slashtype-obsidian"
+  },
+  {
+    "id": "soc-desk",
+    "name": "SOC Desk",
+    "author": "Mohammed Farhan Aslam",
+    "description": "Case board, shift handover, indicator lookup, threat intel and phishing analysis for daily SOC work. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "m0farhan/SOC-Desk"
+  },
+  {
+    "id": "folderful",
+    "name": "Folderful",
+    "author": "Yona",
+    "description": "Color folders and nested branches in the file explorer. Choose from 20 styles or match icon colors from Iconic. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "whoisyonaa/folderful"
   }
 ]
