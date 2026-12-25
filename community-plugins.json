@@ -53928,6 +53928,13 @@
     "repo": "lalogeorgi/OneNote2Obsidian"
   },
   {
+    "id": "image-annotation",
+    "name": "Image Annotation",
+    "author": "suffername",
+    "description": "Mark image regions, add captions, and attach them to notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "micahchoo/image-annotation"
+  },
+  {
     "id": "refined-layout",
     "name": "Refined Layout",
     "author": "floratina",
@@ -62820,9 +62827,9 @@
   {
     "id": "org-reader",
     "name": "Org Reader",
-    "author": "esenonfossiio",
+    "author": "comichao",
     "description": "Read Org files in a clean rendered view: headings, TODO keywords, tags, lists, tables, code blocks and links, with a switch to edit the source. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "esenonfossiio/obsidian-org-reader"
+    "repo": "comichao/obsidian-org-reader"
   },
   {
     "id": "task-search",
@@ -77910,13 +77917,6 @@
     "repo": "delemin-dk/obsidian-delemin"
   },
   {
-    "id": "voice-type",
-    "name": "Avak",
-    "author": "singhaf9270",
-    "description": "Avak is an offline speech-to-text plugin with live dictation, audio-file transcription, meeting recording, and direct Markdown note saving. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "singhaf9270/Obsidian--Avak"
-  },
-  {
     "id": "inline-kanban",
     "name": "Inline Kanban",
     "author": "Zhan Ye",
@@ -83168,10 +83168,10 @@
   },
   {
     "id": "snapvault-backup",
-    "name": "SnapVault",
+    "name": "SnapVault Backup",
     "author": "TangYu",
     "description": "A scheduled backup plugin for your Obsidian vault. It supports full backup and incremental backup with customizable backup rules. Support NAT/OSS/LOCATION - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "staycurrent/snapvault"
+    "repo": "staycurrent/snapvault-backup"
   },
   {
     "id": "canvas-markdown-roundtrip",
@@ -85090,5 +85090,19 @@
     "author": "Jie Tang",
     "description": "Schedule tasks on a colorful annual calendar, set monthly goals, and log daily progress in two local Markdown notes. Interface in Simplified Chinese. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tang-jay/plan-year-month-day"
+  },
+  {
+    "id": "yys-sync",
+    "name": "YYS Sync",
+    "author": "yuyaoshen",
+    "description": "多设备同步笔记与云端快照，支持端到端加密、版本历史、智能冲突合并与冲突副本。Sync notes across Windows, macOS, iOS, and Android with optional end-to-end encryption (E2EE), version history, smart conflict merging, and conflict copies. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yys806/shen-sync"
+  },
+  {
+    "id": "panbridge",
+    "name": "PanBridge for Baidu Netdisk",
+    "author": "lambient",
+    "description": "Sync notes and attachments with your own Baidu Netdisk app. Resolve conflicts across devices and recover deleted files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "averwyn/obsidian-panbridge"
   }
 ]
