@@ -1176,13 +1176,6 @@
     "repo": "oen/liquid-template"
   },
   {
-    "id": "metaedit",
-    "name": "MetaEdit",
-    "author": "chhoumann",
-    "description": "Manage your metadata.",
-    "repo": "chhoumann/MetaEdit"
-  },
-  {
     "id": "obsidian-static-file-server",
     "name": "Static File Server",
     "author": "elias-sundqvist",
@@ -63119,13 +63112,6 @@
     "repo": "zarnuq/HTMLWorks"
   },
   {
-    "id": "sports",
-    "name": "Sports",
-    "author": "Trainvent",
-    "description": "Synchronize your training from spreadsheets and turn it into calendars, workout logs, and goal notes, with optional Garmin Connect support. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "trainvent/obsidian-sports-plugin-releases"
-  },
-  {
     "id": "theme-view-studio",
     "name": "Theme View Studio",
     "author": "rosswang",
@@ -83470,7 +83456,7 @@
   {
     "id": "epub-reader",
     "name": "EPUB File Reader",
-    "author": "Juan Adolfo Bustillos Alatorre",
+    "author": "juadolfob",
     "description": "Read EPUB books in Obsidian on desktop and mobile, shown the way the book is made, with your reading place saved in the vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "juadolfob/obsidian-epub-reader"
   },
@@ -84798,6 +84784,13 @@
     "repo": "lovedebug/Obsidian-Jian"
   },
   {
+    "id": "vaultmind-local-search",
+    "name": "VaultMind Local Search",
+    "author": "wersennyy",
+    "description": "Search notes by meaning with a local multilingual model. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wersennyy/vaultmind"
+  },
+  {
     "id": "seasonal-notes",
     "name": "Seasonal Notes",
     "author": "LaRosa Johnson",
@@ -85148,6 +85141,13 @@
     "repo": "misterg3079/vault-home"
   },
   {
+    "id": "korean-book-search-yes-twenty-four",
+    "name": "Korean Book Search YES24",
+    "author": "shin-young-in",
+    "description": "Search YES24 for the book in a note's title, pick the edition from the results, and fill the note's frontmatter with its details. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "younginshin115/korean-book-search-yes24"
+  },
+  {
     "id": "ai-context-markdown-bundle",
     "name": "AI Context and Markdown Bundle Exporter",
     "author": "Yuktix Labs",
@@ -85237,5 +85237,26 @@
     "author": "edgeshift",
     "description": "Show today's tasks together with the one-year goal they lead to. Japanese interface. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kuma8088/obsidian-polaris-planner"
+  },
+  {
+    "id": "places-maptoolkit",
+    "name": "Places - Maptoolkit",
+    "author": "bobstanton",
+    "description": "Use Maptoolkit vector maps in Places. Add an API key for search, elevation, routing and track matching. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobstanton/places-maptoolkit"
+  },
+  {
+    "id": "places-overture",
+    "name": "Places - Overture Maps",
+    "author": "bobstanton",
+    "description": "Search Overture Maps by name or coordinates and query local place data with VaultQuery. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobstanton/places-overture"
+  },
+  {
+    "id": "shelf-sync",
+    "name": "Shelf Sync",
+    "author": "Anej Lah",
+    "description": "Sync films from Letterboxd and books from Goodreads into notes, with covers, ratings and reading status. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "adonnisss/shelf-sync"
   }
 ]
