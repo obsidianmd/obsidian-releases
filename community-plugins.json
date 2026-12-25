@@ -9618,13 +9618,6 @@
     "repo": "ryanhalliday/obsidian-reverse-prompter"
   },
   {
-    "id": "current-folder-notes-pamphlet",
-    "name": "Current Folder Notes",
-    "author": "Pamela",
-    "description": "Shows a list of notes in the current folder, and allows you to filter the titles to include or exclude notes.",
-    "repo": "caffa/Obsidian-Current-Folder-Note-Display-Plugin"
-  },
-  {
     "id": "univer",
     "name": "Univer",
     "author": "dream-num",
@@ -10106,6 +10099,13 @@
     "author": "alincoop",
     "description": "Generate simple ASCII charts.",
     "repo": "alincoop/obsidian-tinychart"
+  },
+  {
+    "id": "note-chain",
+    "name": "Note Chain",
+    "author": "zigholding",
+    "description": "Thoughts as river, notes as chain. Add prev and next notes to a notes, and order files by the chain in File Explorer.",
+    "repo": "zigholding/obsidian-notechain-plugin"
   },
   {
     "id": "s3agle",
@@ -82176,7 +82176,7 @@
     "id": "cipher-sync",
     "name": "Cipher Sync",
     "author": "Denis Kudinov",
-    "description": "Sync your vault across devices in real time through your own server, with end-to-end encryption and access for your AI agents over MCP. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Give your AI agents your vault over MCP, even with your devices off, and sync it across devices in real time: self-hosted, end-to-end encrypted, through your own zero-knowledge server. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/cipher-sync"
   },
   {
@@ -82260,7 +82260,7 @@
     "id": "icon-atlas",
     "name": "Icon Atlas",
     "author": "Denis Kudinov",
-    "description": "Icons for files and folders from a curated collection of over 20,000 icons in twelve packs. Folders and file types get fitting icons automatically. Everything is bundled and works offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Folder icons and file icons from a curated collection of over 20,000 in twelve packs. Fitting icons appear automatically; pick any other yourself or let your AI agent set it. Bundled, works offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/icon-atlas"
   },
   {
@@ -84262,7 +84262,7 @@
     "id": "visual-problem-solving-frameworks",
     "name": "Visual Problem-Solving Frameworks",
     "author": "Takuro Niitsuma",
-    "description": "Turn bullet lists into problem-solving frameworks (issue trees, concept maps with causal loops, fishbones, funnels, concentric circles, cycles and 2×2 matrices) and edit them from either the bullets or the diagram. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn bullet lists into issue trees, concept maps with causal loops, fishbones, funnels, concentric circles, cycles, 2×2 matrices and Venn diagrams, and edit them from the bullets or the diagram. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "otakumesi/obsidian-visual-problem-solving-frameworks"
   },
   {
@@ -84838,6 +84838,13 @@
     "author": "johnnyjack123",
     "description": "Adds semantic matches from the local Emberwick Runtime to the search pane: notes that match the meaning, not only the words. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "johnnyjack123/emberwick-search"
+  },
+  {
+    "id": "page-styles",
+    "name": "Page Styles",
+    "author": "wotmccr",
+    "description": "Give any note or folder its own look: pick a style from the right-click menu, or let an AI agent write one as a plain CSS file. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wotmccr/page-styles"
   },
   {
     "id": "chinese-super-studio",
