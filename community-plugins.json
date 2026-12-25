@@ -46221,6 +46221,13 @@
     "repo": "albertaizic/obsidian-issues"
   },
   {
+    "id": "pokemon-collection",
+    "name": "Pokemon Collection Manager",
+    "author": "erni",
+    "description": "Manage a Pokémon TCG collection inside your vault using the TCGdex API. Search cards, track variants, prices and view a dashboard. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "erni0k/PokeObsidian"
+  },
+  {
     "id": "gdrive-bisync",
     "name": "OmniSync GDrive",
     "author": "donespeak",
@@ -54085,14 +54092,14 @@
     "id": "typography-as-you-type",
     "name": "Typography as You Type",
     "author": "siulved54",
-    "description": "Converts quotes to curly quotes, dashes to en and em dashes, and periods to an ellipsis as you type. Substitutions keep out of code, math, wikilinks, frontmatter and URLs, and Backspace right afterwards restores exactly what you typed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn straight quotes, double hyphens and three dots into real typography as you type. Your code stays untouched, and Backspace undoes it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/smart-typography-plugin"
   },
   {
     "id": "text-format",
     "name": "Text Case and Cleanup",
     "author": "siulved54",
-    "description": "Converts the selection between upper, lower, title, sentence and capitalized case, or cycles through them. Also joins wrapped lines, rejoins words split across a line break, strips invisible characters and turns links into plain text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Fix one line and apply the same fix to the rest. Change case, clean up text pasted from a PDF, sort lines and tidy whole notes in one step. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/text-format"
   },
   {
@@ -54848,7 +54855,7 @@
     "id": "section-numbering",
     "name": "Section Numbering",
     "author": "siulved54",
-    "description": "Numbers your headings as an outline (1, 1.1, 1.2) and renumbers them when sections move. Links to a renumbered heading, in the note and across the vault, are rewritten so they keep working. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Number your headings (1, 1.1, 1.2) and keep them right when you move sections. Links keep working, and your notes can stay untouched. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/section-numbering"
   },
   {
@@ -57438,7 +57445,7 @@
     "id": "update-radar",
     "name": "Update Radar",
     "author": "siulved54",
-    "description": "Checks your installed community add-ons for updates in the background, shows release notes and flags abandoned ones. A successor to the unmaintained Update Tracker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Update your community add-ons without fear: see what changes first, go back in one click if something breaks, and spot the abandoned ones. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/community-update-checker"
   },
   {
@@ -57809,7 +57816,7 @@
     "id": "dataview-to-bases",
     "name": "Dataview to Bases",
     "author": "siulved54",
-    "description": "Convert Dataview queries into Bases blocks, and report which queries in your vault can be converted. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert Dataview queries into native Bases tables in one step, and see which ones in your vault can move. Undo brings the original back. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/dataview-to-bases"
   },
   {
@@ -62492,7 +62499,7 @@
     "id": "book-studio",
     "name": "Book Studio",
     "author": "siulved54",
-    "description": "Turn notes into a print-ready paperback PDF and an EPUB 3, entirely on your device. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn your notes into a real book: a print-ready paperback PDF and an EPUB for ebook stores. Your manuscript never leaves your device. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "perezamadorluisenrique-gif/book-studio"
   },
   {
@@ -66171,13 +66178,6 @@
     "repo": "maggiewyzw/obsidian-gcal-daily"
   },
   {
-    "id": "logseq-style-tasks",
-    "name": "Logseq Style Tasks",
-    "author": "马自立",
-    "description": "Keyword tasks for Logseq-style journals: todos: blocks, priority shorthand, keyword cycle groups with their own hotkeys, animated keyword icons and task sounds. A fork of TODOseq. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "matsurimw/logseq-style-tasks"
-  },
-  {
     "id": "word-exporter",
     "name": "Word Exporter",
     "author": "Isaac Behrens",
@@ -68330,7 +68330,7 @@
     "id": "papersync",
     "name": "Papersync",
     "author": "Papersync",
-    "description": "Sync handwritten scans from Google Drive, iCloud Drive, or any synced folder into your vault as Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn handwritten pages into Markdown notes. The Papersync app reads handwriting with AI (OCR). Each scan syncs from Google Drive, iCloud Drive, Dropbox, OneDrive, Syncthing, or any synced folder. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "papersync/obsidian-papersync"
   },
   {
@@ -84833,6 +84833,13 @@
     "repo": "vizance/google-drive-image-viewer"
   },
   {
+    "id": "emberwick-search",
+    "name": "Emberwick Search",
+    "author": "johnnyjack123",
+    "description": "Adds semantic matches from the local Emberwick Runtime to the search pane: notes that match the meaning, not only the words. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "johnnyjack123/emberwick-search"
+  },
+  {
     "id": "chinese-super-studio",
     "name": "Chinese Super Studio",
     "author": "AlistairZhang",
@@ -84999,5 +85006,19 @@
     "author": "syedalihashmi784",
     "description": "Select a word or sentence to see its translation in a small popup. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "syedalihashmi784/language-peek"
+  },
+  {
+    "id": "ampup-memory",
+    "name": "AmpUp Memory",
+    "author": "AmpUp",
+    "description": "Ask your notes anything. Turns your vault into a memory of dated facts and answers from it, with links to the notes each answer came from. Uses Claude, OpenAI or any compatible API. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fullatron/ampup-memory-obsidian"
+  },
+  {
+    "id": "zdic-lookup",
+    "name": "Zdic Lookup",
+    "author": "denuo",
+    "description": "Look up Chinese characters and words in Zdic from a sidebar, with definitions, pronunciation, and stroke order. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "david-yang-hobby/zdic-lookup"
   }
 ]
