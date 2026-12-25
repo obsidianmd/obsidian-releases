@@ -18736,7 +18736,7 @@
     "name": "Heading Outliner",
     "author": "Autoptimism",
     "description": "Outliner-style editing for heading-based Markdown: move, indent, and unindent full sections with keyboard shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "autoptimism/heading-outliner"
+    "repo": "mysembly/heading-outliner"
   },
   {
     "id": "nexus",
@@ -18933,13 +18933,6 @@
     "author": "gloamfox",
     "description": "AI-powered writing assistant. Generate metadata (titles, tags, categories, summaries) and optimize your writing with support for multiple AI platforms. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gloamfox/obsidian-smart-scribe"
-  },
-  {
-    "id": "semantic-auto-linker",
-    "name": "Semantic Auto-Linker",
-    "author": "ysf-ad",
-    "description": "Suggest missing wiki-links, preview graph impact, and explore your vault as a local semantic space. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ysf-ad/semantic-auto-linker"
   },
   {
     "id": "vitepress-theme",
@@ -79250,7 +79243,7 @@
     "id": "quiet-panes",
     "name": "Quiet Panes",
     "author": "Uday Prakash",
-    "description": "Browse your vault in three calm panes: pinned notes, favourites and notebooks, a note list with previews, and notes with notebook chips and a formatting bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Browse your vault in three calm panes: pinned notes, favourites and folders, a note list with previews, and notes with a formatting bar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "udaygprakash/obsidian-quiet-panes"
   },
   {
@@ -84119,13 +84112,6 @@
     "repo": "zexorion/StonePress-plugin"
   },
   {
-    "id": "design-canvas",
-    "name": "Design Canvas",
-    "author": "notenerd",
-    "description": "Design interfaces on an infinite canvas: frames, auto layout, components, tokens, effects and shader fills, saved as plain files in your vault, with coding agents that can design alongside you. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "notenerdofficial/design-canvas"
-  },
-  {
     "id": "blendwerk",
     "name": "Blendwerk",
     "author": "thor040175",
@@ -84557,7 +84543,7 @@
     "name": "Classbinder",
     "author": "Niklas Teich",
     "description": "Grade book and class notes for (German) teachers: record grades per class and subject, calculate term grades exactly, explain every result and keep dated notes. Everything stays local in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cmb-teich/obsidian-classbinder"
+    "repo": "niklasteich/obsidian-classbinder"
   },
   {
     "id": "persian-birthdays",
@@ -85102,7 +85088,14 @@
     "id": "panbridge",
     "name": "PanBridge for Baidu Netdisk",
     "author": "lambient",
-    "description": "Sync notes and attachments with your own Baidu Netdisk app. Resolve conflicts across devices and recover deleted files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync notes and attachments with your own Baidu Netdisk developer app. Includes a Simplified Chinese interface and guide. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "averwyn/obsidian-panbridge"
+  },
+  {
+    "id": "inline-audio-loop",
+    "name": "Inline Audio",
+    "author": "sunhao",
+    "description": "Loop an audio clip, adjust playback speed, and seek within a recording directly in Reading view. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "imsunhao/obsidian-inline-audio"
   }
 ]
