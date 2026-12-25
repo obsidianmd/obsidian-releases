@@ -6079,7 +6079,7 @@
     "id": "style-text",
     "name": "Style Text",
     "author": "juanjoarranz",
-    "description": "Apply custom CSS styles to selected text in your notes.",
+    "description": "Apply custom CSS styles and quick callouts to selected text in your notes.",
     "repo": "juanjoarranz/style-text-obsidian-plugin"
   },
   {
@@ -76713,6 +76713,13 @@
     "repo": "astudymachine/obsidian-html-frame"
   },
   {
+    "id": "daily-letters",
+    "name": "Daily Letters",
+    "author": "gockroft",
+    "description": "Set up and track a daily writing goal. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gcockroft/daily-letters"
+  },
+  {
     "id": "tab-hover-preview",
     "name": "Tab Hover Preview",
     "author": "pramodexe",
@@ -80246,13 +80253,6 @@
     "author": "lemon695",
     "description": "Trigger allowlisted vault commands from hardware macro decks (MiraBox StreamDock, Stream Deck) with strict focused-window routing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lemon695/obsidian-hardware-deck-bridge"
-  },
-  {
-    "id": "daily-workbench",
-    "name": "Daily Workbench",
-    "author": "beaufang",
-    "description": "Capture notes, turn them into linked tasks, and review your week directly in your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "beaufang/daily-workbench"
   },
   {
     "id": "agenda-link",
@@ -84528,7 +84528,7 @@
     "id": "blind-link",
     "name": "Blind Link",
     "author": "phoenixbirdy",
-    "description": "Keep your Graph view clean and focused. Use regular links for core structure, and blind links for associative navigation - following your thought flow without noise. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep your Graph view clean and focused. Use regular links for core structure, and blind links for associative navigation - following your thought flow without noise. Gain full control over linking. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "phoenixbirdy/blind-link"
   },
   {
@@ -85148,10 +85148,38 @@
     "repo": "alcatrazyu/cjk-academic-convert"
   },
   {
+    "id": "ulixes",
+    "name": "Ulixes",
+    "author": "designservice",
+    "description": "Organize Markdown sheets into projects, set writing goals, import library backups, and export drafts with attachments. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "designservice/ulixes"
+  },
+  {
     "id": "ulixes-touch-id",
     "name": "Ulixes Touch ID",
     "author": "designservice",
     "description": "Unlock the privacy screen with Touch ID or Mac login. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "designservice/ulixes-touch-id"
+  },
+  {
+    "id": "sort-with-folders",
+    "name": "Sort with Folders",
+    "author": "Seth",
+    "description": "Include folders when sorting the file explorer by created or modified date, using recursive file timestamps or filesystem metadata. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sjeon87/obsidian-sort-with-folders"
+  },
+  {
+    "id": "finder-tab",
+    "name": "Finder Tab",
+    "author": "chichichichichichi",
+    "description": "Browse the vault in a tab that works like the list view of the macOS Finder: folders expand in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chichichi959595/finder-in-obsidian"
+  },
+  {
+    "id": "folder-css-binder",
+    "name": "Folder CSS Binder",
+    "author": "shawn_lin",
+    "description": "Bind CSS snippets to note folders, include subfolders, and follow folder renames. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shawn-linn/obsidian-folder-css-binder"
   }
 ]
