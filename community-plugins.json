@@ -26565,13 +26565,6 @@
     "repo": "webcreator3478/D-D-Beyond-Character-Importer---Obsidian-Plugin"
   },
   {
-    "id": "iso-me-maps",
-    "name": "Whereday Maps",
-    "author": "codybontecou",
-    "description": "Map your visits, routes and days from Whereday location exports inside your notes. Also reads GPX, OwnTracks and Overland files. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "codybontecou/whereday-maps"
-  },
-  {
     "id": "review-builder",
     "name": "Review Builder",
     "author": "Mark Levison",
@@ -59682,6 +59675,13 @@
     "repo": "schoettle-cmd/caldera"
   },
   {
+    "id": "vtable",
+    "name": "Vtable",
+    "author": "vmsimab",
+    "description": "Create and edit enhanced tables within native Markdown documents, featuring unique functions such as cell merging. Convert between Markdown and HTML formats whilst ensuring a smooth editing experience - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ming145/Vtable"
+  },
+  {
     "id": "clarity-ledger",
     "name": "Clarity Ledger",
     "author": "kelon0522",
@@ -68145,13 +68145,6 @@
     "repo": "kovalevtech/obsidian-rock-sync"
   },
   {
-    "id": "lecture-companion",
-    "name": "Lecture Companion",
-    "author": "Tony Peonio",
-    "description": "Record lectures with live local transcription (whisper.cpp), pull the day's slides from Canvas LMS, and summarize with Ollama into your course notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "tonypeonio/obsidian-lecture-companion"
-  },
-  {
     "id": "permanent-links",
     "name": "Permanent Links",
     "author": "Michael Naumov",
@@ -68442,7 +68435,7 @@
     "id": "avificator",
     "name": "AVIFicator",
     "author": "wflm",
-    "description": "Convert images you add to notes to AVIF with ImageMagick, and rename them using a template based on the note title and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert added images to AVIF and rename them by note title and date. Requires ImageMagick. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wflm/obsidian-avificator"
   },
   {
@@ -73106,13 +73099,6 @@
     "author": "Keylime",
     "description": "Turn obsidian into your ultimate local first conlanger's toolkit. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "keylimevi/Langscape"
-  },
-  {
-    "id": "duo-optimize",
-    "name": "Duo Optimize",
-    "author": "GINJILISM",
-    "description": "Fixes for Obsidian Mobile on foldable phones like iPhone Duo: tap protection for the sidebar swipe, a layout guard for phone/tablet mode mix-ups, a hideable tab bar with floating buttons, and per-device settings. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ginjilism/duo-optimize"
   },
   {
     "id": "pineapple-english",
@@ -82915,13 +82901,6 @@
     "repo": "hibernalglow/obsidian-pretty-bases-groups"
   },
   {
-    "id": "hwpx-export",
-    "name": "HWPX Export",
-    "author": "Nanika Studio",
-    "description": "Export notes to real Hancom Hangul .hwpx (OWPML 1.x) files, fully offline. Free: current note export. Pro: batch folders, wikilink/syntax cleanup, frontmatter table, and font/margin presets. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nanikastudio/obsidian-hwpx-export"
-  },
-  {
     "id": "confirm-move",
     "name": "Confirm Move",
     "author": "glow",
@@ -84945,6 +84924,13 @@
     "repo": "semiquant/obsidian-right-column"
   },
   {
+    "id": "practical-pkm-wrapped",
+    "name": "Practical PKM Wrapped",
+    "author": "Mike Schmitz",
+    "description": "Your year in your vault: notes, words, streaks, links and your note-taking personality, with a card you can share. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobbleheadjoe/vault-wrapped"
+  },
+  {
     "id": "sky-layer",
     "name": "Sky Layer",
     "author": "LaRosa Johnson",
@@ -85011,7 +84997,7 @@
     "id": "avificator-standalone",
     "name": "AVIFicator Standalone",
     "author": "wflm",
-    "description": "Convert images you add to notes to AVIF on desktop and mobile without installing anything else, and rename them using a template based on the note title and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Convert added images to AVIF and rename them by note title and date. Works on desktop and mobile with no ImageMagick needed. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wflm/obsidian-avificator-standalone"
   },
   {
@@ -85160,5 +85146,26 @@
     "author": "orchidboy92jerry",
     "description": "Overlay live multi-agent read/write pulse beams and real bot avatars directly onto Obsidian's native Graph View. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "orchidboyjerry-coder/bigbboy-agent-pulse-ui"
+  },
+  {
+    "id": "gitweave",
+    "name": "GitWeave",
+    "author": "posido",
+    "description": "Sync vault folders or your entire vault with GitHub, GitLab, and Forgejo repositories using atomic commits, secret scanning, visual diffs, and note history. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "posido/GitWeave"
+  },
+  {
+    "id": "jhola",
+    "name": "Jhola",
+    "author": "Abu Huraira",
+    "description": "Instant QR-code millisecond LAN sync and AES-256-GCM encrypted vault transfer between Desktop and Mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "abhme9-cmyii44/jhola-obsidian-plugin"
+  },
+  {
+    "id": "ai-context-markdown-bundle",
+    "name": "AI Context and Markdown Bundle Exporter",
+    "author": "Yuktix Labs",
+    "description": "Bundle notes, folders, and [[wikilinks]] into one token-counted Markdown or XML prompt for ChatGPT, Claude, and Gemini — 100% locally with API secret redaction. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yuktixlabs/ai-context-markdown-bundle"
   }
 ]
