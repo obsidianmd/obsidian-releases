@@ -26568,7 +26568,7 @@
     "id": "iso-me-maps",
     "name": "Whereday Maps",
     "author": "codybontecou",
-    "description": "Map your visits, routes and days from Whereday location exports inside your notes. Also reads GPX, OwnTracks and Overland files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Map your visits, routes and days from Whereday location exports inside your notes. Also reads Google Timeline, GPX, OwnTracks and Overland files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "codybontecou/whereday-maps"
   },
   {
@@ -29855,6 +29855,13 @@
     "repo": "banbianzhang/Image-insert-hotkey"
   },
   {
+    "id": "system-recording",
+    "name": "System Recording",
+    "author": "Yuto Takagi",
+    "description": "Record system audio (Zoom, Meet, Teams) and save as M4A in your vault - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yut0takagi/obsidian-system-recording"
+  },
+  {
     "id": "copsilot",
     "name": "Co-Ober",
     "author": "player-Muteki",
@@ -31463,13 +31470,6 @@
     "author": "usero2-endofday",
     "description": "An Obsidian plugin that superpowers your native File Explorer (Navigate Pane) with advanced features like inline heading navigation, powerful multi-term filtering, custom icons, and extensive appearan - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "usero2/obsidian-plugins-enhance-navigate-pane"
-  },
-  {
-    "id": "name-guard",
-    "name": "NameGuard",
-    "author": "astroyhs",
-    "description": "Strictly enforce vault-wide unique note names. Blocks new notes (and moves/renames) that would collide with an existing name, so shortest-format links are never silently rewritten. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "astroyhs/NameGuard"
   },
   {
     "id": "csv-tsv-viewer",
@@ -45330,6 +45330,13 @@
     "author": "sk-obsidian",
     "description": "Browse folders and notes in an Apple Notes–style sidebar that switches between folder and notes lists. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sunwookwak-polisci/Alternative-Explorer"
+  },
+  {
+    "id": "cubicj-brewing",
+    "name": "CubicJ Brewing",
+    "author": "CubicJ",
+    "description": "Brewing assistant with Acaia Pearl S BLE integration. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cubicj/CubicJ-Brewing"
   },
   {
     "id": "graph-files-highlight-sync",
@@ -63609,13 +63616,6 @@
     "repo": "jrayas/type-to-remember"
   },
   {
-    "id": "paragraph-enter",
-    "name": "Paragraph Enter",
-    "author": "Michael",
-    "description": "Press Enter once to start a new paragraph, and use Shift-Enter for a line break. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "theluckystrike/paragraph-enter"
-  },
-  {
     "id": "graph-wallpaper",
     "name": "Graph Wallpaper",
     "author": "Kibeom Lee",
@@ -66022,13 +66022,6 @@
     "author": "Elliott Park",
     "description": "Learn the basics and build your first LLM Wiki with a pixel cat that walks your workspace, points at what to click, waits until you have done it and helps if you get stuck. No AI key needed. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "elliott-json-park/obsidian-llm-wiki-tutor"
-  },
-  {
-    "id": "github-sync-zev",
-    "name": "GitHub Sync - Zev",
-    "author": "Zev",
-    "description": "Connect GitHub folders, sync notes offline, and save standalone vaults with linked Markdown reading views. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "princewth/Obsidian-GitHub_Sync_Zev"
   },
   {
     "id": "qing-shan-typora",
@@ -82120,7 +82113,7 @@
     "id": "cipher-sync",
     "name": "Cipher Sync",
     "author": "Denis Kudinov",
-    "description": "Give your AI agents your vault over MCP, even with your devices off, and sync it across devices in real time: self-hosted, end-to-end encrypted, through your own zero-knowledge server. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your vault across devices in real time and give your AI agents access to it over MCP. Self-hosted, end-to-end encrypted: your server cannot read the notes unless you turn AI access on. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "danny-sth/cipher-sync"
   },
   {
@@ -85169,6 +85162,13 @@
     "repo": "abhme9-cmyii44/jhola-obsidian-plugin"
   },
   {
+    "id": "shelf-home",
+    "name": "Vault Home",
+    "author": "Grant Floyd",
+    "description": "Turn your vault into a library. Your topics become books on a shelf, and a calm home screen brings back today's note, forgotten ideas, and the topics you've left alone too long. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "misterg3079/vault-home"
+  },
+  {
     "id": "ai-context-markdown-bundle",
     "name": "AI Context and Markdown Bundle Exporter",
     "author": "Yuktix Labs",
@@ -85195,5 +85195,12 @@
     "author": "Paperwork Tools",
     "description": "Turn test questions written in a note into Word papers and answer keys. One student paper and its key are free. A license unlocks shuffled versions A to F. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ahulax/paper-sets"
+  },
+  {
+    "id": "glasspane",
+    "name": "Glasspane",
+    "author": "Sapphire",
+    "description": "Put refractive glass with its own wallpaper behind the notes you pick, and shape the look of the rest of the workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sapphirealpha/glasspane"
   }
 ]
