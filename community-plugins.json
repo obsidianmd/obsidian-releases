@@ -7535,7 +7535,7 @@
     "id": "backlink-cache",
     "name": "Backlink Cache",
     "author": "Michael Naumov",
-    "description": "Points to its successor, Advanced Metadata Cache, and does nothing else.",
+    "description": "Deprecated: install Advanced Metadata Cache instead. Points to it and does nothing else.",
     "repo": "mnaoumov/obsidian-backlink-cache"
   },
   {
@@ -9112,13 +9112,6 @@
     "author": "onesvat",
     "description": "Generates a pomodoro schedule plan.",
     "repo": "onesvat/obsidian-pomodoro-planner"
-  },
-  {
-    "id": "bookfusion",
-    "name": "BookFusion",
-    "author": "bookfusion",
-    "description": "Import your PDF highlights & annotations from BookFusion into your vault.",
-    "repo": "bookfusion/obsidian-plugin"
   },
   {
     "id": "mxmind",
@@ -84535,7 +84528,7 @@
     "id": "blind-link",
     "name": "Blind Link",
     "author": "phoenixbirdy",
-    "description": "Create links and embeds that stay hidden from Graph view. Keep regular links for the connections that matter, and use blind links for easy navigation between secondary notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep your Graph view clean and focused. Use regular links for core structure, and blind links for associative navigation - following your thought flow without noise. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "phoenixbirdy/blind-link"
   },
   {
@@ -84826,6 +84819,13 @@
     "repo": "zhenghaomao59-boop/obsidian-share-as-html"
   },
   {
+    "id": "lumon-view",
+    "name": "Lumon View",
+    "author": "Muaz Ahmed",
+    "description": "A Severance-inspired workstation for your vault. Explore notes as a zoomable CRT field, with folders as department bins. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "molarmuaz/lumon-view"
+  },
+  {
     "id": "drive-image-viewer",
     "name": "google-drive-image-viewer",
     "author": "朱騏 (Chi Chu)",
@@ -85020,5 +85020,19 @@
     "author": "denuo",
     "description": "Look up Chinese characters and words in Zdic from a sidebar, with definitions, pronunciation, and stroke order. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "david-yang-hobby/zdic-lookup"
+  },
+  {
+    "id": "claude-mem",
+    "name": "Claude-Mem",
+    "author": "ajsai47",
+    "description": "Search, recall, and save persistent cross-session AI agent memory scoped to your Obsidian vault via the local Claude-Mem worker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ajsai47/obsidian-claude-mem"
+  },
+  {
+    "id": "avificator-standalone",
+    "name": "AVIFicator Standalone",
+    "author": "wflm",
+    "description": "Convert images you add to notes to AVIF on desktop and mobile without installing anything else, and rename them using a template based on the note title and date. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wflm/obsidian-avificator-standalone"
   }
 ]
