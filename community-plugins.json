@@ -78001,13 +78001,6 @@
     "repo": "husainlive/firebase-sync"
   },
   {
-    "id": "character-relation-helper",
-    "name": "Character Relation Helper",
-    "author": "grace-shanghai",
-    "description": "拖入小说即可在本地初筛人物与关系，确认后生成可编辑的原生画布；也可手写关系声明，自动推断中文称呼的反向、检查称呼冲突并按事件推算年龄。内置 218 条关系词表，可自定义，不联网、不收集数据。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "grace-shanghai/character-relation-helper"
-  },
-  {
     "id": "astra-graph",
     "name": "Astra Graph",
     "author": "mithil",
@@ -83387,7 +83380,7 @@
     "id": "osbase-cms",
     "name": "osBase CMS",
     "author": "Henry Zehe",
-    "description": "Realtime website editor, right from your Obsidian vault. Edit a note and your site shows it as soon as it syncs, no republishing. Pages, posts and menus live in your own Supabase. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Realtime website editor, right in your vault. Write pages and posts as notes and your site shows every edit without republishing. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "knifflig/osbase-cms"
   },
   {
@@ -84765,7 +84758,7 @@
   {
     "id": "drive-image-viewer",
     "name": "google-drive-image-viewer",
-    "author": "朱騏 (Chi Chu)",
+    "author": "Chi Chu",
     "description": "View private Google Drive photos in your notes without saving image attachments to your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vizance/google-drive-image-viewer"
   },
@@ -85062,6 +85055,13 @@
     "author": "lambient",
     "description": "Sync notes and attachments with your own Baidu Netdisk developer app. Includes a Simplified Chinese interface and guide. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "averwyn/obsidian-panbridge"
+  },
+  {
+    "id": "smartmemory",
+    "name": "SmartMemory",
+    "author": "smartmemory",
+    "description": "Turn your vault into a knowledge graph with entity extraction, multi-hop search, and contradiction detection. Requires a SmartMemory account (free tier available). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "smartmemory/smart-memory-obsidian"
   },
   {
     "id": "inline-audio-loop",
@@ -85398,5 +85398,33 @@
     "author": "Skylar Tylor",
     "description": "Find Southeast University notices, explore campus policies and manage tasks with optional DeepSeek assistance. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pieceofcorn/seu-pulse"
+  },
+  {
+    "id": "miao",
+    "name": "Miao",
+    "author": "Fenix",
+    "description": "Write alongside AI agents in your notes, discuss selected passages, and chat across your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gofenix/miao"
+  },
+  {
+    "id": "acronym-check",
+    "name": "Acronym Check",
+    "author": "Jonathan Naylor",
+    "description": "Find acronyms that are never explained, used before they are explained, or explained but used only once. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jonathannaylor/acronym-check"
+  },
+  {
+    "id": "cloudflare-sync",
+    "name": "Cloudflare Sync",
+    "author": "Logykk",
+    "description": "Simple, automatic vault synchronisation using a Cloudflare Worker. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "logykk/obsidian-cloudflare-sync"
+  },
+  {
+    "id": "vaultscape",
+    "name": "Vaultscape",
+    "author": "Ruben nielsen",
+    "description": "Set a scene behind your notes: 63 moving styles such as a black hole, a fjord or a town at night, or your own pictures and videos, all with their own sliders. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ruuuuuubi/vaultscape"
   }
 ]
