@@ -44236,7 +44236,7 @@
     "id": "sircatx-toolkit",
     "name": "Sircatx Toolkit",
     "author": "sircatx",
-    "description": "提供阅读模式锁定、行内代码复制等可独立配置的 Obsidian 增强功能。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Search notes by title, alias, property, or pinyin. Set desktop and mobile homepages, add mobile shortcuts, lock Reading view, copy inline code, and track when notes change. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sircatx/sircatx-toolkit"
   },
   {
@@ -60039,13 +60039,6 @@
     "repo": "atmiaobo/clastic-flow"
   },
   {
-    "id": "loose-json",
-    "name": "Loose JSON",
-    "author": "cynthia-ding",
-    "description": "Format loose JSON, copy JavaScript values, decode stringified fields, repair JSON, and extract log data offline. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cynthia2023xy/obsidian-loose-json"
-  },
-  {
     "id": "daymark-chinese-calendar",
     "name": "Daymark - Chinese Holiday Calendar",
     "author": "cynthia-ding",
@@ -66094,6 +66087,13 @@
     "repo": "maggiewyzw/obsidian-gcal-daily"
   },
   {
+    "id": "logseq-style-tasks",
+    "name": "Logseq Style Tasks",
+    "author": "马自立",
+    "description": "Keyword tasks for Logseq-style journals: todos: blocks, priority shorthand, keyword cycle groups with their own hotkeys, animated keyword icons and task sounds. A fork of TODOseq. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matsurimw/logseq-style-tasks"
+  },
+  {
     "id": "word-exporter",
     "name": "Word Exporter",
     "author": "Isaac Behrens",
@@ -68108,6 +68108,13 @@
     "author": "Tim Kovalev",
     "description": "Sync your vault through your own server, with full git history, conflict-aware merges and optional MCP access for AI agents. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kovalevtech/obsidian-rock-sync"
+  },
+  {
+    "id": "lecture-companion",
+    "name": "Lecture Companion",
+    "author": "Tony Peonio",
+    "description": "Record lectures with live local transcription (whisper.cpp), pull the day's slides from Canvas LMS, and summarize with Ollama into your course notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tonypeonio/obsidian-lecture-companion"
   },
   {
     "id": "permanent-links",
@@ -74956,13 +74963,6 @@
     "repo": "zihoou/daily-notes-calendar"
   },
   {
-    "id": "living-stone",
-    "name": "Living Stone",
-    "author": "viacai",
-    "description": "在Obsidian中阅读md格式的书报：书库在左栏，支持全库检索；阅读器在标签页，支持全文检索、记住阅读进度和历史，纲目在滑轨上以圆点定位等。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "viacai/living-stone"
-  },
-  {
     "id": "table-studio",
     "name": "Table Studio",
     "author": "Pu",
@@ -78664,13 +78664,6 @@
     "author": "Jan Augustyn Malinowski",
     "description": "Type a Bible reference as inline code and press Enter to quote it. 25 free Bibles downloaded on first use (Catholic, Protestant, Jewish, Orthodox, Hebrew, Greek, Latin), side-by-side quotes, Greek edition comparison and interlinear. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theonepolishprogrammer/bible-quoter"
-  },
-  {
-    "id": "tephro",
-    "name": "Tephro",
-    "author": "V",
-    "description": "Find any note by meaning or by exact words in under a millisecond. A small local engine runs beside Obsidian, and your AI assistants can use the same vault as memory. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "spiffelight/tephro-obsidian"
   },
   {
     "id": "sci-graph",
@@ -85258,5 +85251,19 @@
     "author": "Anej Lah",
     "description": "Sync films from Letterboxd and books from Goodreads into notes, with covers, ratings and reading status. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "adonnisss/shelf-sync"
+  },
+  {
+    "id": "read-faster",
+    "name": "Read Faster",
+    "author": "juadolfob",
+    "description": "A moving highlight that sets your reading pace, over your notes and over books opened with EPUB File Reader. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "juadolfob/obsidian-read-faster"
+  },
+  {
+    "id": "docready-export",
+    "name": "DocReady Export",
+    "author": "Med Errachak",
+    "description": "Export notes to Word and PDF, ready to send. No Pandoc, no account, no uploads. Correct Arabic and RTL order included. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "errachakmed-png/docready-export"
   }
 ]
