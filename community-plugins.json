@@ -56413,6 +56413,13 @@
     "repo": "slm080913-max/obsidian-word-table-sync"
   },
   {
+    "id": "voice-aloud",
+    "name": "Voice Aloud",
+    "author": "aloneatwar",
+    "description": "逐句朗读笔记：点击句子从该句开始连读，多 TTS 供应商账号，预取 + 哈希缓存无缝衔接，桌面与移动端可用。Read notes aloud sentence by sentence with multi-provider TTS, prefetching and hash-based caching. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aloneatwar/obsidian-voice-aloud"
+  },
+  {
     "id": "collab-notes",
     "name": "Collab Notes",
     "author": "avtarasov210",
@@ -78197,13 +78204,6 @@
     "repo": "coopercoopercooper/weekly-journal"
   },
   {
-    "id": "compound",
-    "name": "Compound",
-    "author": "Doubling",
-    "description": "Your Compound workspaces as folders and notes in a vault, with live pages, other people's carets and sharing. On a Mac, it works with the Compound Mac app. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "doubling-open-source/compound-obsidian"
-  },
-  {
     "id": "local-rest-api-tasks",
     "name": "Local REST API + Tasks",
     "author": "Marek Filipek",
@@ -85109,7 +85109,7 @@
     "id": "jhola",
     "name": "Jhola",
     "author": "Abu Huraira",
-    "description": "Instant QR-code millisecond LAN sync and AES-256-GCM encrypted vault transfer between Desktop and Mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Sync your Obsidian notes between laptop and phone by scanning a QR code — fast, private, free, and no cloud needed. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "abhme9-cmyii44/jhola-obsidian-plugin"
   },
   {
@@ -85298,7 +85298,35 @@
     "id": "ariadne-nsd",
     "name": "AriadneNSD",
     "author": "Seil Suh",
-    "description": "Draw and edit Nassi-Shneiderman diagrams (structograms) in your notes. Diagrams are saved as SVG files, so they show as pictures even where the editor is not installed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Draw NS diagrams (Nassi-Shneiderman diagrams, structograms, Struktogramme): structured flowcharts for algorithms, pseudocode and control flow. A visual editor that saves plain SVG pictures. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "reddiana/AriadneNSD"
+  },
+  {
+    "id": "hypepaper",
+    "name": "HypePaper",
+    "author": "hypepaper",
+    "description": "Turn an arXiv link into a note with the paper's summary, key ideas and code. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ca1773130n/hypepaper-obsidian"
+  },
+  {
+    "id": "monomind-sync-for-notion",
+    "name": "Monomind Sync for Notion",
+    "author": "Monomind AI Lab",
+    "description": "Push a note to Notion, pull it back, or keep the two in sync, one page at a time. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "monomind-ai-lab/sync-for-notion"
+  },
+  {
+    "id": "mindword-mindmap",
+    "name": "MindWord Mindmap",
+    "author": "TimiKays",
+    "description": "在当前 Markdown 笔记中查看并编辑思维导图，改动实时写回同一份笔记。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "timikays/mindword-obsidian-plugin"
+  },
+  {
+    "id": "inline-mindmap",
+    "name": "Inline Mindmap",
+    "author": "samuel-zhao",
+    "description": "Render an indented list inside a mindmap code block as a mind map. Click the map to edit the list, move the cursor away to see the map again. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "samuelzhaoy/obsidian-inline-mindmap"
   }
 ]
