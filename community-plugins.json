@@ -2499,6 +2499,13 @@
     "repo": "thisdotrob/obsidian-relativenumber-plugin"
   },
   {
+    "id": "obsidian-core-search-assistant-plugin",
+    "name": "Core Search Assistant",
+    "author": "qawatake",
+    "description": "Enhance built-in search: keyboard interface, card preview, bigger preview.",
+    "repo": "qawatake/obsidian-core-search-assistant-plugin"
+  },
+  {
     "id": "obsidian-save-as-gist",
     "name": "Save as Gist",
     "author": "ghedamat",
@@ -2714,6 +2721,13 @@
     "author": "johnsonhong997",
     "description": "Clean empty files and unused attachments in your vault.",
     "repo": "johnsonhong997/obsidian-file-cleaner"
+  },
+  {
+    "id": "obsidian-card-view-switcher-plugin",
+    "name": "Card View Switcher",
+    "author": "qawatake",
+    "description": "Quick switcher with card view.",
+    "repo": "qawatake/obsidian-card-view-switcher-plugin"
   },
   {
     "id": "novel-word-count",
@@ -30737,6 +30751,13 @@
     "repo": "tikitock/obsidian-vault-file-refresh"
   },
   {
+    "id": "auto-move-on-property",
+    "name": "Auto Move On Property",
+    "author": "Soulbits",
+    "description": "Automatically moves notes from root to folders based on a YAML property. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "soulbits-vibe/Obsidian-Auto-Move-On-Property"
+  },
+  {
     "id": "douyin-capture",
     "name": "Douyin Capture",
     "author": "lyxdream",
@@ -39585,13 +39606,6 @@
     "repo": "wanguliux/workout-block"
   },
   {
-    "id": "lmath",
-    "name": "LMath",
-    "author": "Lenin",
-    "description": "Graph functions, systems, derivatives and integrals in interactive blocks, explore the unit circle, and typeset vector notation. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lubriedev/lmath"
-  },
-  {
     "id": "manushelf",
     "name": "Manushelf",
     "author": "ivan94",
@@ -47983,13 +47997,6 @@
     "author": "adamtruth",
     "description": "Generate weekly log note with automated linking in an index - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "adamtruth/obsidian-weeklog"
-  },
-  {
-    "id": "bookmarks-in-bases",
-    "name": "Bookmarks-In-Bases",
-    "author": "lorenbll",
-    "description": "Adds Bases formula objects for bookmarks: file.bookmarks, file.hasBookmarks(), bookmark.path() and bookmark.folder(). - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lorenbll/Bookmarks-In-Bases"
   },
   {
     "id": "callout-tracker",
@@ -60996,13 +61003,6 @@
     "author": "Hisashi",
     "description": "Present your Markdown notes as clean, styled slides with frontmatter theming and multi-column grids. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xhisashix/obsidian-plugin-presenter"
-  },
-  {
-    "id": "my-note-minimap",
-    "name": "My Note Minimap",
-    "author": "Khalid",
-    "description": "Adds a colour-coded minimap or scrollbar beside each markdown note, with click-and-drag navigation. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sythewardon/my-note-minimap"
   },
   {
     "id": "borderless-tab",
@@ -74683,13 +74683,6 @@
     "repo": "aiurartanis/Obsidian-Float-Search-Window"
   },
   {
-    "id": "super-csv-editor",
-    "name": "Super CSV Editor",
-    "author": "@SuperSkypper",
-    "description": "Edit CSV files in a spreadsheet grid with fast cell editing and keyboard navigation. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "superskypper/Super-CSV-Editor"
-  },
-  {
     "id": "publy",
     "name": "Publy",
     "author": "turlamai-labs",
@@ -82082,6 +82075,13 @@
     "repo": "wkmcyz/obsidian-conf-doc"
   },
   {
+    "id": "chem-notes",
+    "name": "Chem Notes",
+    "author": "matt",
+    "description": "Write chemistry with live subscripts, charges and reaction arrows. Balance equations, convert formulas to names, and work out molar mass, stoichiometry, sig figs and electron configs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bus10/obsidian-chem-notes"
+  },
+  {
     "id": "atrium-studio",
     "name": "Atrium Studio",
     "author": "chiwai-00",
@@ -83429,7 +83429,7 @@
     "id": "epub-reader",
     "name": "EPUB File Reader",
     "author": "juadolfob",
-    "description": "Read EPUB books in Obsidian on desktop and mobile, shown the way the book is made, with your reading place saved in the vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Read EPUB books on desktop and mobile. Keep your place on every device, see your library in one note, and save quotes that link back to the page. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "juadolfob/obsidian-epub-reader"
   },
   {
@@ -85587,5 +85587,12 @@
     "author": "FriDone",
     "description": "Print boards made with the Kanban plugin, or save them as PDF, with the columns side by side. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fridone/kanban-print"
+  },
+  {
+    "id": "recraft",
+    "name": "Recraft",
+    "author": "beaufang",
+    "description": "Turn Markdown notes into flashcards and schedule reviews with FSRS-6 on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "beaufang/recraft"
   }
 ]
