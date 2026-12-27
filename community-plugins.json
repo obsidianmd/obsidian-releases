@@ -5012,13 +5012,6 @@
     "repo": "mahmoudfawzykhalil/obsidian-global-search-and-replace"
   },
   {
-    "id": "image-upload-toolkit",
-    "name": "Image Upload Toolkit",
-    "author": "addozhang",
-    "description": "Upload local images embedded in Markdown to remote store and export Markdown with image public URL for publishing to static site. Currently, it supports Imgur, Aliyun OSS, ImageKit and AWS S3.",
-    "repo": "addozhang/obsidian-image-upload-toolkit"
-  },
-  {
     "id": "latex-to-unicode",
     "name": "LaTeX to Unicode converter",
     "author": "fjdu",
@@ -46183,7 +46176,7 @@
     "name": "Pokemon Collection Manager",
     "author": "erni",
     "description": "Manage a Pokémon TCG collection inside your vault using the TCGdex API. Search cards, track variants, prices and view a dashboard. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "erni0k/PokeObsidian"
+    "repo": "erni0k/PokemonCollectionManager"
   },
   {
     "id": "gdrive-bisync",
@@ -47997,6 +47990,13 @@
     "author": "adamtruth",
     "description": "Generate weekly log note with automated linking in an index - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "adamtruth/obsidian-weeklog"
+  },
+  {
+    "id": "bookmarks-in-bases",
+    "name": "Bookmarks-In-Bases",
+    "author": "lorenbll",
+    "description": "Adds Bases formula objects for bookmarks: file.bookmarks, file.hasBookmarks(), bookmark.path() and bookmark.folder(). - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lorenbll/Bookmarks-In-Bases"
   },
   {
     "id": "callout-tracker",
@@ -50720,6 +50720,13 @@
     "author": "vanabel",
     "description": "Drag .ggb files into notes and interact with GeoGebra constructions inline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vanabel/obsidian-geogebra"
+  },
+  {
+    "id": "pkm-assistant",
+    "name": "PKM Assistant",
+    "author": "Jakub Dziura",
+    "description": "Build AI agents that live in your vault: persistent memory, skills, sub-agents and MCP tools. Works with local models (Ollama, LM Studio) or cloud providers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jdhole/pkm-assistant"
   },
   {
     "id": "qiaomu-ai-rss",
@@ -64190,13 +64197,6 @@
     "repo": "goeun23/obsidian-plain-path-relink"
   },
   {
-    "id": "vault-version-control",
-    "name": "Vault Version Control",
-    "author": "ZEMAO CHEN",
-    "description": "Manage local Git versions, file history, branches, restores, and text diffs inside an Obsidian vault. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "czmatwhu/vault-version-control"
-  },
-  {
     "id": "source-peek",
     "name": "Source Peek",
     "author": "meng.wang",
@@ -76083,13 +76083,6 @@
     "repo": "markhougaard/tickets"
   },
   {
-    "id": "ciyu-study",
-    "name": "Ciyu Study",
-    "author": "y4_nnie",
-    "description": "在笔记里划词、搜词、插入翻译，并用独立生词本与六级听力精听安排复习。微信：y4_nnie - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yannie2025/ciyu-study"
-  },
-  {
     "id": "hardcover-sync",
     "name": "Hardcover Sync",
     "author": "Jens Mittelbach",
@@ -84143,7 +84136,7 @@
     "id": "visual-problem-solving-frameworks",
     "name": "Visual Problem-Solving Frameworks",
     "author": "Takuro Niitsuma",
-    "description": "Turn bullet lists into issue trees, concept maps with causal loops, fishbones, funnels, concentric circles, cycles, 2×2 matrices and Venn diagrams, and edit them from the bullets or the diagram. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn bullet lists into issue trees, KPI trees, fishbones, 2×2 matrices, positioning maps, Venn diagrams, canvases, funnels and concept maps, and edit them from the bullets or the diagram. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "otakumesi/obsidian-visual-problem-solving-frameworks"
   },
   {
@@ -85594,5 +85587,19 @@
     "author": "beaufang",
     "description": "Turn Markdown notes into flashcards and schedule reviews with FSRS-6 on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "beaufang/recraft"
+  },
+  {
+    "id": "timetree-sync",
+    "name": "TimeTree Sync",
+    "author": "Benjamin Patterson",
+    "description": "Unofficial. Show your TimeTree events in your daily notes, and fix entries made in another timezone. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "benruns/obsidian-timetree"
+  },
+  {
+    "id": "hifi-companion",
+    "name": "HiFi Companion",
+    "author": "cdevlyn",
+    "description": "Turns the new tab page into a tuner front: a large dial with the time, recent notes and bookmarks, and smaller instruments for your notes, words and tasks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cdevlyn/obsidian-hifi-companion"
   }
 ]
