@@ -32123,6 +32123,13 @@
     "repo": "hindsightai/hindsight-obsidian"
   },
   {
+    "id": "tandem-comments",
+    "name": "Tandem Comments",
+    "author": "Leon Pawelzik",
+    "description": "Google Docs-style comments for Markdown notes. Quote-anchored threads in a fenced block at the end of the file, so your prose stays untouched and AI assistants can read and write them too. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "leonpawelzik/obsidian-tandem-comments"
+  },
+  {
     "id": "list-fold",
     "name": "List Fold",
     "author": "Amin Ica",
@@ -35544,13 +35551,6 @@
     "author": "Remi HOEPPE",
     "description": "Syncs a markdown word list from your vault into Obsidian's custom spellcheck dictionary. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "remihoeppe/vault-notatypo"
-  },
-  {
-    "id": "publish-to-wordpress",
-    "name": "Publish to WordPress",
-    "author": "DevidCode",
-    "description": "Publish the active note as a WordPress draft, directly via the REST API or through a custom webhook. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "devidcode/obsidian-publish-to-wordpress"
   },
   {
     "id": "copy-note-wikilink",
@@ -76517,13 +76517,6 @@
     "repo": "maevefc280/Obsidian-in-text-player"
   },
   {
-    "id": "rutypograph-ob",
-    "name": "ruTypographOB",
-    "author": "Yuri Rodionov",
-    "description": "Типографика для русского текста в Obsidian: 40+ правил, live-режим, ёфикатор, paste-обработка, вложенные кавычки, пресеты, пользовательские замены. Локализация ru/en/be/uk/de/zh-CN/fr. Zero runtime dependencies. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ruv64/ruTypographOB"
-  },
-  {
     "id": "recipedeck",
     "name": "RecipeDeck",
     "author": "fjordor-dev",
@@ -81315,7 +81308,7 @@
     "id": "portable-markdown",
     "name": "Portable Markdown",
     "author": "Patrick Boake",
-    "description": "A plain-text alternative to PDF that you can keep editing. Create documents with tables, forms, and review comments, on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A plain-text alternative to PDF that you can keep editing. Create documents with tables, forms, and calculated totals, on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "netscr1be/PMD-Tools"
   },
   {
@@ -85212,9 +85205,9 @@
   },
   {
     "id": "yap-voice-dictation",
-    "name": "Yap",
+    "name": "Yap Voice Dictation",
     "author": "Founden",
-    "description": "Local on-device voice dictation and vault audio transcription with custom words and note-title spelling. No API key or cloud upload. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Dictate into your notes and transcribe voice notes, audio recordings and meetings with Whisper on your own device. Offline speech to text and transcription for desktop and mobile. No API key or cloud. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "founden-bot/yap-obsidian"
   },
   {
@@ -86014,5 +86007,26 @@
     "author": "Laia Navarro",
     "description": "Remove the tags you choose from a task when you complete it. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "laiano/strip-tags-on-done"
+  },
+  {
+    "id": "cross-vault",
+    "name": "Cross Vault",
+    "author": "jsmorabito",
+    "description": "Search notes in your other vaults and create new ones there, without leaving this vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jsmorabito/obsidian-cross-vault"
+  },
+  {
+    "id": "canvas-tools",
+    "name": "Canvas Tools",
+    "author": "Aswinshankar",
+    "description": "Small tools for the canvas, each with its own switch: open portals like links, fit cards to their text one by one or all at once, erase lines by a pattern, switch between mouse and trackpad scrolling, and read a canvas's properties. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raknah/obsidian-canvas-tools"
+  },
+  {
+    "id": "theme-settings",
+    "name": "Theme Settings",
+    "author": "Aswinshankar",
+    "description": "Gives the active theme a settings page of its own, under its own name. Works with any theme that supports Style Settings. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raknah/obsidian-theme-settings"
   }
 ]
