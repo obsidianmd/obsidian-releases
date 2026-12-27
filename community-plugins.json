@@ -133,13 +133,6 @@
     "repo": "silentvoid13/Templater"
   },
   {
-    "id": "convert-url-to-iframe",
-    "name": "Convert url to preview (iframe)",
-    "author": "fhachez",
-    "description": "Convert a URL (e.g. YouTube) into an iframe (preview).",
-    "repo": "fhachez/obsidian-convert-url-to-iframe"
-  },
-  {
     "id": "searchpp",
     "name": "Search++",
     "author": "nhaouari",
@@ -37789,7 +37782,7 @@
     "id": "voice-scribe",
     "name": "Voice Scribe",
     "author": "mrrepac",
-    "description": "Record voice notes and transcribe them on your device with Whisper. No cloud, no API keys. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Record voice notes and transcribe audio offline with Whisper or GigaAM v4 for Russian and English. Your audio stays on your device. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mrrepac/voice-scribe"
   },
   {
@@ -61038,13 +61031,6 @@
     "author": "yuanqh23",
     "description": "Edit and run Jupyter notebooks in an Obsidian vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pluto417-qing/ObJupyter"
-  },
-  {
-    "id": "markdown-presenter",
-    "name": "Presenter",
-    "author": "Hisashi",
-    "description": "Present your Markdown notes as clean, styled slides with frontmatter theming and multi-column grids. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "xhisashix/obsidian-plugin-presenter"
   },
   {
     "id": "my-note-minimap",
@@ -85449,13 +85435,6 @@
     "repo": "winter-simon/obsidian-heading-normalizer"
   },
   {
-    "id": "markdown-carousel",
-    "name": "Markdown Carousel",
-    "author": "Nader Elsayed",
-    "description": "Render Antigravity-style fenced carousel Markdown blocks with zero interference across Reading View and Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nader7x/markdown-carousel"
-  },
-  {
     "id": "estudismo-mind-map",
     "name": "Estudismo Mind Map",
     "author": "MatheusZarkov",
@@ -86084,5 +86063,40 @@
     "author": "readmeliora",
     "description": "Sync your ReadMeliora highlights and articles into your vault. In beta. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "davidmoffatt-web/readmeliora-notes-plugins"
+  },
+  {
+    "id": "stories-order",
+    "name": "Folder Sort and Filter",
+    "author": "Gerbort",
+    "description": "Sort notes and folders together by name or date. Set per-folder filters and let subfolders inherit or override the sort order. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gebort/obsidian-folder-sort-and-filter"
+  },
+  {
+    "id": "humanome-anatomy",
+    "name": "3D Anatomy",
+    "author": "Founden",
+    "description": "See the skeleton, muscles, nerves, vessels and organs a note names on a 3D human body beside it, like an anatomy atlas, and quiz yourself on your notes. For medical and nursing students. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "founden-bot/humanome-obsidian"
+  },
+  {
+    "id": "nightcap-bar",
+    "name": "Nightcap Bar",
+    "author": "Omar Mohamed",
+    "description": "Add tab row buttons, tab icons, relative line numbers and status bar items to the Nightcap theme. Shows only while that theme is active. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "omardoescode/nightcap-bar"
+  },
+  {
+    "id": "multi-agent-mcp",
+    "name": "Multi-Agent MCP",
+    "author": "Alexander Kraportov",
+    "description": "Let a team of AI agents read, search, and safely change your notes over MCP or HTTP, with undo and separate rights for each agent. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alexkrp/obsidian-multi-agent-mcp"
+  },
+  {
+    "id": "seo-check",
+    "name": "SEO Check",
+    "author": "BirchSeek",
+    "description": "Check a note as a blog post before you publish it: title and description width, headings, alt texts, broken links, keyword and figures with no source. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "birchseek/obsidian-seo-check"
   }
 ]
