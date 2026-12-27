@@ -1022,13 +1022,6 @@
     "repo": "steven-kraft/obsidian-markdown-furigana"
   },
   {
-    "id": "obsidian-2hop-links-plugin",
-    "name": "2Hop Links Plugin",
-    "author": "tokuhirom",
-    "description": "Display the page linked 2hop ahead.",
-    "repo": "tokuhirom/obsidian-2hop-links-plugin"
-  },
-  {
     "id": "obsidian-image-auto-upload-plugin",
     "name": "Image auto upload",
     "author": "renmu123",
@@ -1048,13 +1041,6 @@
     "author": "mamoruds",
     "description": "Open external link with specific browser.",
     "repo": "mamoruds/obsidian-open-link-with"
-  },
-  {
-    "id": "obsidian-stopwatch-plugin",
-    "name": "Stopwatch Plugin",
-    "author": "tokuhirom",
-    "description": "Display a stopwatch in the sidebar.",
-    "repo": "tokuhirom/obsidian-stopwatch-plugin"
   },
   {
     "id": "supercharged-links-obsidian",
@@ -1111,13 +1097,6 @@
     "author": "renmu123",
     "description": "Auto-pair Chinese symbols.",
     "repo": "renmu123/obsidian-auto-pair-chinese-symbol"
-  },
-  {
-    "id": "obsidian-pomodoro-plugin",
-    "name": "Pomodoro Plugin",
-    "author": "tokuhirom",
-    "description": "Simple pomodoro time tracking.",
-    "repo": "tokuhirom/obsidian-pomodoro-plugin"
   },
   {
     "id": "obsidian-5e-statblocks",
@@ -23530,7 +23509,7 @@
     "id": "who-is-streaming",
     "name": "Who Is Streaming",
     "author": "bobstanton",
-    "description": "Discover and document which streaming services a movie is currently available to be streamed on. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Find where to stream movies and TV series. Save availability and metadata as note properties, track viewing history, explore cast and crew, and discover new titles. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bobstanton/obsidian-who-is-streaming"
   },
   {
@@ -35304,7 +35283,7 @@
     "id": "extreme-wikilinks",
     "name": "Extreme Wikilinks",
     "author": "bobstanton",
-    "description": "Take your Wikilinks to the eXtreme! by using frontmatter to customize their appearance. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Customize wikilinks with templates that display icons, properties and other details from linked notes. Apply templates based on headings or link destinations. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bobstanton/extreme-wikilinks"
   },
   {
@@ -43704,7 +43683,7 @@
     "id": "places",
     "name": "Places",
     "author": "bobstanton",
-    "description": "Create interactive maps with markers, tracks, overlays, image alignment, heatmaps, VaultQuery data, CSV and GPX imports, custom styling, charts, search, directions, and provider extensions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Create interactive maps from notes, points of interest and GPS tracks. Search for locations, plan routes and visualize geographic data with markers, overlays and heatmaps. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bobstanton/places"
   },
   {
@@ -73993,7 +73972,7 @@
     "id": "knapsack",
     "name": "Knapsack",
     "author": "bobstanton",
-    "description": "Editor, tester and note creator for Knap templates. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Edit and preview Knap templates. Create notes from customizable forms, existing note properties or SQL queries. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bobstanton/knapsack"
   },
   {
@@ -80899,6 +80878,13 @@
     "repo": "thedominator54/obsidian-google-tts"
   },
   {
+    "id": "tex-lantern",
+    "name": "TeX Lantern",
+    "author": "123parfait",
+    "description": "Keyboard-only Markdown & LaTeX tutor: Copilot-style gray suggestions with explanations while you type. Tab to accept, Esc to dismiss. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "123parfait/obsidian-tex-lantern"
+  },
+  {
     "id": "void-nexus",
     "name": "VOID Nexus",
     "author": "Gianluca",
@@ -84889,13 +84875,6 @@
     "repo": "larosa217/sky-layer"
   },
   {
-    "id": "file-converter",
-    "name": "File Converter",
-    "author": "CJ Hauser",
-    "description": "Open a converter page that turns vault or device files into other formats: Markdown, HTML, text, CSV, JSON, YAML, images and Base64. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cloudcompile/obsidian-file-converter"
-  },
-  {
     "id": "custom-ribbon-toolbar",
     "name": "Custom Ribbon Toolbar",
     "author": "Alex",
@@ -86098,5 +86077,26 @@
     "author": "BirchSeek",
     "description": "Check a note as a blog post before you publish it: title and description width, headings, alt texts, broken links, keyword and figures with no source. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "birchseek/obsidian-seo-check"
+  },
+  {
+    "id": "note-lens",
+    "name": "Note Lens",
+    "author": "Roland Matuz",
+    "description": "Search notes and attachments by meaning and ask questions in a pinned sidebar using local Ollama and llama.cpp models. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "duck28/obsidian-note-lens"
+  },
+  {
+    "id": "paste-image-url",
+    "name": "Paste Image URL",
+    "author": "lruijsink",
+    "description": "Converts image URLs in pasted text to working Markdown images. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lruijsink/paste-image-url"
+  },
+  {
+    "id": "jobvault",
+    "name": "JobVault",
+    "author": "Vignesh Desmond",
+    "description": "A minimal, opinionated job tracker with Sankey and timelines. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vdesmond/jobvault"
   }
 ]
