@@ -22617,13 +22617,6 @@
     "repo": "creative781/obsimap"
   },
   {
-    "id": "vault-intelligence",
-    "name": "Vault Intelligence",
-    "author": "cybaea",
-    "description": "Maintain your vault as a self-updating knowledge system by running AI agents that find gaps, audit and unify tags, and retrieve context based on similarity and explicit links via Graph RAG - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cybaea/obsidian-vault-intelligence"
-  },
-  {
     "id": "lightbox",
     "name": "Lightbox",
     "author": "jackcipher",
@@ -35551,6 +35544,13 @@
     "author": "Remi HOEPPE",
     "description": "Syncs a markdown word list from your vault into Obsidian's custom spellcheck dictionary. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "remihoeppe/vault-notatypo"
+  },
+  {
+    "id": "publish-to-wordpress",
+    "name": "Publish to WordPress",
+    "author": "DevidCode",
+    "description": "Publish the active note as a WordPress draft, directly via the REST API or through a custom webhook. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "devidcode/obsidian-publish-to-wordpress"
   },
   {
     "id": "copy-note-wikilink",
@@ -85813,6 +85813,13 @@
     "repo": "bigorneau15652/search-plus"
   },
   {
+    "id": "plugnplay-rest-mcp",
+    "name": "PlugNPlay REST API and MCP",
+    "author": "Sarvesh Patil",
+    "description": "Connect AI assistants and scripts to a local MCP server and REST API. Search notes, limit folder access and undo edits. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "priceds/plugnplay-obsidian-rest-mcp"
+  },
+  {
     "id": "finder-blank-note",
     "name": "Finder Blank Note (macOS)",
     "author": "hackdion",
@@ -86016,6 +86023,20 @@
     "repo": "jsmorabito/obsidian-cross-vault"
   },
   {
+    "id": "canvas-srs",
+    "name": "Custom SRS",
+    "author": "Aswinshankar",
+    "description": "Spaced repetition for canvases and languages inside your vault. Review a canvas on the canvas itself, learn words with pictures and sound, scheduled by FSRS. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raknah/obsidian-custom-srs"
+  },
+  {
+    "id": "literature-reader",
+    "name": "Literature Reader",
+    "author": "Aswinshankar",
+    "description": "Papers and books beside your notes: read PDFs, mark them in colour, and keep every reference in the note itself. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raknah/obsidian-literature-reader"
+  },
+  {
     "id": "canvas-tools",
     "name": "Canvas Tools",
     "author": "Aswinshankar",
@@ -86028,5 +86049,40 @@
     "author": "Aswinshankar",
     "description": "Gives the active theme a settings page of its own, under its own name. Works with any theme that supports Style Settings. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "raknah/obsidian-theme-settings"
+  },
+  {
+    "id": "xinshangshenghua",
+    "name": "Bloomemento",
+    "author": "ivicaudaxw2",
+    "description": "Collect fanfiction, fan art, and video edits from five platforms. Import X likes in batches, automatically match posts to titles on your shelf, and skip duplicates. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ivicaudaxw2/Bloomemento"
+  },
+  {
+    "id": "oak-diagrams",
+    "name": "Oak Diagrams",
+    "author": "ctroncoso",
+    "description": "Shows .oak diagrams: in code blocks of your notes and as files of your vault. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ctroncoso11/oak-obsidian"
+  },
+  {
+    "id": "danielverse-lexicon",
+    "name": "DanielVerse Lexicon",
+    "author": "Daniel Yang",
+    "description": "Search a free 20,000-entry English lexicon for definitions, IPA, synonyms, and categories, and insert entries into notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "danielenglish19960118/danielverse-lexicon-obsidian"
+  },
+  {
+    "id": "dynamic-pages",
+    "name": "Dynamic Pages",
+    "author": "Mark",
+    "description": "Add editable databases, simple tables, charts, page layouts and a slash menu to your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tobiassviderski/obsidian_plugin"
+  },
+  {
+    "id": "readmeliora",
+    "name": "ReadMeliora",
+    "author": "readmeliora",
+    "description": "Sync your ReadMeliora highlights and articles into your vault. In beta. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "davidmoffatt-web/readmeliora-notes-plugins"
   }
 ]
