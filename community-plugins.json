@@ -23058,13 +23058,6 @@
     "repo": "seventhxiv/obsidian-board-view"
   },
   {
-    "id": "mobile",
-    "name": "Mobile UX",
-    "author": "Justice Vellacott",
-    "description": "Mobile-optimized UX enhancements with floating action button, context-aware toolbars, and gestures. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "thejusticeman/obsidian-mobile-plugin"
-  },
-  {
     "id": "yandex-calendar-integration",
     "name": "Yandex Calendar Integration",
     "author": "caduct-3ateuhuk",
@@ -85319,7 +85312,7 @@
     "id": "ariadne-nsd",
     "name": "AriadneNSD",
     "author": "Seil Suh",
-    "description": "Draw NS diagrams (Nassi-Shneiderman diagrams, structograms, Struktogramme): structured flowcharts for algorithms, pseudocode and control flow. A visual editor that saves plain SVG pictures. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Draw NS diagrams (NSD, Nassi-Shneiderman diagrams, structograms, Struktogramme): structured flowcharts for algorithms, pseudocode and control flow. A visual editor that saves plain SVG pictures. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "reddiana/AriadneNSD"
   },
   {
@@ -86479,9 +86472,9 @@
   },
   {
     "id": "gptabla",
-    "name": "Gptabla",
+    "name": "GPTable",
     "author": "Julio Arroyo",
-    "description": "Create visual Markdown tables with images and optional checkboxes. Add, edit and duplicate rows from reading view. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn Markdown lists into visual tables with thumbnails, optional checkboxes and nested lists. Add, edit and duplicate rows from reading view. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vardham1r/gptabla"
   },
   {
@@ -86534,10 +86527,31 @@
     "repo": "ganeshkumarjammu/yukti"
   },
   {
+    "id": "sidebars-on-hover",
+    "name": "Sidebars on Hover",
+    "author": "Mihir Gohad",
+    "description": "Opens the left and right sidebars on hover, sized to fit their content. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "switchblade34/sidebars-on-hover"
+  },
+  {
     "id": "search-fragments",
     "name": "Search Fragments",
     "author": "searchfragments.com",
     "description": "Check notes and changed notes with Search Fragments: Found, Leads, Contradicted, or Not reachable, with web sources. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "searchfragments/obsidian-search-fragments"
+  },
+  {
+    "id": "human-skill-tree",
+    "name": "Human Skill Tree",
+    "author": "Cris Lottz",
+    "description": "Map everything you know as a skill tree growing out of a Renaissance engraving, and keep it in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "crislottz/homo-discens"
+  },
+  {
+    "id": "gdscript-colorizer",
+    "name": "GDScript Colorizer",
+    "author": "biobo",
+    "description": "Highlight GDScript code blocks with Godot 4.8 editor colors in editing and reading views. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pofh/Obsidian-GdScriptShow"
   }
 ]
