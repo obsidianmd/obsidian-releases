@@ -4606,13 +4606,6 @@
     "repo": "houcheng/obsidian-cycle-in-sidebar-plugin"
   },
   {
-    "id": "adamantine-pick",
-    "name": "Adamantine Pick",
-    "author": "notlibrary",
-    "description": "Embeddable Pikchr diagrams renderer.",
-    "repo": "notlibrary/obsidian-adamantine-pick"
-  },
-  {
     "id": "antidote-grammar-checker-integration",
     "name": "Antidote Grammar Checker Integration",
     "author": "heziode",
@@ -6319,13 +6312,6 @@
     "author": "pavlodeshko",
     "description": "Make sure your index \"MOC\" files (notes or Canvas) contain all links they should contain.",
     "repo": "pavlodeshko/obsidian-index-checker"
-  },
-  {
-    "id": "syncthing-integration",
-    "name": "Syncthing Integration",
-    "author": "lbf38",
-    "description": "Syncthing integration.",
-    "repo": "lbf38/obsidian-syncthing-integration"
   },
   {
     "id": "runjs",
@@ -19675,13 +19661,6 @@
     "author": "Jim Parrillo",
     "description": "Scan a book's ISBN barcode or search manually to automatically create a catalogued book note with metadata and cover image, queryable via Bases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jimparrillo/obsidian-book-catalog"
-  },
-  {
-    "id": "pagecord",
-    "name": "Pagecord",
-    "author": "lylo",
-    "description": "Publish notes to your Pagecord blog - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "lylo/obsidian-pagecord"
   },
   {
     "id": "game-backlog-tracker",
@@ -72366,13 +72345,6 @@
     "repo": "a474516631/editableppt-obsidian"
   },
   {
-    "id": "nora-html-exporter",
-    "name": "Nora HTML Exporter",
-    "author": "singhaf9270",
-    "description": "Bilingual (FA/EN) Obsidian plugin to export notes or entire folders as standalone Nora HTML Reader files, including a single merged HTML book with embedded Vault attachments. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "singhaf9270/nora-html-exlplorer"
-  },
-  {
     "id": "code-block-context-fold",
     "name": "Code Block Parameter Fold",
     "author": "zonvon",
@@ -77777,13 +77749,6 @@
     "repo": "markup-carve/obsidian-carve"
   },
   {
-    "id": "research-tree",
-    "name": "Research Tree",
-    "author": "yunweilu",
-    "description": "Shows a folder of notes as a research tree you can pan and zoom: hover a line for its references, click a dot to read or edit its note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yunweilu/research-tree-plugin"
-  },
-  {
     "id": "paper-manager-plus",
     "name": "Paper Manager++",
     "author": "Philip Müller",
@@ -82995,7 +82960,7 @@
     "id": "offline-dictation",
     "name": "Offline Dictation",
     "author": "scriptgenerator64",
-    "description": "Offline voice transcription and dictation, even on your phone. Free, private speech-to-text that runs local on desktop and mobile. No cloud: your voice never leaves your device - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Offline voice transcription and dictation, even on your phone. Free, private speech to text that runs local on desktop and mobile. No cloud: your voice never leaves your device - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "scriptgenerator64/offline-dictation"
   },
   {
@@ -83004,13 +82969,6 @@
     "author": "Liam Gour",
     "description": "Track your day in your daily notes. Rate how each part went, add a line about it, and read it back like a diary. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "virus7976/Time-tracker-integration-"
-  },
-  {
-    "id": "canvas-auto-snapshot",
-    "name": "Canvas Auto Snapshot",
-    "author": "Nanika Studio",
-    "description": "On-save auto-updating SVG snapshots (not HTML export): export a Canvas to a static .snapshot.svg next to it, then embed ![[Board.snapshot.svg]] to show the board, text included, in any note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nanikastudio/obsidian-canvas-auto-snapshot"
   },
   {
     "id": "brokspace",
@@ -86098,5 +86056,40 @@
     "author": "Vignesh Desmond",
     "description": "A minimal, opinionated job tracker with Sankey and timelines. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vdesmond/jobvault"
+  },
+  {
+    "id": "claudian-companion",
+    "name": "Claudian Companion",
+    "author": "Travis Hill ",
+    "description": "Watch your Claude Code and Claudian sessions live: a sessions board, status bar counts, and a live call view of agents and sub-agents. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "travish/obsidian-claudian-companion"
+  },
+  {
+    "id": "apollo-notes",
+    "name": "Apollo Notes",
+    "author": "TheBanHammer",
+    "description": "Sync your notes both ways with an Apollo server, and edit them live with your other devices. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "thebanhammer/apollo-obsidian"
+  },
+  {
+    "id": "double-tap-guard",
+    "name": "Double-tap Guard",
+    "author": "prometheus-maker",
+    "description": "Stops accidental double-taps in reading view from switching a note into edit mode on phones and tablets. Long-press or the toolbar button edits instead; desktop is unchanged. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "prometheus-maker/double-tap-guard"
+  },
+  {
+    "id": "nsd-diagrams",
+    "name": "NSD Diagrams (Nassi-Shneiderman)",
+    "author": "Timur Minnigaliev",
+    "description": "Draw Nassi-Shneiderman diagrams (structograms) from code blocks in Structorizer pseudocode, Python, C, C++, C#, Java, JavaScript, Go, Rust, Kotlin, Swift, Pascal, BASIC, Lua, Ruby or Octave. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tminnigaliev/obsidian-nsd-diagrams"
+  },
+  {
+    "id": "k-tech-sync-buttons",
+    "name": "K-Tech Sync Buttons",
+    "author": "k-tech-Lab",
+    "description": "Sync your vault with GitHub from one button. Enter your repository URL, name and email once. Works with the Git community plugin, or a GitSync shortcut on iPhone and iPad. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "crossbeat461-a11y/K-Tech-Sync-Buttons"
   }
 ]
