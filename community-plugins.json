@@ -26862,7 +26862,7 @@
     "id": "vault-share",
     "name": "Vault Share",
     "author": "Bob Hyman",
-    "description": "Share Obsidian vaults between devices and users through Google Drive. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Deprecated: see VaultShare instead! -- Share Obsidian vaults between devices and users through Google Drive. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bobhy/vault-share"
   },
   {
@@ -43384,13 +43384,6 @@
     "author": "shuyuan Fan",
     "description": "录音转文字 + AI深度分析，一键生成面试复盘报告。一个阿里云百炼API Key全搞定。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wenwenshenqihailuo/interview-review"
-  },
-  {
-    "id": "chemedit",
-    "name": "ChemEdit",
-    "author": "Ruzal Sitdikov",
-    "description": "Chemistry editor for Obsidian with ELN support. Draw and edit chemical structures, molecules and reactions for organic chemistry. Supports SMILES, MOL, and ChemDraw (CDXML) files. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ruzx/obsidian-chemedit"
   },
   {
     "id": "copy-outline",
@@ -86299,7 +86292,7 @@
     "id": "dual-view",
     "name": "Dual View",
     "author": "lucifer",
-    "description": "Edit Markdown and properties in one tab with a side-by-side preview, two-way scrolling, and click-to-source highlighting. Currently supported on macOS only. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Edit Markdown, tasks, and properties alongside a synchronized preview in one tab. Supports side-by-side and stacked layouts on macOS. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "devilsolith/obsidian-dual-view"
   },
   {
@@ -86308,13 +86301,6 @@
     "author": "esun",
     "description": "Look up words in your own offline MDX/MDD dictionaries by hovering or selecting them while you read. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "elonsunn/obsidian-word-peek"
-  },
-  {
-    "id": "quick-screenshot",
-    "name": "Quick Screenshot",
-    "author": "Waterdrop",
-    "description": "Take cross-app screenshots with a configurable global hotkey, select a region, annotate it, then insert into your note, save it, or copy it to the clipboard. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "waterpro/obsidian-quick-screenshot"
   },
   {
     "id": "gtd-dock",
@@ -86336,5 +86322,47 @@
     "author": "Ethan",
     "description": "Explore linked notes as an expandable graph, switch layouts, and read notes side by side. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gentledragon/obsidian-note-rover"
+  },
+  {
+    "id": "stela",
+    "name": "Stela",
+    "author": "Vill Yoshioka",
+    "description": "Chat with Ollama Cloud and keep every conversation as a file you own. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "villyoshioka/Stela"
+  },
+  {
+    "id": "contextflow-reading",
+    "name": "ContextFlow Reading",
+    "author": "PengheLiu",
+    "description": "Review web highlights, margin notes, and AI insights captured with ContextFlow. Jump back to exact source passages and resurface daily reading flashbacks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pengheliu/obsidian-contextflow-reading"
+  },
+  {
+    "id": "vaultshare",
+    "name": "VaultShare",
+    "author": "Bob Hyman",
+    "description": "Two-way sync between your vault and Google Drive using Go/WebAssembly. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobhy/vaultshare"
+  },
+  {
+    "id": "easy-menu",
+    "name": "Easy Menu",
+    "author": "des",
+    "description": "Organise community-plugin context-menu contributions and inspect installed-plugin detection coverage. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "githubdes/easy-menu"
+  },
+  {
+    "id": "glossnote",
+    "name": "GlossNote",
+    "author": "eggle",
+    "description": "Select text while reading, ask AI in a small draggable floating window, and pin the Q&A beside the paragraph as a collapsed callout. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xuxueh/glossnote"
+  },
+  {
+    "id": "manuscript-space",
+    "name": "Manuscript Space",
+    "author": "Bohdan",
+    "description": "Write manuscripts, plan branching stories, and organize characters, boards, and world maps in a local workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "blindshen14/rukopys-obsidian"
   }
 ]
