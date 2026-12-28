@@ -72093,13 +72093,6 @@
     "repo": "chauduyphanvu/obsidian-backtest"
   },
   {
-    "id": "orbis-reader",
-    "name": "Orbis Reader",
-    "author": "Rob Stewart",
-    "description": "Download, read and annotate ebooks in your vault; listen with on-device text-to-speech. Turn your notes into books. Fine-tune every aspect of your reading experience. EPUB, MOBI, AZW3, FB2 and CBZ. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rastewart/obsidian-orbis-reader"
-  },
-  {
     "id": "curiosity-learning",
     "name": "Curiosity Learning",
     "author": "Hir43th",
@@ -72350,6 +72343,13 @@
     "author": "EditablePPT",
     "description": "Export a note as an editable PowerPoint deck. Headings become slides with real text boxes, native tables and embedded images. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "a474516631/editableppt-obsidian"
+  },
+  {
+    "id": "nora-html-exporter",
+    "name": "Nora HTML Exporter",
+    "author": "singhaf9270",
+    "description": "Bilingual (FA/EN) Obsidian plugin to export notes or entire folders as standalone Nora HTML Reader files, including a single merged HTML book with embedded Vault attachments. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "singhaf9270/nora-html-exlplorer"
   },
   {
     "id": "code-block-context-fold",
@@ -74569,13 +74569,6 @@
     "author": "saki",
     "description": "Synchronize your vault with any Microsoft OneDrive folder on mobile and desktop using QuickXorHash and device code authentication. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jvjjjj/onedrive-quick-sync"
-  },
-  {
-    "id": "video-note-studio",
-    "name": "Video Note Studio",
-    "author": "13793",
-    "description": "独立播放器窗口播放链接/本地视频；B站、抖音、公众号、网盘、网页贴链接转笔记；时间戳、AI 摘要、翻译、OCR、Canvas 拆解、拆书、使用习惯记录。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "flowersea111222/obsidian-video-note-studio"
   },
   {
     "id": "mixed-alphabetical-sort",
@@ -79296,13 +79289,6 @@
     "repo": "fjordor-dev/configdeck"
   },
   {
-    "id": "tasktime",
-    "name": "TaskTime",
-    "author": "Ajay Zapadiya",
-    "description": "Plan tasks from daily and weekly notes in day, week, and month calendars. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ajay126z/task-time"
-  },
-  {
     "id": "folder-hush",
     "name": "Folder Hush",
     "author": "zuojinxin",
@@ -82740,6 +82726,13 @@
     "repo": "emeeran/cuepage"
   },
   {
+    "id": "markdown-crm",
+    "name": "Markdown CRM",
+    "author": "lasagne",
+    "description": "A CRM on plain markdown notes: YAML-configured classes, JSON data tables, timelines, maps, and automatic folder-note filing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lasagne20/obsidian-CRM"
+  },
+  {
     "id": "zite",
     "name": "Zite",
     "author": "Jonathan Chen",
@@ -85512,13 +85505,6 @@
     "repo": "bobbleheadjoe/year-end-review"
   },
   {
-    "id": "quick-copy-path",
-    "name": "Quick Copy Path",
-    "author": "jeymoss",
-    "description": "Copy absolute filesystem paths of hovered, clicked, multi-selected, or active files and folders in File Explorer. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "jeymoss/obsidian-quick-copy-path"
-  },
-  {
     "id": "flex-dice-roller",
     "name": "Flex Dice Roller",
     "author": "Paulo César Botelho Sincos",
@@ -86271,7 +86257,7 @@
     "id": "baton",
     "name": "Baton",
     "author": "Duane Bollig",
-    "description": "Chat with Claude and Gemini about your notes, and switch between them mid-conversation without losing context. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Put different AI agents in the same conversation with no context loss. Embeds Claude Code / Gemini into your vault, so you can switch between any model whenever you want. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "duanebollig/baton"
   },
   {
@@ -86398,7 +86384,7 @@
     "name": "Manuscript Space",
     "author": "Bohdan",
     "description": "Write manuscripts, plan branching stories, and organize characters, boards, and world maps in a local workspace. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "blindshen14/rukopys-obsidian"
+    "repo": "blindshen14/manuscript-space-obsidian"
   },
   {
     "id": "pdf-mcq-annotator",
@@ -86420,13 +86406,6 @@
     "author": "Juvenile",
     "description": "Practice LeetCode Hot 100 problems, run and submit code directly from your notes, and schedule spaced repetition reviews. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zhiguang127/obsidian-hot100-helper"
-  },
-  {
-    "id": "code-outline",
-    "name": "Code Outline",
-    "author": "cai-fuqiang",
-    "description": "用 GitHub 或本地 Git 永久链接组织源码阅读笔记。在实时预览中展开代码片段、折叠逻辑树并编辑注释。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "cai-fuqiang/obsidian-code-outline"
   },
   {
     "id": "automatic-tag-colors",
@@ -86469,5 +86448,33 @@
     "author": "gickowtf",
     "description": "Collect ideas, plan time together and keep a shared journal of family memories offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "gickowtf/obsidian-ourtime"
+  },
+  {
+    "id": "gptabla",
+    "name": "Gptabla",
+    "author": "Julio Arroyo",
+    "description": "Create visual Markdown tables with images and optional checkboxes. Add, edit and duplicate rows from reading view. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vardham1r/gptabla"
+  },
+  {
+    "id": "simple-voice-diary-integration",
+    "name": "Simple Voice Diary Integration",
+    "author": "MarecekW",
+    "description": "Your voice notes, right where you write. Record with the Simple Voice Diary app on your phone or computer, and this plugin shows and plays the recordings in Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "marecekw/simple-voice-diary-obsidian"
+  },
+  {
+    "id": "sioyek-sync",
+    "name": "Sioyek Sync",
+    "author": "Soumyaranjan Acharya",
+    "description": "Import highlights from Sioyek into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "codehia/Sioyek-Sync"
+  },
+  {
+    "id": "snow-rain-sky",
+    "name": "Live Sky",
+    "author": "HyungSang",
+    "description": "Show light snow or rain falling over your notes, or follow the real weather in your city. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hyungsang-creator/obsidian-live-sky"
   }
 ]
