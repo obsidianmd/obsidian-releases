@@ -6895,13 +6895,6 @@
     "repo": "dbrockman/obsidian-change-case"
   },
   {
-    "id": "send-to-ghost",
-    "name": "Send to Ghost",
-    "author": "jlindop",
-    "description": "Send and publish notes to your Ghost blog.",
-    "repo": "jlindop/obsidian-send-to-ghost"
-  },
-  {
     "id": "content-linker",
     "name": "Content Linker",
     "author": "medill-east",
@@ -19670,6 +19663,13 @@
     "repo": "jimparrillo/obsidian-book-catalog"
   },
   {
+    "id": "pagecord",
+    "name": "Pagecord",
+    "author": "lylo",
+    "description": "Publish notes to your Pagecord blog - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lylo/obsidian-pagecord"
+  },
+  {
     "id": "game-backlog-tracker",
     "name": "Game Backlog Tracker",
     "author": "kevmorelli",
@@ -22575,6 +22575,13 @@
     "repo": "creative781/obsimap"
   },
   {
+    "id": "vault-intelligence",
+    "name": "Vault Intelligence",
+    "author": "cybaea",
+    "description": "Maintain your vault as a self-updating knowledge system by running AI agents that find gaps, audit and unify tags, and retrieve context based on similarity and explicit links via Graph RAG - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cybaea/obsidian-vault-intelligence"
+  },
+  {
     "id": "lightbox",
     "name": "Lightbox",
     "author": "jackcipher",
@@ -23056,6 +23063,13 @@
     "author": "seventhxiv",
     "description": "Interactive board view for bases, use as Kanban or Gallery, with grouping for rows and columns. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "seventhxiv/obsidian-board-view"
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile UX",
+    "author": "Justice Vellacott",
+    "description": "Mobile-optimized UX enhancements with floating action button, context-aware toolbars, and gestures. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "thejusticeman/obsidian-mobile-plugin"
   },
   {
     "id": "yandex-calendar-integration",
@@ -42250,13 +42264,6 @@
     "author": "Luis Mendez",
     "description": "Display Bases results as a sortable product backlog tree of Epics, Features, PBIs and Tasks with drag-and-drop ranking, inspired by Azure DevOps Boards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "luis85/backlog-view"
-  },
-  {
-    "id": "doms",
-    "name": "D.O.M.S",
-    "author": "SirHobby",
-    "description": "doms is an opinionated, mobile-first workout tracker, logger and reference. Pick a routine, log a session in one tap, and keep the data as plain markdown. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sirhobby/doms"
   },
   {
     "id": "crosspost-studio",
@@ -84598,7 +84605,7 @@
     "id": "noir-board",
     "name": "Noir Board",
     "author": "strannii-ya",
-    "description": "Turn Canvas into a pixel art detective board with paper notes, pinned photos, red threads, and a hanging lamp. Choose a theme for each canvas. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn an existing canvas into a pixel art detective board. Your cards stay in place and your connections become red threads. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "strannii-ya/noir-board"
   },
   {
@@ -86016,13 +86023,6 @@
     "repo": "raknah/obsidian-custom-srs"
   },
   {
-    "id": "literature-reader",
-    "name": "Literature Reader",
-    "author": "Aswinshankar",
-    "description": "Papers and books beside your notes: read PDFs, mark them in colour, and keep every reference in the note itself. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "raknah/obsidian-literature-reader"
-  },
-  {
     "id": "canvas-tools",
     "name": "Canvas Tools",
     "author": "Aswinshankar",
@@ -86069,7 +86069,7 @@
     "name": "ReadMeliora",
     "author": "readmeliora",
     "description": "Sync your ReadMeliora highlights and articles into your vault. In beta. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "davidmoffatt-web/readmeliora-notes-plugins"
+    "repo": "davidmoffatt-web/readmeliora-obsidian"
   },
   {
     "id": "stories-order",
@@ -86263,7 +86263,7 @@
   {
     "id": "seen-and-noted",
     "name": "Seen and Noted",
-    "author": "sofiane-77",
+    "author": "Sofiane-77",
     "description": "Track movies, TV shows, series and anime in your notes: watchlist, episode tracker, ratings, reviews and film diary. Posters and release dates from TMDB, stats, imports from Letterboxd, IMDb and Trakt - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sofiane-77/obsidian-seen-and-noted"
   },
@@ -86553,5 +86553,33 @@
     "author": "biobo",
     "description": "Highlight GDScript code blocks with Godot 4.8 editor colors in editing and reading views. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pofh/Obsidian-GdScriptShow"
+  },
+  {
+    "id": "prompt-agent-studio",
+    "name": "Prompt and Agent Studio",
+    "author": "Flavio Avila",
+    "description": "Write, version, test and compare AI prompts, agents and skills as notes, and sync them with your AI tools. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fcavila/prompt-agent-studio"
+  },
+  {
+    "id": "persian-tasks",
+    "name": "Persian Tasks",
+    "author": "HamidReza Ashkiyan",
+    "description": "Plan daily Markdown tasks with a Jalali agenda and a bilingual day panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hamidrezaashkiyan/obsidian-persian-tasks"
+  },
+  {
+    "id": "folio-bujo",
+    "name": "Folio Bullet Journal",
+    "author": "HamidReza Ashkiyan",
+    "description": "Bullet Journal view and live Markdown rendering for the Folio vault convention, supporting signifiers, spaces, RTL, and carry-to-paper tracking. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hamidrezaashkiyan/folio-obsidian"
+  },
+  {
+    "id": "booklet-maker",
+    "name": "Booklet Maker",
+    "author": "cerob",
+    "description": "Turn any PDF into a print-ready booklet in a few clicks. Print on both sides, fold, and staple. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cerob/booklet-maker"
   }
 ]
