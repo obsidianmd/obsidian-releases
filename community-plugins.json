@@ -42227,7 +42227,7 @@
     "id": "token-usage",
     "name": "Token Usage",
     "author": "Björn-Olaf Lange",
-    "description": "Real-time Claude Code token tracking. Limit percentages only as Anthropic reports them, with the time of the reading. Activity heatmap, dashboard with vault breakdown, CSV export. No API key. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Claude Code token tracking, live and per project. Limit percentages only as Anthropic reports them. Project tree, limit history, activity heatmap, dashboard, CSV export. No API key. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "beolatn/TokenUsage"
   },
   {
@@ -68726,6 +68726,13 @@
     "repo": "tang-jay/obsidain-pdf-rect-editor"
   },
   {
+    "id": "wordcensus",
+    "name": "Word Census",
+    "author": "lvnacy",
+    "description": "Count words within a specific region of your note. Includes stopwatch, countdown, and session timers, and an updating code block processor to see word count inline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lvnacy-notes/wordcensus"
+  },
+  {
     "id": "external-vault",
     "name": "External Vault",
     "author": "tmdt5217",
@@ -69725,13 +69732,6 @@
     "author": "andromediano",
     "description": "Show status, title, date, and category from frontmatter in the file explorer, and sort files by status, date, and title. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "andromediano/workholic"
-  },
-  {
-    "id": "anilink",
-    "name": "AniLink",
-    "author": "北漠海",
-    "description": "番剧检索、RSS 订阅下载、媒体播放与弹幕，支持 Bangumi 收藏、观看进度和评价同步。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "beimohai/AniLink-Obsidian"
   },
   {
     "id": "ai-metadata-suggester",
@@ -86443,11 +86443,11 @@
     "repo": "gistify-it/gistify-it-obsidian-plugin"
   },
   {
-    "id": "leetcode-hot-hundred",
-    "name": "LeetCode Hot 100 Helper",
-    "author": "Juvenile",
-    "description": "Practice LeetCode Hot 100 problems, run and submit code directly from your notes, and schedule spaced repetition reviews. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zhiguang127/obsidian-hot100-helper"
+    "id": "code-outline",
+    "name": "Code Outline",
+    "author": "cai-fuqiang",
+    "description": "用 GitHub 或本地 Git 永久链接组织源码阅读笔记。在实时预览中展开代码片段、折叠逻辑树并编辑注释。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cai-fuqiang/obsidian-code-outline"
   },
   {
     "id": "automatic-tag-colors",
@@ -86733,7 +86733,7 @@
     "id": "craft-design-viewer",
     "name": "Craft Design Viewer",
     "author": "dove",
-    "description": "View FigCraft and VectorCraft design files, and embed whole designs, artboards, or selected areas in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "View FigCraft, VectorCraft, PhotoCraft, and DeckCraft files, and embed whole designs, slides, or selected areas in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dove-creative/obsidian-craft-design-viewer"
   },
   {
@@ -86805,5 +86805,40 @@
     "author": "Trey A",
     "description": "Adds Arc/Zen-style hover sidebars and a focus mode that hides the tab and/or status bar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "trey-a-12/hover-sidebar-focus"
+  },
+  {
+    "id": "crystal-brain",
+    "name": "Crystal Brain",
+    "author": "crystal-brain",
+    "description": "See your notes as cut crystals inside a glass brain you can spin, search and fly through. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "crystal-brain/crystal-brain"
+  },
+  {
+    "id": "pocket-bridge",
+    "name": "Pocket Bridge",
+    "author": "唐茶茶",
+    "description": "Sync encrypted notes and attachments between devices using your own server and one-time pairing codes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sadochakoo/netnote"
+  },
+  {
+    "id": "graph-pie-nodes",
+    "name": "Graph Pie Nodes",
+    "author": "Ivan Ivanou",
+    "description": "Splits graph nodes into equal color slices when a note matches several color groups. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "40-ka/graph-pie-nodes"
+  },
+  {
+    "id": "pyrinas",
+    "name": "Pyrinas",
+    "author": "antreas",
+    "description": "Watch your notes orbit a living core of light that reacts as you write. Three looks, fully offline, and it never changes your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sb57mb4yp5-arch/pyrinas"
+  },
+  {
+    "id": "academic-slides",
+    "name": "Academic Slides",
+    "author": "Kristal Boltinn",
+    "description": "Turn notes into slide drafts, edit Markdown on the canvas, and present or export offline HTML and PDF. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kristal-boltinn/academic-slides"
   }
 ]
