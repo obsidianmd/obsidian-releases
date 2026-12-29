@@ -903,6 +903,13 @@
     "repo": "hemile/juggl"
   },
   {
+    "id": "obsidian-spaced-repetition",
+    "name": "Spaced Repetition",
+    "author": "st3v3nmw",
+    "description": "Fight the forgetting curve by reviewing flashcards & entire notes.",
+    "repo": "st3v3nmw/obsidian-spaced-repetition"
+  },
+  {
     "id": "obsidian-readwise",
     "name": "Readwise Community",
     "author": "renehernandez",
@@ -22526,13 +22533,6 @@
     "repo": "erezak/obsidian-lock-cards"
   },
   {
-    "id": "solo-ttrpg-notation",
-    "name": "Solo TTRPG Notation",
-    "author": "zeruhur",
-    "description": "A plugin for recording and tracking solo tabletop RPG sessions using a standardized notation system. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zeruhur/obsidian-lonelog"
-  },
-  {
     "id": "auto-tagger",
     "name": "Auto Tagger",
     "author": "Alessandro Canepa",
@@ -30957,7 +30957,7 @@
     "id": "notepic-oss",
     "name": "NotePic",
     "author": "Luhui Dev",
-    "description": "Upload images referenced in the current note to Aliyun OSS, compress them first, and rewrite the links in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Manage vault images, download linked images, and upload to S3-compatible storage. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "luhui-dev/NotePic-Obsidian"
   },
   {
@@ -62835,7 +62835,7 @@
     "id": "inkstone-annotations",
     "name": "Inkstone Annotations",
     "author": "bufan",
-    "description": "Highlight and underline text, add footnote thoughts, and export excerpts with a reading sidebar and e-ink display. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Highlight across paragraphs, add thoughts as footnotes, and export selected passages from multiple notes to Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bufan1024/obsidian-inkstone-annotations"
   },
   {
@@ -63031,7 +63031,7 @@
     "id": "sports",
     "name": "Sports",
     "author": "Trainvent",
-    "description": "Synchronize your training from spreadsheets and turn it into calendars, workout logs, and goal notes, with optional Garmin Connect support. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Synchronize your training from spreadsheets and turn it into calendars, workout logs, and goal notes, with optional Smartwatch support.. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "trainvent/obsidian-sports-plugin-releases"
   },
   {
@@ -79121,13 +79121,6 @@
     "repo": "liufree/obsidian-note-times"
   },
   {
-    "id": "quiet-panes",
-    "name": "Quiet Panes",
-    "author": "Uday Prakash",
-    "description": "Browse your vault in three calm panes: pinned notes, favourites and folders, a note list with previews, and notes with a formatting bar. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "udaygprakash/obsidian-quiet-panes"
-  },
-  {
     "id": "kiokuflow",
     "name": "kiokuflow - Drive Sync",
     "author": "TAKESHI MORITA",
@@ -86611,6 +86604,13 @@
     "repo": "hamidrezaashkiyan/obsidian-persian-tasks"
   },
   {
+    "id": "bot-galaxy",
+    "name": "Bot Galaxy",
+    "author": "Fernando Haeser",
+    "description": "A live 3D map of your Orca bots: a brain, a galaxy or a solar system with every item, worker and memory fact as a point. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fernandohaeser/bot-galaxy"
+  },
+  {
     "id": "folio-bujo",
     "name": "Folio Bullet Journal",
     "author": "HamidReza Ashkiyan",
@@ -86840,5 +86840,26 @@
     "author": "Kristal Boltinn",
     "description": "Turn notes into slide drafts, edit Markdown on the canvas, and present or export offline HTML and PDF. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kristal-boltinn/academic-slides"
+  },
+  {
+    "id": "matt-might-proofreader",
+    "name": "Might Writing Checks",
+    "author": "Sam",
+    "description": "Review possible passive voice, vague wording, repeated words, Oxford commas, and complex lists in Markdown notes. Runs locally. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "followsound/matt-might-proofreader"
+  },
+  {
+    "id": "vetka",
+    "name": "Vetka",
+    "author": "WLLcom",
+    "description": "Turn Markdown notes into a course with branching lessons, flashcards, and a map that tracks your progress. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "vengmax/obsidian-vetka"
+  },
+  {
+    "id": "frontlight",
+    "name": "Frontlight",
+    "author": "David Hurt",
+    "description": "Optional companion for the Frontlight E Ink Reader theme: its brightness and warmth in a panel, one click away. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "davidhurtadoai/frontlight"
   }
 ]
