@@ -8554,6 +8554,13 @@
     "repo": "digitorum/obsidian-templayted-daily-notes"
   },
   {
+    "id": "aloud-tts",
+    "name": "Aloud",
+    "author": "adrianlyjak",
+    "description": "Speak text from your notes. Converts text to speech in real-time using lifelike voices from OpenAI.",
+    "repo": "adrianlyjak/obsidian-aloud-tts"
+  },
+  {
     "id": "better-export-pdf",
     "name": "Better Export PDF",
     "author": "l1xnan",
@@ -12073,13 +12080,6 @@
     "author": "olillin",
     "description": "Render mathematical graphs.",
     "repo": "olillin/obsidian-kale-graph"
-  },
-  {
-    "id": "unearthed-app",
-    "name": "Unearthed (Kindle and KOReader Sync)",
-    "author": "unearthed-app",
-    "description": "Auto Sync Kindle Highlights and Daily Reflection via Unearthed",
-    "repo": "unearthed-app/unearthed-obsidian"
   },
   {
     "id": "typefully",
@@ -75404,13 +75404,6 @@
     "repo": "shaojiuli/thoughtnote-canvas"
   },
   {
-    "id": "git-sync-encrypted",
-    "name": "Git Sync Encrypted",
-    "author": "Kara",
-    "description": "Fork of Git Sync (livan116/github-valut-sync, MIT) with end-to-end encryption: AES-256-GCM, per-device keys, smart incremental sync. Sync your vault across all devices using your own GitHub account. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "hinatara/Git-Sync-Encrypted"
-  },
-  {
     "id": "diagram-studio",
     "name": "Diagram Studio",
     "author": "tjuliu",
@@ -86935,7 +86928,7 @@
   {
     "id": "peaceful",
     "name": "Peaceful",
-    "author": "Vadym Zaiets",
+    "author": "jediswear",
     "description": "Resolve merge conflicts line by line. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "jediswear/peaceful"
   },
@@ -86996,6 +86989,13 @@
     "repo": "ewilazarus/obsidian-property-hooks"
   },
   {
+    "id": "clearpace",
+    "name": "ClearPace",
+    "author": "Xavier Lasierra",
+    "description": "Plan races from 5K to marathon with science-based methods and compare the plan with the runs you did, all as notes in your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "xavierlasierra/clearpace"
+  },
+  {
     "id": "meinys-kanban",
     "name": "Meinys Kanban",
     "author": "Meiny",
@@ -87008,5 +87008,19 @@
     "author": "Pablo",
     "description": "Copy images from canvas cards, the file list and image tabs with a right-click. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "msa206/canvas-copy-image"
+  },
+  {
+    "id": "agent-file-check",
+    "name": "Agent File Check",
+    "author": "machinebout",
+    "description": "Check CLAUDE.md and AGENTS.md files for broken imports, quoted or backslash paths, and files that are too long. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/agent-file-check"
+  },
+  {
+    "id": "lowpoint-cash-flow",
+    "name": "Lowpoint Cash Flow",
+    "author": "machinebout",
+    "description": "Forecast your cash for the next 13 weeks from a simple code block and see the week your cash runs lowest. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-cash-flow"
   }
 ]
