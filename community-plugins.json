@@ -19327,13 +19327,6 @@
     "repo": "hkcanan/katmer-code"
   },
   {
-    "id": "chronostra",
-    "name": "Chronostra",
-    "author": "kntanaka",
-    "description": "Hierarchical life-planning table with virtual scrolling and timeline view. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kntanaka/chronostra"
-  },
-  {
     "id": "flash-navigator",
     "name": "Flash Navigator",
     "author": "iyioon",
@@ -27909,13 +27902,6 @@
     "repo": "keithwithai/reading-highlighter"
   },
   {
-    "id": "note-copilot",
-    "name": "Note Copilot",
-    "author": "Libin",
-    "description": "AI copilot in the right side panel - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "sl-works/note-copilot"
-  },
-  {
     "id": "kindle-local-sync",
     "name": "Kindle Local Sync",
     "author": "My Ky Quan",
@@ -30966,6 +30952,13 @@
     "author": "Jovi Koikkara",
     "description": "Automatic equation numbering, Tex Diagrams rendering, and more for Obsidian.md. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "youfoundjk/TeXcore"
+  },
+  {
+    "id": "notepic-oss",
+    "name": "NotePic",
+    "author": "Luhui Dev",
+    "description": "Upload images referenced in the current note to Aliyun OSS, compress them first, and rewrite the links in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "luhui-dev/NotePic-Obsidian"
   },
   {
     "id": "mac-now-playing",
@@ -43396,7 +43389,7 @@
     "id": "chemedit",
     "name": "ChemEdit",
     "author": "Ruzal Sitdikov",
-    "description": "Chemistry editor (Ketcher) and lab notebook (ELN). Draw chemical structures, molecules and reactions. SMILES, MOL, ChemDraw (CDXML). In English, Chinese, Spanish, Japanese and Hindi. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chemistry editor and lab notebook (ELN). Draw molecules, chemical structures and reactions with Ketcher. Open ChemDraw, SMILES and MOL files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ruzx/obsidian-chemedit"
   },
   {
@@ -44712,7 +44705,7 @@
     "id": "chemedit-universal",
     "name": "ChemEdit Universal",
     "author": "Ruzal Sitdikov",
-    "description": "Chemistry editor and lab notebook (ELN). Draw molecules and reactions, open ChemDraw, SMILES and MOL files. Mobile and desktop. In English, Chinese, Spanish, Japanese and Hindi. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Chemistry editor and lab notebook (ELN) for desktop and mobile. Draw molecules, chemical structures and reactions. Open ChemDraw, SMILES and MOL files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ruzx/ChemEdit-Universal"
   },
   {
@@ -79632,13 +79625,6 @@
     "repo": "zak799/MermaidGantt2PDF"
   },
   {
-    "id": "md-to-native-docx",
-    "name": "md2nativedocx",
-    "author": "Nicolas Bridelance",
-    "description": "Export notes to Word (.docx) and LibreOffice (.odt) with Mermaid and PlantUML diagrams as editable shapes, SmartArt and charts. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "nicolasbridelance/md2nativedocx"
-  },
-  {
     "id": "apollo-habits",
     "name": "Apollo Habits",
     "author": "Alex",
@@ -84647,7 +84633,7 @@
     "id": "arktikum",
     "name": "Arktikum",
     "author": "arktikum",
-    "description": "Turn your notes into tasks in one click. Simple project management with a Gantt chart, Kanban board and Calendar, ready for your AI agent. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn your notes into tasks in one click. Simple project management with a Gantt chart, Kanban board and Calendar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "arktikum/arktikum"
   },
   {
@@ -86520,6 +86506,13 @@
     "repo": "vardham1r/gptabla"
   },
   {
+    "id": "mariner",
+    "name": "Mariner",
+    "author": "MarinerJS",
+    "description": "Draw interactive isometric diagrams of infrastructure, software and code from text in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ioroot/mariner-obsidian"
+  },
+  {
     "id": "simple-voice-diary-integration",
     "name": "Simple Voice Diary Integration",
     "author": "MarecekW",
@@ -86765,6 +86758,13 @@
     "repo": "answerwisedev/obsidian-leafread"
   },
   {
+    "id": "truemind",
+    "name": "trueMIND",
+    "author": "daniel",
+    "description": "See your lessons, trade journals, rules and notes as a linked map you can search, with sources you can open. Made for the trueVISION workflow. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "danieomai/truemind-obsidian"
+  },
+  {
     "id": "pixiv-rb-plain",
     "name": "Pixiv RB Plain Text",
     "author": "hys",
@@ -86777,5 +86777,33 @@
     "author": "poisonrar",
     "description": "Show or hide note properties with a chevron in the note header. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "poisonrar/obsidian-properties-toggle"
+  },
+  {
+    "id": "simple-ollama-integration",
+    "name": "Simple Ollama Integration",
+    "author": "babnertikof",
+    "description": "Chat with a local Ollama model in a side panel. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "babnertikof/simple-ollama-integration"
+  },
+  {
+    "id": "local-reading-shelf",
+    "name": "My Library",
+    "author": "wxyonder",
+    "description": "Organize external PDFs on a bookshelf, extract highlights and annotations, and keep a Markdown reading journal. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wxyonder/local-reading-shelf"
+  },
+  {
+    "id": "axicite",
+    "name": "Axicite",
+    "author": "AyushKumar",
+    "description": "Find, question and cite what you read in your papers and notes. Axicite keeps its own linked wiki in one folder and never changes your files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "killshotak/axicite"
+  },
+  {
+    "id": "hover-sidebar-focus",
+    "name": "Hover Sidebar Focus",
+    "author": "Trey A",
+    "description": "Adds Arc/Zen-style hover sidebars and a focus mode that hides the tab and/or status bar. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "trey-a-12/hover-sidebar-focus"
   }
 ]
