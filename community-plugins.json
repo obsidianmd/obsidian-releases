@@ -38566,7 +38566,7 @@
     "id": "attachment-type-icons",
     "name": "Attachment Type Icons",
     "author": "GOODJINC",
-    "description": "Shows configurable file-type icons for linked attachments without changing Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Identify attachments at a glance with customizable file-type icons in Reading view. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "goodjinc/obsidian-attachment-type-icons"
   },
   {
@@ -53338,6 +53338,13 @@
     "author": "hboot",
     "description": "Automatically sync Markdown notes from a configurable Obsidian folder to an AnythingLLM workspace. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ngd-b/obsidian-anythingllm-sync"
+  },
+  {
+    "id": "cover-banner",
+    "name": "Better UI",
+    "author": "afrograd",
+    "description": "Notion-style covers for every note. Clip a YouTube video or web page and its image and favicon come too. Drag to crop. Clearer code, fonts and note styling, in Reading view and Live Preview. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "frimpsjoek/cover-banner"
   },
   {
     "id": "tinymist",
@@ -83454,13 +83461,6 @@
     "repo": "bittoblaze/obsidian-highlight-ask"
   },
   {
-    "id": "ku-agent",
-    "name": "KU Agent",
-    "author": "qishang",
-    "description": "全能笔记助手 KU Agent：合并 RAG 引用问答、向量索引检索、笔记整理整合、多智能体 agentic 编辑与「拆解→确认→执行」任务编排。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "qishangjh/ku-agent"
-  },
-  {
     "id": "open-in-anur",
     "name": "Open in Anur",
     "author": "HeyAnurAI",
@@ -87024,13 +87024,6 @@
     "repo": "ameiny/meinys-kanban"
   },
   {
-    "id": "phoenix-sticky-notes",
-    "name": "Phoenix Sticky Notes",
-    "author": "kairototypes",
-    "description": "Edit sticky notes in a sidebar or a pinnable window that returns after closing. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "kairototypes/phoenix-sticky-notes"
-  },
-  {
     "id": "canvas-copy-image",
     "name": "Canvas Copy Image",
     "author": "Pablo",
@@ -87267,5 +87260,26 @@
     "author": "machinebout",
     "description": "Calculate your cash runway and burn rate from a simple code block, and compare what if scenarios like cutting costs or raising money. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "machinebout/lowpoint-runway"
+  },
+  {
+    "id": "lowpoint-break-even",
+    "name": "Lowpoint Break Even",
+    "author": "machinebout",
+    "description": "Find your break even point from a simple code block: the sales you need to cover your costs, your profit at expected sales, and price or cost what ifs. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "machinebout/lowpoint-break-even"
+  },
+  {
+    "id": "plain-search",
+    "name": "Plain Search",
+    "author": "Perfecto",
+    "description": "Find exact text in Markdown notes, filter paths and jump to highlighted lines on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "perfecto23/obsidian-plain-search"
+  },
+  {
+    "id": "pih-academic-sync",
+    "name": "PIH Academic",
+    "author": "PIH Academic",
+    "description": "Keeps one note per publication in sync with your PIH Academic library (reading notes, quotes, codes, status). Free, no server. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "alexferrivas/pih-academic-tools"
   }
 ]
