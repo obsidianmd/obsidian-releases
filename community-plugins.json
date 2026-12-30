@@ -16681,6 +16681,13 @@
     "repo": "outsiders17711/Obsidian-Custom-Syntax-Highlights"
   },
   {
+    "id": "nutstore-sync",
+    "name": "Nutstore Sync",
+    "author": "nutstore",
+    "description": "Sync your vault with Nutstore (坚果云) using WebDAV protocol.",
+    "repo": "nutstore/obsidian-nutstore-sync"
+  },
+  {
     "id": "tag-group-manager",
     "name": "Tag Group Manager",
     "author": "stargazer-cc",
@@ -37439,7 +37446,7 @@
     "id": "quick-tray",
     "name": "Quick Tray",
     "author": "GOODJINC",
-    "description": "Keep Obsidian running in the Windows tray and provide quick note/search actions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Keep Obsidian running in the Windows system tray. Capture quick notes, search your vault, and show or hide Obsidian from anywhere with customizable global shortcuts. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "goodjinc/obsidian-quick-tray"
   },
   {
@@ -39161,7 +39168,7 @@
     "id": "view-mode-lock",
     "name": "View Mode Lock",
     "author": "GOODJINC",
-    "description": "Lock Markdown notes to Reading, Live Preview, or Source mode with flexible rules. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Open Markdown notes in Reading, Live Preview, or Source mode based on folders, tags, or properties. Keep the mode locked or apply it only when opening a note. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "goodjinc/obsidian-view-mode-lock"
   },
   {
@@ -65653,6 +65660,13 @@
     "repo": "alnpokrovsky/base-toolbar-config"
   },
   {
+    "id": "card-walk",
+    "name": "Cognitive Map",
+    "author": "马自立",
+    "description": "Review #card flashcards and ==cloze== blocks from your notes with Anki scheduling. Answers made on your phone reach Anki on your computer within seconds, and every sync step is shown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "matsurimw/cognitive-map"
+  },
+  {
     "id": "read-and-return",
     "name": "Read and Return",
     "author": "sr",
@@ -85442,6 +85456,13 @@
     "repo": "ryeom/obsidian-action-cards"
   },
   {
+    "id": "kasturi-pdf-studio",
+    "name": "Kasturi Workbench",
+    "author": "Hardik Sankhla",
+    "description": "Zero-reload document reading, highlights, research observations, offline library sync, and Markdown deliverable exports. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hardik-sankhla/kasturi-pdf-studio"
+  },
+  {
     "id": "aligned-sync-scroll",
     "name": "Aligned Sync Scroll",
     "author": "f1230001110",
@@ -87080,10 +87101,52 @@
     "repo": "machinebout/agent-config-check"
   },
   {
+    "id": "volvelle-fetch-url",
+    "name": "Volvelle Fetch URL",
+    "author": "bergie",
+    "description": "Queue an arbitrary URL for the Volvelle read-later pipeline: one spool job, one PENDING url.tsv row, and a reversible notice. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bergie/obsidian-volvelle-fetch-url"
+  },
+  {
     "id": "bridge-ai-sync",
     "name": "Bridge AI Sync",
     "author": "Bold Bridge",
     "description": "Your Bridge AI meetings, action items and dictations as notes, kept up to date as they're made, never touching what you write in them. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "boldbridgeai/bridge-ai-sync"
+  },
+  {
+    "id": "ouba-story-studio",
+    "name": "Ouba Story Studio - Prose Linter",
+    "author": "ouba-studio",
+    "description": "Scan fiction drafts for AI prose cliches, validate Tavern V2 character card frontmatter, and export clean chapters for full-cast audiobooks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ouba-studio/obsidian-ouba-story-studio"
+  },
+  {
+    "id": "bases-milestone-roadmap",
+    "name": "Bases Milestone Roadmap",
+    "author": "void-vera",
+    "description": "Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "void-vera/bases-milestone-roadmap"
+  },
+  {
+    "id": "sign-chart",
+    "name": "Sign Chart",
+    "author": "Muhammed Ali Coşkun",
+    "description": "Render textbook-style sign charts and variation tables from code blocks, with an automatic mode for polynomial and rational functions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mcskny/obsidian-sign-chart"
+  },
+  {
+    "id": "lambda-notia",
+    "name": "Lambda23 Notia",
+    "author": "Lambda23Kimi",
+    "description": "The hands for the Lambda23 Notia theme — page covers and icons, semantic property pills, block handles and a slash menu. Native, elegant, invisible, and never in your way; works under any theme. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lambda23kimi/lambda23-notia"
+  },
+  {
+    "id": "ai-authorship",
+    "name": "AI Authorship",
+    "author": "Blink",
+    "description": "Visually distinguish AI-authored Markdown blocks from human writing using lightweight HTML comment markers in Live Preview and Reading View. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "iblinkq/obsidian-ai-authorship"
   }
 ]
