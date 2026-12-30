@@ -79639,6 +79639,13 @@
     "repo": "zak799/MermaidGantt2PDF"
   },
   {
+    "id": "md-to-native-docx",
+    "name": "md2nativedocx",
+    "author": "Nicolas Bridelance",
+    "description": "Export notes to Word (.docx) and LibreOffice (.odt) with Mermaid and PlantUML diagrams as editable shapes, SmartArt and charts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nicolasbridelance/md2nativedocx"
+  },
+  {
     "id": "apollo-habits",
     "name": "Apollo Habits",
     "author": "Alex",
@@ -86660,13 +86667,6 @@
     "repo": "skepvox/obsidian-plugin-releases"
   },
   {
-    "id": "timeburn",
-    "name": "Timeburn",
-    "author": "divaltor",
-    "description": "Five-column Day, Week, Month, Year, and Lifetime planner with inline Markdown notes. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "divaltor/timeburn"
-  },
-  {
     "id": "praxis",
     "name": "Praxis",
     "author": "ptachlasp",
@@ -86857,7 +86857,7 @@
   },
   {
     "id": "zh-format-master",
-    "name": "Chinese Format and Typography Unifier",
+    "name": "zh-format-master",
     "author": "grace-shanghai",
     "description": "One-click Chinese Markdown formatting: normalize blank lines, lists, headings and tables, add CJK-Latin spacing, detect chapter headings and page breaks, protecting code blocks and YAML. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "grace-shanghai/zh-format-master"
@@ -86978,7 +86978,7 @@
     "id": "rock-paper-reader",
     "name": "Rock Paper Reader",
     "author": "Greg B",
-    "description": "Keep a reading queue for saved articles. Pick up where you left off on any device and save highlights in Markdown. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "A read-it-later companion for Reading view and Web Clipper, with a queue, synced progress and highlights. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "justgregb/obsidian-rock-paper-reader"
   },
   {
@@ -87281,5 +87281,26 @@
     "author": "PIH Academic",
     "description": "Keeps one note per publication in sync with your PIH Academic library (reading notes, quotes, codes, status). Free, no server. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alexferrivas/pih-academic-tools"
+  },
+  {
+    "id": "journify",
+    "name": "Journify",
+    "author": "Laszlo Repassy",
+    "description": "Calendar, media and reader views for your daily notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "laszlorepassy/journify-plugin"
+  },
+  {
+    "id": "markdown-secret-redactor",
+    "name": "Markdown Secret Redactor",
+    "author": "anityalab",
+    "description": "Scan, mask, and redact plaintext API keys, tokens, and PII locally before sharing notes or pasting into AI assistants. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "anityalab/markdown-secret-redactor"
+  },
+  {
+    "id": "periodic-digest",
+    "name": "Periodic Digest",
+    "author": "Tatsunori Nakano",
+    "description": "Aggregate multi-account Slack, Google Calendar, Google Docs, GitHub, and local coding agent logs into Daily, Weekly, and Monthly notes using your existing AI subscriptions. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "centerfield77/obsidian-periodic-digest"
   }
 ]
