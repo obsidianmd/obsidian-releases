@@ -38006,7 +38006,7 @@
     "id": "api-key-checker",
     "name": "AI API Key Checker",
     "author": "venv",
-    "description": "Validate API keys and check rate limits for 20+ AI providers. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Check which AI API keys work and see balance and limits. 295 providers - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "venvk/api-key-checker"
   },
   {
@@ -59150,6 +59150,13 @@
     "repo": "itsdionis/MyOnePage"
   },
   {
+    "id": "documents-activity-tracker",
+    "name": "Documents Activity Tracker",
+    "author": "InVerse",
+    "description": "跟踪每个文档的阅读时长（区分窗口内/脱离窗口），并提供独立的手动计时；侧栏统一查看，数据存于 SQLite。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sliverwind-ginnokaze/documents-activity-tracker"
+  },
+  {
     "id": "pdf-editor",
     "name": "PDF Editor",
     "author": "holtsdav",
@@ -77840,13 +77847,6 @@
     "repo": "632764752j-png/Obsidian-html-study-reader"
   },
   {
-    "id": "bevia-navigator",
-    "name": "Bevia Navigator",
-    "author": "JB",
-    "description": "Connects your notes for you: what agrees, what changed and where each idea came from, as links in your vault. Then use it as private AI memory. Needs the free Bevia app. Stays on your computer. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "neuroverseos/bevia-navigator"
-  },
-  {
     "id": "zotero-local-link",
     "name": "Zotero Local Link",
     "author": "Jeff Parks",
@@ -86562,6 +86562,13 @@
     "repo": "hzanqueta/pms-bases"
   },
   {
+    "id": "basestudio",
+    "name": "BaseStudio",
+    "author": "Gabriel Bacha",
+    "description": "Edit Bases as a professional database with spreadsheet editing, relations, rollups, boards, timelines and a local database format. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gabrielbacha/BaseStudio-Obsidian"
+  },
+  {
     "id": "yukti",
     "name": "Yukti",
     "author": "Ganesh kumar",
@@ -86849,6 +86856,13 @@
     "repo": "40-ka/graph-pie-nodes"
   },
   {
+    "id": "zh-format-master",
+    "name": "Chinese Format and Typography Unifier",
+    "author": "grace-shanghai",
+    "description": "One-click Chinese Markdown formatting: normalize blank lines, lists, headings and tables, add CJK-Latin spacing, detect chapter headings and page breaks, protecting code blocks and YAML. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "grace-shanghai/zh-format-master"
+  },
+  {
     "id": "pyrinas",
     "name": "Pyrinas",
     "author": "antreas",
@@ -87008,6 +87022,13 @@
     "author": "Meiny",
     "description": "Simple Kanban boards stored as plain Markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ameiny/meinys-kanban"
+  },
+  {
+    "id": "phoenix-sticky-notes",
+    "name": "Phoenix Sticky Notes",
+    "author": "kairototypes",
+    "description": "Edit sticky notes in a sidebar or a pinnable window that returns after closing. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kairototypes/phoenix-sticky-notes"
   },
   {
     "id": "canvas-copy-image",
@@ -87176,5 +87197,61 @@
     "author": "farbrorgao",
     "description": "Practice local multiple-choice questions, archive mistakes, and review daily study activity with a heatmap. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "farbrorgao/local-exam-quiz"
+  },
+  {
+    "id": "excalidraw-pen-shelf",
+    "name": "Excalidraw Pen Shelf",
+    "author": "nagata1634",
+    "description": "Keep your pens on a shelf next to the Excalidraw toolbar: switch pens with one tap, pan with fingers while the pen writes, and undo with a finger tap. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nagata1634/excalidraw-pen-shelf"
+  },
+  {
+    "id": "excalidraw-cards-and-covers",
+    "name": "Excalidraw Cards and Covers",
+    "author": "nagata1634",
+    "description": "Resize cards freely in Excalidraw, hide answers under covers, keep new items in the right layer, and lock or group a selection with one tap. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nagata1634/excalidraw-cards-and-covers"
+  },
+  {
+    "id": "excalidraw-scribble-eraser",
+    "name": "Excalidraw Scribble Eraser",
+    "author": "nagata1634",
+    "description": "Scribble over handwriting in Excalidraw to erase it without switching tools, and clean up stray dots left by a resting pen. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nagata1634/excalidraw-scribble-eraser"
+  },
+  {
+    "id": "excalidraw-stroke-straightener",
+    "name": "Excalidraw Stroke Straightener",
+    "author": "nagata1634",
+    "description": "Hold the pen still at the end of a stroke in Excalidraw to turn it into a straight line, a line with corners, or a smooth curve. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nagata1634/excalidraw-stroke-straightener"
+  },
+  {
+    "id": "pen-radial-menu",
+    "name": "Pen Radial Menu",
+    "author": "nagata1634",
+    "description": "Open a radial menu at the pen or mouse pointer and tap to run any command. Supports submenus, sending keys, and separate menus for each hotkey. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "nagata1634/obsidian-radial-menu"
+  },
+  {
+    "id": "uxn",
+    "name": "Uxn",
+    "author": "bergie",
+    "description": "Run Uxn and Varvara ROMs in workspace leaves and note embeds, with a File device over a working directory. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bergie/obsidian-uxn"
+  },
+  {
+    "id": "marknest",
+    "name": "Marknest",
+    "author": "sylow",
+    "description": "Highlight and annotate your notes, PDFs and EPUBs, and get a note for each book. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "purins11/marknest"
+  },
+  {
+    "id": "highlight-and-comment",
+    "name": "Highlight and Comment",
+    "author": "Thomas Stang",
+    "description": "Comment on notes and HTML pages, highlight text and suggest edits. Keep comments in your vault, or send them to Claude, Codex or a T3 Code thread. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tkstang/highlight-and-comment"
   }
 ]
