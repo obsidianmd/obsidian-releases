@@ -6895,6 +6895,13 @@
     "repo": "dbrockman/obsidian-change-case"
   },
   {
+    "id": "send-to-ghost",
+    "name": "Send to Ghost",
+    "author": "jlindop",
+    "description": "Send and publish notes to your Ghost blog.",
+    "repo": "jlindop/obsidian-send-to-ghost"
+  },
+  {
     "id": "content-linker",
     "name": "Content Linker",
     "author": "medill-east",
@@ -87843,10 +87850,38 @@
     "repo": "mss051/better-graph-view"
   },
   {
+    "id": "rtl-support-plus",
+    "name": "RTL Support Plus",
+    "author": "Abdelrahman",
+    "description": "RTL support with automatic table direction: a table written mainly in Arabic is set right-to-left. Based on RTL Support by esm7. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "geno12415/obsidian-rtl"
+  },
+  {
     "id": "evolucion-ai",
     "name": "Evolucion AI",
     "author": "Martin Sanchez",
-    "description": "Turn pasted clinical progress notes and lab photos into copy-ready diagnosis, evolution, and plan notes with AI. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Clinical documentation AI for doctors: turn medical progress notes and lab photos into diagnosis, evolution and plan columns; ward handoff to Word, SOAP templates, review, local Ollama/MedGemma. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sanchezmartin093-code/evolucion-ai"
+  },
+  {
+    "id": "metis",
+    "name": "Metis",
+    "author": "cysu",
+    "description": "Learn from your own notes: ask questions, get quizzed, and see how ideas connect. Runs on a local model or on Claude. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cysu1/metis"
+  },
+  {
+    "id": "meinys-encounter",
+    "name": "Meinys Encounter",
+    "author": "Meiny",
+    "description": "Plan and run D&D encounters inside your notes: initiative, hit points, conditions and XP. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ameiny/meinys-encounter"
+  },
+  {
+    "id": "kagami",
+    "name": "Kagami",
+    "author": "divaltor",
+    "description": "Self-hosted CouchDB vault synchronisation with end-to-end encryption. Disable other sync plugins to avoid content duplication. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "divaltor/kagami"
   }
 ]
