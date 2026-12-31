@@ -2821,13 +2821,6 @@
     "repo": "jdeal/obsidian-path-title-plugin"
   },
   {
-    "id": "obsidian-jira-issue",
-    "name": "Jira Issue",
-    "author": "Obsidian-jira-plugin",
-    "description": "Track the progress of Atlassian Jira issues from your notes.",
-    "repo": "obsidian-jira-plugin/obsidian-jira-issue"
-  },
-  {
     "id": "smort-obsidian",
     "name": "Smort",
     "author": "smortapp",
@@ -25284,6 +25277,13 @@
     "repo": "pjeurien/obsidian-audio-sidebar"
   },
   {
+    "id": "gryphon",
+    "name": "Gryphon",
+    "author": "POLLEO.AI",
+    "description": "Bring AI to your vault — with guardrails at runtime. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "polleoai/gryphon"
+  },
+  {
     "id": "action-deck",
     "name": "ActionDeck",
     "author": "tashihiki",
@@ -34417,13 +34417,6 @@
     "author": "eluisjonathan",
     "description": "Groups links from the active note into a newly created sibling folder. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "eluisjonathann/obsidian-link-grouper"
-  },
-  {
-    "id": "device-plugin-switcher",
-    "name": "Device Extensions Switcher",
-    "author": "Stanislav Levyshchev",
-    "description": "Choose which community plugins are enabled on desktop, mobile, both, or disabled. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "yvelious/device-plugin-switcher"
   },
   {
     "id": "add-to-vault",
@@ -58499,6 +58492,13 @@
     "repo": "jiangbianyan-gif/obsidian-template-derive"
   },
   {
+    "id": "bulkpublish",
+    "name": "BulkPublish",
+    "author": "bulkpublish",
+    "description": "Publish the current note or a selection to 15 social media platforms, including X, LinkedIn, Instagram, Threads and Bluesky, with scheduling, team approval and channels set in frontmatter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "azeemkafridi/obsidian-bulkpublish"
+  },
+  {
     "id": "tts-chapter-reader",
     "name": "TTS Chapter Reader",
     "author": "xmisio72",
@@ -69748,13 +69748,6 @@
     "repo": "beimohai/AniLink-Obsidian"
   },
   {
-    "id": "ai-metadata-suggester",
-    "name": "AI Metadata Suggester",
-    "author": "Atlas Creative",
-    "description": "Suggest tags, aliases, and summary metadata for notes using AI, with review before applying. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bzucker4/obsidian-ai-metadata-suggester"
-  },
-  {
     "id": "habit-charts",
     "name": "Habit Charts",
     "author": "kavodsky",
@@ -80829,6 +80822,13 @@
     "repo": "andreykolygin/obsidian-daybrief"
   },
   {
+    "id": "atoz-lite",
+    "name": "ATOZ Lite",
+    "author": "supatipanno5611",
+    "description": "Open a work note, delete the current line, and copy or cut the selection or current line. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "supatipanno5611/atoz-lite"
+  },
+  {
     "id": "ingot",
     "name": "Ingot",
     "author": "Brogan",
@@ -83667,15 +83667,8 @@
     "id": "ink-garden",
     "name": "Ink Garden",
     "author": "b05u3",
-    "description": "Grow a 3D orchard as you write, track your progress, and back up selected notes to GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Turn your writing into a growing 3D garden. Track your progress, reopen recent notes, stay focused, and securely back up selected notes to GitHub. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "b05u3/ink-garden"
-  },
-  {
-    "id": "interleaf",
-    "name": "Interleaf",
-    "author": "Dylan Shade",
-    "description": "View, navigate, edit, and optionally sync .leaf Bible study annotations (highlights, margin notes, cross-references, chains, rules, and reading logs). - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "dpshde/obsidian-interleaf"
   },
   {
     "id": "image-annotator-plus",
@@ -87512,5 +87505,19 @@
     "author": "monikagacsi",
     "description": "Play meditations from your vault or open links, log the minutes and how each session felt, and see your practice as circles by month and year. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "monikagacsi/meditation-circles"
+  },
+  {
+    "id": "system-canvas",
+    "name": "System Canvas",
+    "author": "Leonardo ",
+    "description": "Draws system design diagrams written in sdflow code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "leogcrocha/system-canvas-plugin"
+  },
+  {
+    "id": "heading-checker",
+    "name": "Heading Checker",
+    "author": "Atlas Creative",
+    "description": "Find lines that look like headings but aren't, like \"##Setup\", headings that skip a level, headings you can't link to and empty ones, and fix them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bzucker4/obsidian-heading-checker"
   }
 ]
