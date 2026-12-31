@@ -2828,6 +2828,13 @@
     "repo": "jdeal/obsidian-path-title-plugin"
   },
   {
+    "id": "obsidian-jira-issue",
+    "name": "Jira Issue",
+    "author": "Obsidian-jira-plugin",
+    "description": "Track the progress of Atlassian Jira issues from your notes.",
+    "repo": "obsidian-jira-plugin/obsidian-jira-issue"
+  },
+  {
     "id": "smort-obsidian",
     "name": "Smort",
     "author": "smortapp",
@@ -44208,7 +44215,7 @@
     "id": "sircatx-toolkit",
     "name": "Sircatx Toolkit",
     "author": "sircatx",
-    "description": "Search notes by title, alias, property, or pinyin. Set desktop and mobile homepages, add mobile shortcuts, lock Reading view, copy inline code, and track when notes change. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Search notes by title, property, or pinyin while respecting excluded files. Set homepages, add mobile shortcuts, lock Reading view, copy inline code, and track edits. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sircatx/sircatx-toolkit"
   },
   {
@@ -73395,6 +73402,13 @@
     "repo": "burninburnout/outside-note-importer"
   },
   {
+    "id": "yigao-chengkan",
+    "name": "Draft to Pages",
+    "author": "Bruce",
+    "description": "将当前笔记导出为分页 PNG，或生成可导入知乎的含图 Word 文档. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "zheng-shugan/yigao-chengkan"
+  },
+  {
     "id": "aether-memory",
     "name": "Aether Memory",
     "author": "chogerlate",
@@ -85995,13 +86009,6 @@
     "repo": "asstrole/obsidian-atelier-organon"
   },
   {
-    "id": "inkbranch",
-    "name": "InkBranch",
-    "author": "yuyuyu",
-    "description": "Visual long-form novel outliner with scene canvas, global inspiration box, and pure-JS multi-branch story diffing for desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "rainyuyuu/InkBranch"
-  },
-  {
     "id": "binary-bees",
     "name": "Binary Bees",
     "author": "Tristano",
@@ -87454,7 +87461,7 @@
     "id": "tutu-code-block",
     "name": "TuTu Code Block",
     "author": "James Zhang",
-    "description": "Edit code blocks in Live Preview. Add titles, highlight lines, resize or fold long snippets, and move whole blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Add titles to code blocks, fold long snippets, copy just the code, or move a whole block with its title and highlights. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tutuspr/tutu-code-block"
   },
   {
@@ -87754,7 +87761,7 @@
   {
     "id": "inkbridge",
     "name": "InkBridge",
-    "author": "Ahmed Amin",
+    "author": "AMNLAB",
     "description": "Handwrite and sketch in your desktop notes from an iPad with Apple Pencil. Ink appears live at the cursor and is saved as editable SVG. No cloud. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "amnxlab/InkBridge"
   },
@@ -87883,5 +87890,26 @@
     "author": "divaltor",
     "description": "Self-hosted CouchDB vault synchronisation with end-to-end encryption. Disable other sync plugins to avoid content duplication. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "divaltor/kagami"
+  },
+  {
+    "id": "vault-color-icon",
+    "name": "Vault Color Icon",
+    "author": "Benjamin Leon",
+    "description": "Give each vault its own colored Obsidian icon in the taskbar. Pick a preset color or any custom color in settings. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bensgith/obsidian-vault-icon"
+  },
+  {
+    "id": "live-theme-editor",
+    "name": "Live Theme Editor",
+    "author": "Jim Parrillo",
+    "description": "Edit your theme's type and color live, element by element, with variable font axes, a color harmony wheel, and saved palettes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jimparrillo/obsidian-live-theme-editor"
+  },
+  {
+    "id": "better-appearance-settings",
+    "name": "Better Appearance Settings",
+    "author": "Jim Parrillo",
+    "description": "Set the type and color of the app's interface, one element at a time: font, width, weight, size, case, letter spacing, and row height. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jimparrillo/obsidian-better-appearance-settings"
   }
 ]
