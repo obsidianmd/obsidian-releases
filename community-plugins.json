@@ -16016,6 +16016,13 @@
     "repo": "owainwilliams/umbPublisher"
   },
   {
+    "id": "linked-note-exporter",
+    "name": "Linked Note Exporter",
+    "author": "the-c0d3r",
+    "description": "Export note with all its attachments and linked notes.",
+    "repo": "the-c0d3r/obsidian-linked-note-exporter"
+  },
+  {
     "id": "handwriting-ocr",
     "name": "Handwriting OCR",
     "author": "handwriting-ocr",
@@ -86843,7 +86850,7 @@
   },
   {
     "id": "zh-format-master",
-    "name": "Chinese format",
+    "name": "Chinese Format",
     "author": "grace-shanghai",
     "description": "One-click Chinese Markdown formatting: normalize blank lines, lists, headings and tables, add CJK-Latin spacing, detect chapter headings and page breaks, protecting code blocks and YAML. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "grace-shanghai/zh-format-master"
@@ -87444,6 +87451,13 @@
     "repo": "3504803033-cmyk/nice-day-plugin"
   },
   {
+    "id": "extendlm",
+    "name": "Gemini Notebook (NotebookLM)",
+    "author": "ExtendLM",
+    "description": "Integrate with Gemini Notebook in the sidebar, chat and check citations, sync linked notes. Generate and auto-save Studio items.  Download sources or import directly with auto-sync. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "extendlm/obsidian-gemini-notebook"
+  },
+  {
     "id": "noctis-galaxy",
     "name": "Noctis Galaxy",
     "author": "mcritchiecalvin07-blip",
@@ -87689,10 +87703,38 @@
     "repo": "bshagg/note-to-self-chat"
   },
   {
+    "id": "qing-sync",
+    "name": "Qing Git Sync",
+    "author": "jibinlonga",
+    "description": "Sync individual notes, attachments, or an entire vault with GitHub or Gitee. Preview changes and restore previous versions on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "jibinlonga/obsidian-github-sync"
+  },
+  {
     "id": "arcanote-ai",
     "name": "Arcanote AI",
     "author": "Niko",
     "description": "Chat with selected notes, preview rewrites, and turn Markdown pages into editable AI conversations with per-note instructions and rolling summaries. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "nannyu/arcanote-ai"
+  },
+  {
+    "id": "paper-fetcher",
+    "name": "Paper Fetcher",
+    "author": "Ryan Lee",
+    "description": "Import arXiv papers as notes, with 50+ template variables, frontmatter property injection and citation links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "thenoobychocobo/obsidian-paper-fetcher"
+  },
+  {
+    "id": "vault-dedupe",
+    "name": "Vault Dedupe",
+    "author": "Ray Lee",
+    "description": "Find duplicate notes and attachments by content hashing, normalization rules, fuzzy matching, and inline diff. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "aurlee/vault-dedupe"
+  },
+  {
+    "id": "inkbridge",
+    "name": "InkBridge",
+    "author": "Ahmed Amin",
+    "description": "Handwrite and sketch in your desktop notes from an iPad with Apple Pencil. Ink appears live at the cursor and is saved as editable SVG. No cloud. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "amnxlab/InkBridge"
   }
 ]
