@@ -78449,13 +78449,6 @@
     "repo": "ze-zeone/obsidian-harada-grid"
   },
   {
-    "id": "sketchnote",
-    "name": "Sketchnote",
-    "author": "Holweck",
-    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bigorneau15652/sketchnote-obsidian"
-  },
-  {
     "id": "shortcut-bar",
     "name": "Shortcut Bar",
     "author": "Obsidian TTRPG Community",
@@ -87101,6 +87094,13 @@
     "repo": "litegral/prose"
   },
   {
+    "id": "practical-pkm-memento-mori",
+    "name": "Practical PKM Memento Mori",
+    "author": "Mike Schmitz",
+    "description": "See how much of the year, and of your life, has gone by: as a simple bar, a year of days, or your life in weeks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bobbleheadjoe/memento-mori"
+  },
+  {
     "id": "grammalecte-noai",
     "name": "Grammalecte NoAI",
     "author": "vdbma",
@@ -88209,8 +88209,8 @@
   {
     "id": "anno-marks",
     "name": "Annotation Marks",
-    "author": "von",
-    "description": "Ten inline reading marks for close annotation: underline, double underline, wavy line, box, circle, triangle, question, exclamation, cross, check, plus case blocks and margin notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "author": "von haiyang",
+    "description": "Ten inline marks for close reading (批注法): underline, wavy line, box, circle, triangle, cross, check, case blocks and notes. 适配毛泽东批注法. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vonhai/anno-marks"
   },
   {
@@ -88226,5 +88226,33 @@
     "author": "zimza1abim",
     "description": "Apply one font across notes, code, menus, and settings, with separate body, title, and menu sizes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "zimza1abim/obsidian-fontide-plugin"
+  },
+  {
+    "id": "reviewflow",
+    "name": "ReviewFlow",
+    "author": "HyoLabs",
+    "description": "Local-first spaced repetition calendar (1, 3, 7, 15, 30 days) with warm-slate cards, a study plan, and a 6-language interface. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hyolabs/reviewflow"
+  },
+  {
+    "id": "unified-link-suggest",
+    "name": "Unified Link Suggest",
+    "author": "Tomáš Jaroň",
+    "description": "Typing [[ lists files, aliases and headings from the whole vault in one menu. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lumin42/unified-link-suggest"
+  },
+  {
+    "id": "agentfence",
+    "name": "AgentFence",
+    "author": "Taiga Koizumi",
+    "description": "Manage AI agent permission zones, sync AGENTS.md, CLAUDE.md, ignore files, and Bases schemas, and guard sanctuary notes from unintended external edits. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/obsidian-agentfence"
+  },
+  {
+    "id": "base-doctor",
+    "name": "BaseDoctor",
+    "author": "Taiga Koizumi",
+    "description": "Diagnose Bases frontmatter drift, rescue near-miss notes excluded by typos or legacy Dataview fields, and batch-normalize properties with preview and undo. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/obsidian-base-doctor"
   }
 ]
