@@ -33572,13 +33572,6 @@
     "repo": "citrusrenegade/subscription-calculator-obsidian"
   },
   {
-    "id": "stonegate",
-    "name": "StoneGate",
-    "author": "𝐚𝐛𝐝𝐨𝐮 | 𝐳𝐞𝐱",
-    "description": "Lock screen protection for your vault - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zexorion/StoneGate-plugin"
-  },
-  {
     "id": "synapse-ai",
     "name": "Synapse AI",
     "author": "Fredrix",
@@ -34648,6 +34641,13 @@
     "author": "Lucy",
     "description": "Marks new files with a dot. Propagates unread counts up the folder tree. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kashicards/unread-plus"
+  },
+  {
+    "id": "real-pin",
+    "name": "Real Pin",
+    "author": "Greg Brown",
+    "description": "Confirms before closing a pinned tab via any close hotkey or command, so a stray Cmd+W can't lose your pinned tab. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "gregbrown1229/obsidian-real-pin"
   },
   {
     "id": "link-tooltip",
@@ -47451,13 +47451,6 @@
     "author": "Fabrice Bernhard",
     "description": "Render markdown notes as a Toyota-style A3 problem-solving report: a 42cm x 29.7cm two-column page that fits on screen, with mermaid diagrams. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "fabriceb/vscode-obsidian-a3-plugin"
-  },
-  {
-    "id": "examined-human",
-    "name": "Examined Human",
-    "author": "Ahmadreza Azimi Kohnabi",
-    "description": "Examined Human dashboards and guarded native EQH data import on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ossahmad/obsidian-examined-human"
   },
   {
     "id": "sugar-high",
@@ -84318,7 +84311,7 @@
     "id": "link-brain-actions",
     "name": "Light Web Archive",
     "author": "cybermist123",
-    "description": "Archive Xiaohongshu favorites, browse saved posts, search locally, and optionally ask AI questions with source links. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Auto-sync Xiaohongshu (RedNote) and Bilibili favorites into AI-ready Markdown. Search inside images and videos, connect AI via MCP, and let AI leave local comments and timed danmaku. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cybermist123/light-web-archive"
   },
   {
@@ -88249,6 +88242,13 @@
     "repo": "taigakoizumi/obsidian-agentfence"
   },
   {
+    "id": "cardgrove",
+    "name": "Cardgrove",
+    "author": "Emir",
+    "description": "See your notes as cards with their links in color, and lay them out on boards with sticky notes and drawings. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "urgnemir/cardgrove"
+  },
+  {
     "id": "amazing-markdown-tables",
     "name": "Amazing Markdown Tables",
     "author": "Dollique",
@@ -88282,5 +88282,26 @@
     "author": "Samuel",
     "description": "Scroll through a short session of videos you chose, then stop. An alternative to doomscrolling. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "br4in/handpicked"
+  },
+  {
+    "id": "agent-post",
+    "name": "Agent Post",
+    "author": "NENG WANG",
+    "description": "Turn Codex, Antigravity, Claude Code, and WorkBuddy threads into named @agents and append-only Markdown files with checkbox-gated messaging and mobile remote control. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "noir97/obsidian-agent-post"
+  },
+  {
+    "id": "techhub",
+    "name": "Techhub",
+    "author": "Weylan",
+    "description": "Turn Markdown lists and tables into task trackers, interactive charts and decision forms. Save results directly in your notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "latenors/techhub"
+  },
+  {
+    "id": "yourimageshare",
+    "name": "YourImageShare",
+    "author": "yourimageshare",
+    "description": "Paste or drop an image, upload it, and get a link in your note. Works without an account. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yourimageshare/obsidian-plugin"
   }
 ]
