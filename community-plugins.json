@@ -66342,7 +66342,7 @@
     "id": "zhaohua-xishi",
     "name": "Zhaohua Xishi",
     "author": "Tangerine.Cat",
-    "description": "Review past notes, browse journals by their covers, format WeChat articles, and export images or cards with callouts. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Review past notes, sort entries on a photo wall, format WeChat articles, and export images or cards with callouts. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "tangerine-cat888/zhaohua-xishi"
   },
   {
@@ -74592,13 +74592,6 @@
     "repo": "jvjjjj/onedrive-quick-sync"
   },
   {
-    "id": "video-note-studio",
-    "name": "Video Note Studio",
-    "author": "13793",
-    "description": "独立播放器窗口播放链接/本地视频；B站、抖音、公众号、网盘、网页贴链接转笔记；时间戳、AI 摘要、翻译、OCR、Canvas 拆解、拆书、使用习惯记录。 - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "flowersea111222/obsidian-video-note-studio"
-  },
-  {
     "id": "mixed-alphabetical-sort",
     "name": "Mixed alphabetical sort",
     "author": "Matt",
@@ -78449,6 +78442,13 @@
     "repo": "ze-zeone/obsidian-harada-grid"
   },
   {
+    "id": "sketchnote",
+    "name": "Sketchnote",
+    "author": "Holweck",
+    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bigorneau15652/sketchnote-obsidian"
+  },
+  {
     "id": "shortcut-bar",
     "name": "Shortcut Bar",
     "author": "Obsidian TTRPG Community",
@@ -81275,6 +81275,13 @@
     "author": "davide-lpn",
     "description": "Turn notes into reusable checklists: checked items move to a Done section, each section sorted A to Z or kept in your own order. Autocomplete reuses existing items, so no duplicates. Drag and drop, check all, mobile ready. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "davide-lpn/CheckMate-Checklists"
+  },
+  {
+    "id": "vault-reminders",
+    "name": "Vault Reminders",
+    "author": "Shane Blume",
+    "description": "Get task reminders on your iPhone as real push notifications, even when your notes app is closed. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "shanesblume13/obsidian-vault-reminders"
   },
   {
     "id": "kanban-extended",
@@ -87892,13 +87899,6 @@
     "repo": "mss051/better-graph-view"
   },
   {
-    "id": "rtl-support-plus",
-    "name": "RTL Support Plus",
-    "author": "Abdelrahman",
-    "description": "RTL support with automatic table direction: a table written mainly in Arabic is set right-to-left. Based on RTL Support by esm7. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "geno12415/obsidian-rtl"
-  },
-  {
     "id": "evolucion-ai",
     "name": "Evolucion AI",
     "author": "Martin Sanchez",
@@ -88249,10 +88249,38 @@
     "repo": "taigakoizumi/obsidian-agentfence"
   },
   {
+    "id": "amazing-markdown-tables",
+    "name": "Amazing Markdown Tables",
+    "author": "Dollique",
+    "description": "Adds interactive sorting and filtering and some Styling options to standard Markdown tables without changing their source. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "dollique/amazing-markdown-tables"
+  },
+  {
     "id": "base-doctor",
     "name": "BaseDoctor",
     "author": "Taiga Koizumi",
     "description": "Diagnose Bases frontmatter drift, rescue near-miss notes excluded by typos or legacy Dataview fields, and batch-normalize properties with preview and undo. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "taigakoizumi/obsidian-base-doctor"
+  },
+  {
+    "id": "vault-diet",
+    "name": "VaultDiet",
+    "author": "Taiga Koizumi",
+    "description": "Audit installed plugins for bloat, core feature overlaps, and proprietary syntax lock-in, then migrate legacy blocks to standard Markdown with preview and undo. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "taigakoizumi/obsidian-vault-diet"
+  },
+  {
+    "id": "freqtrade-backtest",
+    "name": "Freqtrade Backtest Tables",
+    "author": "Matytsin Artem",
+    "description": "Render raw Freqtrade backtest output as clean, styled tables and automatically wrap pasted output in a backtest code block. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "j3lackai/obsidian-freqtrade-backtest"
+  },
+  {
+    "id": "handpicked",
+    "name": "Handpicked",
+    "author": "Samuel",
+    "description": "Scroll through a short session of videos you chose, then stop. An alternative to doomscrolling. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "br4in/handpicked"
   }
 ]
