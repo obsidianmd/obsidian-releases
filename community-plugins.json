@@ -7966,13 +7966,6 @@
     "repo": "thesamim/TickTickSync"
   },
   {
-    "id": "slash-commander",
-    "name": "Slash Commander",
-    "author": "alephpiece",
-    "description": "Customize the slash command list, assign each command an icon.",
-    "repo": "alephpiece/obsidian-slash-commander"
-  },
-  {
     "id": "custom-save",
     "name": "Custom save",
     "author": "hananoshikayomaru",
@@ -65746,9 +65739,9 @@
   {
     "id": "latex",
     "name": "LaTeX",
-    "author": "megatron",
+    "author": "gameboard-obsidian",
     "description": "Turns a folder of Markdown notes into a LaTeX document. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gameboard-dev/latex"
+    "repo": "gameboard-obsidian/obsidian-latex"
   },
   {
     "id": "notebook",
@@ -66435,13 +66428,6 @@
     "author": "Chris James",
     "description": "Sync Obsidian notes with multiple Feishu wikis: follow shared wikis and single documents, track updates, pull changes with one click, and publish your notes as Feishu docs. Enhanced fork of feishu-wiki-sync. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "wsa0227/feishu-sync-double"
-  },
-  {
-    "id": "ocloudsync",
-    "name": "OCloudSync",
-    "author": "Greenfild_-",
-    "description": "synchronize your storage - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "greenfildd/OCloudSync"
   },
   {
     "id": "atrium",
@@ -87251,7 +87237,7 @@
     "id": "vaultlands",
     "name": "Vaultlands",
     "author": "Tommy",
-    "description": "Draw your vault as an old fantasy map: folders become realms, notes become towns, links become roads. Explore it, find forgotten notes and save it as a picture. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "See your vault as an old fantasy map, a graph view you can wander. Folders are realms, notes are towns, links are roads. Click a town to open its note, or map a worldbuilding folder on its own. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mot699/vaultlands"
   },
   {
@@ -88074,13 +88060,6 @@
     "repo": "void-vera/bases-dataview-migrator"
   },
   {
-    "id": "hexcrawl-worldbuilder-for-atlas",
-    "name": "Hexcrawl Worldbuilder for Atlas VTT",
-    "author": "gabrielegarulli",
-    "description": "Generate whole fantasy worlds of hexes and travel them in 2D or 3D, with weather, fog of war, encounters and notes on hexes. A community extension, not made, endorsed or supported by Atlas VTT. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "garull-corp/hexcrawl-worldbuilder-for-atlas"
-  },
-  {
     "id": "shared-note-ping",
     "name": "Vault Chime",
     "author": "alexkhuel",
@@ -88464,5 +88443,12 @@
     "author": "Tim Chang",
     "description": "Convert pasted math and ChatGPT Mermaid diagrams to Markdown while preserving code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kw0006667/inkline-smart-paste"
+  },
+  {
+    "id": "inkline-tabs",
+    "name": "Inkline Tabs",
+    "author": "Tim Chang",
+    "description": "Keep the active tab visible in horizontally scrolling tab strips. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kw0006667/inkline-tabs"
   }
 ]
