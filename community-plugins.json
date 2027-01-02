@@ -17542,6 +17542,13 @@
     "repo": "woxin667/Canvas-Loom"
   },
   {
+    "id": "sqlite-explorer",
+    "name": "SQLite Explorer",
+    "author": "qf3l3k",
+    "description": "Open a SQLite database from a vault path, list user tables, and preview rows. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "qf3l3k/obsidian-sqlite-explorer"
+  },
+  {
     "id": "caretsort",
     "name": "Caretsort",
     "author": "simratt",
@@ -23112,13 +23119,6 @@
     "author": "caduct-3ateuhuk",
     "description": "Plugin for integrating daily notes with Yandex Calendar. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "caduct-3ateuhuk/obsidian-yandex-calendar-integration"
-  },
-  {
-    "id": "coherence-wizard",
-    "name": "Coherence Wizard",
-    "author": "coherence-wizard",
-    "description": "Organize, summarize, split, merge, and refine notes with Ollama and bulk file tools. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "coherence-wizard/Coherence-Wizard"
   },
   {
     "id": "charted-roots",
@@ -52367,6 +52367,13 @@
     "repo": "wessteq/revenue-auditor."
   },
   {
+    "id": "citation-suite",
+    "name": "Citation Suite",
+    "author": "pan4ratte",
+    "description": "Cite literature in Pandoc style from your Zotero library or from the vault, view literature list in the sidebar, preview citations with citation styles, automate footnotes creation, and more. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "pan4ratte/obsidian-citation-suite"
+  },
+  {
     "id": "silence-git-sync",
     "name": "Silence Git Sync",
     "author": "czhhbp",
@@ -65543,9 +65550,9 @@
   {
     "id": "augmented-view",
     "name": "Augmented View",
-    "author": "megatron",
+    "author": "gameboard-obsidian",
     "description": "Colour each sentence of a note by the role it plays using machine intelligence. The note itself is never changed. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gameboard-dev/obsidian-augmented-view"
+    "repo": "gameboard-obsidian/obsidian-augmented-view"
   },
   {
     "id": "princelists",
@@ -65564,9 +65571,9 @@
   {
     "id": "dictionary-and-synonyms",
     "name": "Dictionary and Synonyms",
-    "author": "megatron",
+    "author": "gameboard-obsidian",
     "description": "Select a word to see its synonyms and click one to replace it, or select it with Ctrl or Cmd to see its definitions. Each word is looked up once and kept as a note. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gameboard-dev/dictionary-and-synonyms"
+    "repo": "gameboard-obsidian/obsidian-dictionary"
   },
   {
     "id": "concepts",
@@ -88597,5 +88604,75 @@
     "author": "Daniel Pigeon-Angelini",
     "description": "Sort folders full of images, videos and PDF files in a thumbnail grid: discard, group, rename in series, drag to a folder and find exact duplicates. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "doukydpa/tri-doc"
+  },
+  {
+    "id": "text-search-lite",
+    "name": "Text Search Lite",
+    "author": "Adriel Macena Falcão Martins",
+    "description": "Lightweight vault text search. Feather: streaming, no index. Lite: compact binary index. Tag+content weights. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "martins6/obsidian-text-search-lite"
+  },
+  {
+    "id": "vault-hygiene-pro",
+    "name": "VaultHygiene Pro",
+    "author": "anityalab",
+    "description": "Audit broken links, Canvas-aware orphan attachments, YAML frontmatter, secrets before Git push, and compile multi-note clean books offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "anityalab/vault-hygiene-pro"
+  },
+  {
+    "id": "driftwave-focus-radio",
+    "name": "DriftWave Focus Radio",
+    "author": "DriftWave",
+    "description": "Stream ad-free 24/7 focus radio (Flow, Deep, Calm) with a 0 KB Web Audio ambient mixer, Pomodoro timer, and Sleep timer right inside your workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "slmachado/driftwave-focus-radio"
+  },
+  {
+    "id": "journal-insights",
+    "name": "Journal Insights",
+    "author": "darknikol",
+    "description": "Turn your journal notes into an insights dashboard with weekly streaks, stats, a calendar, and photos. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "yhdessa/journal-insights"
+  },
+  {
+    "id": "html-pages",
+    "name": "HTML Pages",
+    "author": "Ilya",
+    "description": "Open HTML files in your vault on desktop and mobile. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ilyyyyyyya/vault-dashboard"
+  },
+  {
+    "id": "goodreads-export",
+    "name": "Goodreads Export",
+    "author": "Andrei Sorokin",
+    "description": "Import your Goodreads library as linked Markdown notes. Search reviews and browse books by author or series. Updated automatically. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "andgineer/goodreads-export-obsidian"
+  },
+  {
+    "id": "tab-juggler",
+    "name": "Tab Juggler",
+    "author": "evanhsu",
+    "description": "Juggle all your tabs with a phone-style tab switcher. Notes show thumbnails; Claude Code terminals show live previews, summaries and progress. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "a10033135/tab-juggler"
+  },
+  {
+    "id": "starling",
+    "name": "Starling",
+    "author": "Michael Smith",
+    "description": "Dictate into your notes as you speak, with your own speech server. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "smittyman50/starling"
+  },
+  {
+    "id": "math-popup",
+    "name": "Math Popup",
+    "author": "Huseyn Najafli",
+    "description": "Click a formula to edit its LaTeX in a small popup while the result updates in the note. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "hnajafli/obsidian-math-popup"
+  },
+  {
+    "id": "hide-suggestions",
+    "name": "Hide Suggestions",
+    "author": "mranyx",
+    "description": "Hide or deprioritize notes, attachments, and unresolved links in link suggestions using file patterns, tags, and frontmatter. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "mranyx/obsidian-hide-suggestions"
   }
 ]
