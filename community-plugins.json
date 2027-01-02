@@ -14413,13 +14413,6 @@
     "repo": "mnaoumov/obsidian-backlink-full-path"
   },
   {
-    "id": "github-gitless-sync",
-    "name": "GitHub Gitless Sync",
-    "author": "silvanocerza",
-    "description": "Sync a GitHub repository with vaults on different platforms without requiring git installation",
-    "repo": "silvanocerza/github-gitless-sync"
-  },
-  {
     "id": "simple-archiver",
     "name": "Simple Archiver",
     "author": "mfarr",
@@ -59248,13 +59241,6 @@
     "repo": "paddychenc75/obsidian-code-block-kit"
   },
   {
-    "id": "selfsync",
-    "name": "Selfsync",
-    "author": "Masson17",
-    "description": "Sync your vault through your own server, with no lost edits: automatic merges, conflict copies, deleted file recovery, file history and optional end-to-end encryption. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "darkildo/selfsync"
-  },
-  {
     "id": "graph-plus",
     "name": "Graph+",
     "author": "woodamsclark",
@@ -65788,9 +65774,9 @@
   {
     "id": "mega-route",
     "name": "MEGA-Route",
-    "author": "megatron",
+    "author": "gameboard-obsidian",
     "description": "Keep your vault in a two-way sync with a MEGA folder through MEGAcmd, MEGA's official command-line tool: sign in, create, pause or remove the sync, and follow its status and logs. Requires MEGAcmd. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "gameboard-dev/mega-route"
+    "repo": "gameboard-obsidian/obsidian-mega-sync"
   },
   {
     "id": "git-note-history",
@@ -66757,13 +66743,6 @@
     "author": "Manuel Niehues",
     "description": "Show collapsible previews of PDFs, images and videos right below links to files outside your vault, including HEIC and TIFF photos and optionally Google Drive links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "manuelniehues/obsidian-inline-preview"
-  },
-  {
-    "id": "universe-view",
-    "name": "UniverseView",
-    "author": "Oliver G",
-    "description": "Turn your notes into a living world: timelines, family trees, realms and dynasties, maps with borders, and fantasy calendars. Written entirely by AI (Claude). - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "stoutcrow/UniverseView"
   },
   {
     "id": "passage-index",
@@ -88478,5 +88457,26 @@
     "author": "sidrichmond",
     "description": "JARVIS-style graph view: glowing folder-colored nodes, light pulses on links, and a HUD with legend and live counts. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kryptek2000/obsidian-high-tech-graph"
+  },
+  {
+    "id": "quicknote-board",
+    "name": "QuickNote Board",
+    "author": "枢说AI",
+    "description": "Quickly capture ideas and tasks, organize them on a swimlane board, with all data stored in plain Markdown files. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "wang5766171/obsidian-quicknote"
+  },
+  {
+    "id": "mathua-companion",
+    "name": "Mathua Companion",
+    "author": "wisdom",
+    "description": "Export a Mathua study vault into an Obsidian folder and import Markdown notes into Mathua. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "chuma-beep/obsidian-mathua-companion"
+  },
+  {
+    "id": "dot-note",
+    "name": "Dot Note",
+    "author": "Piyus Patra",
+    "description": "Share single notes with your team, each by your choice, and keep everything else private. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "am-piyus/obsidian-dot-note"
   }
 ]
