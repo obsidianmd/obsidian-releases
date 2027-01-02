@@ -31542,13 +31542,6 @@
     "repo": "artieficr/link-link"
   },
   {
-    "id": "dql-syntax",
-    "name": "DQL Syntax",
-    "author": "Andrew Usher",
-    "description": "Syntax highlighting for Dynatrace Query Language (DQL) in code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "andrewusher/obsidian-dynatrace-dql"
-  },
-  {
     "id": "hunspell-spellchecker",
     "name": "Hunspell Spellchecker",
     "author": "Delon",
@@ -88445,10 +88438,31 @@
     "repo": "cerob/pdf-page-organizer"
   },
   {
+    "id": "chameleon-signal",
+    "name": "Chameleon Signal",
+    "author": "Kim Dongryeong",
+    "description": "Find the main words of a note and highlight each in its own color, or pick the words yourself. Every note keeps its own list, and a sidebar counts the words and jumps between them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kim-dongryeong/chameleon-signal-obsidian"
+  },
+  {
     "id": "limeline-vaultsync",
     "name": "Limeline VaultSync",
-    "author": "limeline",
+    "author": "limeline-dev2",
     "description": "Sync your vault with GitHub on desktop and mobile without terminal setup. Optional one-time Pro adds Cloudflare R2/S3 sync, auto-sync, conflict diffing, and snapshots. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "chrisdeeming/limeline-vaultsync"
+    "repo": "limeline-dev/limeline-vaultsync"
+  },
+  {
+    "id": "limeline-vaultdoctor",
+    "name": "Limeline VaultDoctor",
+    "author": "limeline-dev2",
+    "description": "Audit vault health: find broken wikilinks with fuzzy fixes, orphaned attachments, duplicate notes, frontmatter errors, and heavy plugins. Optional one-time Pro unlocks bulk repairs and exports. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "limeline-dev/limeline-vaultdoctor"
+  },
+  {
+    "id": "inkline-smart-paste",
+    "name": "Inkline Smart Paste",
+    "author": "Tim Chang",
+    "description": "Convert pasted math and ChatGPT Mermaid diagrams to Markdown while preserving code blocks. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kw0006667/inkline-smart-paste"
   }
 ]
